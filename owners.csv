@@ -1,0 +1,332 @@
+imo,edition,source,pdf_page,printed_page,row_on_page,reported_vessel,reported_builder,reported_owner,owner
+9750701,2017,ig17,91,89,13,DAEWOO 2424,Daewoo,Dynagas,dynagas
+9750713,2017,ig17,91,89,14,DAEWOO 2425,Daewoo,Dynagas,dynagas
+9750658,2017,ig17,91,89,15,DAEWOO 2426,Daewoo,MOL,mol
+9768382,2017,ig17,91,89,16,DAEWOO 2427,Daewoo,Sovcomflot,sovcomflot
+9768394,2017,ig17,91,89,17,DAEWOO 2428,Daewoo,Sovcomflot,sovcomflot
+9768526,2017,ig17,91,89,18,DAEWOO 2429,Daewoo,Sovcomflot,sovcomflot
+9750660,2017,ig17,91,89,21,DAEWOO 2432,Daewoo,Dynagas,dynagas
+9758076,2017,ig17,91,89,25,DAEWOO 2436,Daewoo,BW,bw
+9766530,2017,ig17,91,89,27,DAEWOO 2441,Daewoo,BP,bp
+9766542,2017,ig17,91,89,28,DAEWOO 2442,Daewoo,BP,bp
+9766554,2017,ig17,91,89,29,DAEWOO 2443,Daewoo,BP,bp
+9766566,2017,ig17,91,89,30,DAEWOO 2444,Daewoo,BP,bp
+9770933,2017,ig17,91,89,39,DAEWOO 2454,Daewoo,Teekay,teekay
+9770945,2017,ig17,91,89,40,DAEWOO 2455,Daewoo,Teekay,teekay
+9767950,2017,ig17,92,90,3,DAEWOO 2458,Daewoo,"Maran G.M, Nakilat","maran g.m, nakilat"
+9767962,2017,ig17,92,90,4,DAEWOO 2459,Daewoo,Maran Gas Maritime,maran gas maritime
+9766889,2017,ig17,92,90,5,DAEWOO 2460,Daewoo,Chandris Group,chandris group
+9771080,2017,ig17,92,90,6,DAEWOO 2461,Daewoo,Teekay,teekay
+9771913,2017,ig17,92,90,7,DAEWOO 2462,Daewoo,Mitsui & Co,mitsui & co
+9785158,2017,ig17,92,90,8,DAEWOO 2464,Daewoo,Chandris Group,chandris group
+9792591,2017,ig17,92,90,12,DAEWOO 2488,Daewoo,BW,bw
+9780354,2017,ig17,92,90,15,FSRU ESPERANZA,Hyundai,Hoegh,hoegh
+9750232,2017,ig17,92,90,18,HUDONG- ZHONGHUA H1664A,Hudong- Zhonghua,Teekay,teekay
+9750244,2017,ig17,92,90,19,HUDONG- ZHONGHUA H1665A,Hudong- Zhonghua,Teekay,teekay
+9748904,2017,ig17,92,90,28,HYUNDAI ULSAN 2801,Hyundai,GasLog,gaslog
+9822451,2017,ig17,92,90,29,HYUNDAI ULSAN 2909,Hyundai,Hoegh,hoegh
+9758844,2017,ig17,93,91,10,JMU TSU 5073,Japan Marine,MOL,mol
+9759240,2017,ig17,93,91,14,KAWASAKI SAKAIDE 1728,Kawasaki Sakaide,Mitsui & Co,mitsui & co
+9791200,2017,ig17,93,91,17,KAWASAKI SAKAIDE 1734,Kawasaki Sakaide,,
+9791212,2017,ig17,93,91,18,KAWASAKI SAKAIDE 1735,Kawasaki Sakaide,,
+9770438,2017,ig17,93,91,23,MITSUBISHI NAGASAKI 2321,Mitsubishi,NYK,nyk
+9770440,2017,ig17,93,91,24,MITSUBISHI NAGASAKI 2322,Mitsubishi,Mitsui & Co,mitsui & co
+9774628,2017,ig17,93,91,25,MITSUBISHI NAGASAKI 2323,Mitsubishi,MOL,mol
+9779226,2017,ig17,93,91,26,MITSUBISHI NAGASAKI 2324,Mitsubishi,NYK,nyk
+9779238,2017,ig17,93,91,27,MITSUBISHI NAGASAKI 2325,Mitsubishi,NYK,nyk
+9796781,2017,ig17,93,91,28,MITSUBISHI NAGASAKI 2326,Mitsubishi,MOL,mol
+9796793,2017,ig17,93,91,29,MITSUBISHI NAGASAKI 2327,Mitsubishi,NYK,nyk
+9709025,2017,ig17,94,92,5,SAMSUNG 2107,Samsung,Flex LNG,flex lng
+9709037,2017,ig17,94,92,6,SAMSUNG 2108,Samsung,Flex LNG,flex lng
+9744013,2017,ig17,94,92,7,SAMSUNG 2130,Samsung,GasLog,gaslog
+9760768,2017,ig17,94,92,9,SAMSUNG 2148,Samsung,Mitsui & Co,mitsui & co
+9760770,2017,ig17,94,92,10,SAMSUNG 2149,Samsung,Mitsui & Co,mitsui & co
+9760782,2017,ig17,94,92,11,SAMSUNG 2150,Samsung,Mitsui & Co,mitsui & co
+9792606,2018,ig18,97,95,6,BW IRIS,Daewoo,BW,bw
+9766578,2018,ig18,97,95,17,DAEWOO 2445,Daewoo,BP,bp
+9766580,2018,ig18,97,95,18,DAEWOO 2446,Daewoo,BP,bp
+9810367,2018,ig18,97,95,19,DAEWOO 2466,Daewoo,Maritima Del Norte,maritima del norte
+9810379,2018,ig18,97,95,20,DAEWOO 2467,Daewoo,Maran Gas Maritime,maran gas maritime
+9825427,2018,ig18,97,95,27,FLEX CONSTELLATION,Daewoo,Frontline Management,frontline management
+9825439,2018,ig18,97,95,28,FLEX COURAGEOUS,Daewoo,Frontline Management,frontline management
+9744025,2018,ig18,97,95,34,GASLOG GLADSTONE,Samsung,GasLog,gaslog
+9816763,2018,ig18,98,96,3,GASLOG WINDSOR,Samsung,GasLog,gaslog
+9834296,2018,ig18,98,96,8,HUDONG- ZHONGHUA H1810A,Hudong- Zhonghua,MOL,mol
+9823883,2018,ig18,98,96,14,HYUNDAI ULSAN 2945,Hyundai,Kolin / Kalyon,kolin / kalyon
+9831220,2018,ig18,98,96,15,HYUNDAI ULSAN 2963,Hyundai,Knutsen OAS,knutsen oas
+9825568,2018,ig18,98,96,16,HYUNDAI ULSAN 2964,Hyundai,Knutsen OAS,knutsen oas
+9837066,2018,ig18,98,96,17,HYUNDAI ULSAN 2993,Hyundai,Triumph Offshore Pvt Ltd,triumph offshore pvt ltd
+9759252,2018,ig18,98,96,29,KAWASAKI SAKAIDE 1729,Kawasaki Sakaide,Mitsui & Co,mitsui & co
+9753014,2018,ig18,99,97,4,MARAN GAS CHIOS,Daewoo,Maran Gas Maritime,maran gas maritime
+9753026,2018,ig18,99,97,7,MARAN GAS SYROS,Daewoo,Maran Gas Maritime,maran gas maritime
+9810020,2018,ig18,99,97,17,MITSUBISHI NAGASAKI 2332,Mitsubishi,0,
+9750725,2018,ig18,99,97,19,NIKOLAY YEVGENOV,Daewoo,Teekay,teekay
+9750256,2018,ig18,99,97,24,PAN AFRICA,Hudong- Zhonghua,Teekay,teekay
+9810549,2018,ig18,99,97,28,PRISM AGILITY,Hyundai,SK Shipping,sk shipping
+9810551,2018,ig18,99,97,29,PRISM BRILLIANCE,Hyundai,SK Shipping,sk shipping
+9819650,2018,ig18,100,98,1,SAMSUNG 2213,Samsung,GasLog,gaslog
+9820013,2018,ig18,100,98,2,SAMSUNG 2220,Samsung,Hoegh,hoegh
+9781918,2018,ig18,100,98,3,SEAN SPIRIT,Hyundai,Teekay,teekay
+9844863,2019,ig19,62,120,10,DAEWOO 2469,Daewoo,Maran Gas Maritime,maran gas maritime
+9820843,2019,ig19,62,120,11,DAEWOO 2477,Daewoo,Maran Gas Maritime,maran gas maritime
+9845013,2019,ig19,62,120,12,DAEWOO 2478,Daewoo,Maran Gas Maritime,maran gas maritime
+9854612,2019,ig19,62,120,15,DAEWOO 2483,Daewoo,Alpha Tankers,alpha tankers
+9854624,2019,ig19,62,120,16,DAEWOO 2484,Daewoo,Alpha Tankers,alpha tankers
+9859753,2019,ig19,62,120,18,DAEWOO 2486,Daewoo,Maran Gas Maritime,maran gas maritime
+9850678,2019,ig19,62,120,21,DAEWOO 2491,Daewoo,BW,bw
+9877133,2019,ig19,62,120,25,DAEWOO 2498,Daewoo,MOL,mol
+9857377,2019,ig19,62,120,30,FLEX AMBER,Hyundai,Flex LNG,flex lng
+9857365,2019,ig19,62,120,31,FLEX AUROA,Hyundai,Flex LNG,flex lng
+9862308,2019,ig19,62,121,1,FLEX FREEDOM,Daewoo,Frontline Management,frontline management
+9851634,2019,ig19,62,121,2,FLEX RELIANCE,Daewoo,Flex LNG,flex lng
+9851646,2019,ig19,62,121,3,FLEX RESOLUTE,Daewoo,Flex LNG,flex lng
+9834301,2019,ig19,62,121,14,HUDONG- ZHONGHUA H1811A,Hudong- Zhonghua,MOL,mol
+9834313,2019,ig19,62,121,15,HUDONG- ZHONGHUA H1812A,Hudong- Zhonghua,MOL,mol
+9834325,2019,ig19,62,121,16,HUDONG- ZHONGHUA H1813A,Hudong- Zhonghua,MOL,mol
+9864746,2019,ig19,62,121,17,HYUNDAI SAMHO 8007,Hyundai,Sovcomflot,sovcomflot
+9862487,2019,ig19,62,121,19,HYUNDAI SAMHO 8029,Hyundai,NYK,nyk
+9852975,2019,ig19,62,121,24,HYUNDAI SAMHO S970,Hyundai,NYK,nyk
+9845764,2019,ig19,62,121,25,HYUNDAI ULSAN 3020,Hyundai,TMS Cardiff Gas,tms cardiff gas
+9845776,2019,ig19,62,121,26,HYUNDAI ULSAN 3021,Hyundai,TMS Cardiff Gas,tms cardiff gas
+9845788,2019,ig19,62,121,27,HYUNDAI ULSAN 3022,Hyundai,TMS Cardiff Gas,tms cardiff gas
+9864667,2019,ig19,62,121,28,HYUNDAI ULSAN 3037,Hyundai,TMS Cardiff Gas,tms cardiff gas
+9859820,2019,ig19,63,122,1,HYUNDAI ULSAN 3095,Hyundai,Turkiye Petrolleri,turkiye petrolleri
+9861031,2019,ig19,63,122,2,HYUNDAI ULSAN 3096,Hyundai,Thenamaris,thenamaris
+9862891,2019,ig19,63,122,3,HYUNDAI ULSAN 3105,Hyundai,Capital Ship Management,capital ship management
+9862906,2019,ig19,63,122,4,HYUNDAI ULSAN 3106,Hyundai,Capital Ship Management,capital ship management
+9778923,2019,ig19,63,122,22,MARVEL SWAN,Imabari,K Line,k line
+9854935,2019,ig19,63,122,31,SAMSUNG 2255,Samsung,Jawa Satu Regas PT,jawa satu regas pt
+9855812,2019,ig19,63,123,1,SAMSUNG 2262,Samsung,GasLog,gaslog
+9851787,2019,ig19,63,123,2,SAMSUNG 2271,Daewoo,Cardiff Marine,cardiff marine
+9853137,2019,ig19,63,123,3,SAMSUNG 2274,Samsung,GasLog,gaslog
+9862346,2019,ig19,63,123,4,SAMSUNG 2275,Samsung,TMS Cardiff Gas,tms cardiff gas
+9863182,2019,ig19,63,123,5,SAMSUNG 2276,Samsung,TMS Cardiff Gas,tms cardiff gas
+9864784,2019,ig19,63,123,6,SAMSUNG 2297,Samsung,Celsius Shipping,celsius shipping
+9864796,2019,ig19,63,123,7,SAMSUNG 2298,Samsung,Celsius Shipping,celsius shipping
+9864916,2019,ig19,63,123,8,SAMSUNG 2300,Samsung,GasLog,gaslog
+9864928,2019,ig19,63,123,9,SAMSUNG 2301,Samsung,GasLog,gaslog
+9849887,2019,ig19,63,123,17,SCF LA PEROUSE,Hyundai,Sovcomflot,sovcomflot
+9854765,2019,ig19,63,123,19,TRAIANO KNUTSEN,Hyundai,Knutsen OAS,knutsen oas
+9854363,2020,ig20,60,119,11,Daewoo 2481,Daewoo,Minerva Marine,minerva marine
+9854375,2020,ig20,60,119,12,Daewoo 2482,Daewoo,Minerva Marine,minerva marine
+9859739,2020,ig20,60,119,14,Daewoo 2485,Daewoo,Alpha Gas,alpha gas
+9859741,2020,ig20,60,119,15,Daewoo 2487,Daewoo,Maran Gas Maritime,maran gas maritime
+9873840,2020,ig20,60,119,16,Daewoo 2496,Daewoo,BW,bw
+9873852,2020,ig20,60,119,17,Daewoo 2497,Daewoo,BW,bw
+9877145,2020,ig20,60,119,19,Daewoo 2499,Daewoo,MOL,mol
+9881201,2020,ig20,60,119,20,Daewoo 2500,Daewoo,Alpha Gas,alpha gas
+9861809,2020,ig20,61,120,6,Hudong Zhonghua H1786A,Hudong- Zhonghua,Dynagas,dynagas
+9861811,2020,ig20,61,120,7,Hudong Zhonghua H1787A,Hudong- Zhonghua,Dynagas,dynagas
+9879698,2020,ig20,61,120,12,Adamastos,Hyundai,Capital Gas,capital gas
+9862920,2020,ig20,61,120,14,Aristarchos,Hyundai,Capital Gas,capital gas
+9884021,2020,ig20,61,120,18,Asterix I,Hyundai,Capital Gas,capital gas
+9862918,2020,ig20,61,120,19,Attalos,Hyundai,Capital Gas,capital gas
+9869306,2020,ig20,61,120,21,Cobia LNG,Hyundai,TMS Cardiff Gas,tms cardiff gas
+9869265,2020,ig20,61,120,23,Cool Racer,Hyundai,Thenamaris,thenamaris
+9862475,2020,ig20,61,120,27,Flex Vigilant,Hyundai,FLEX LNG,flex lng
+9862463,2020,ig20,61,121,1,Flex Volunter,Hyundai,FLEX LNG,flex lng
+9870525,2020,ig20,61,121,9,Hyundai Samho 8008,Hyundai,Sovcomflot,sovcomflot
+9874454,2020,ig20,61,121,11,Hyundai Samho 8030,Hyundai,N.Y.K. Line,n.y.k. line
+9874466,2020,ig20,61,121,12,Hyundai Samho 8031,Hyundai,N.Y.K. Line,n.y.k. line
+9872987,2020,ig20,61,121,13,Hyundai Samho 8039,Hyundai,Consolidated Marine,consolidated marine
+9872999,2020,ig20,61,121,14,Hyundai Samho 8040,Hyundai,Consolidated Marine,consolidated marine
+9872901,2020,ig20,61,121,22,Hyundai Ulsan 3039,Hyundai,TMS Cardiff Gas,tms cardiff gas
+9872949,2020,ig20,61,121,25,Hyundai Ulsan 3112,Hyundai,TMS Cardiff Gas,tms cardiff gas
+9870159,2020,ig20,62,122,21,Samsung 2302,Samsung,N.Y.K. Line,n.y.k. line
+9869942,2020,ig20,62,122,22,Samsung 2304,Samsung,Minerva Marine,minerva marine
+9874480,2020,ig20,62,122,24,Samsung 2306,Samsung,N.Y.K. Line,n.y.k. line
+9874492,2020,ig20,62,122,25,Samsung 2307,Samsung,N.Y.K. Line,n.y.k. line
+9875800,2020,ig20,62,122,26,Samsung 2308,Samsung,TMS Cardiff Gas,tms cardiff gas
+9876660,2020,ig20,62,122,27,Samsung 2311,Samsung,Gaslog LNG Services,gaslog lng services
+9876737,2020,ig20,62,123,1,Samsung 2312,Samsung,Gaslog LNG Services,gaslog lng services
+9883742,2021,ig21,65,129,18,Daewoo 2504,Daewoo,Maran Gas Maritime Inc.,maran gas maritime inc.
+9887217,2021,ig21,65,129,19,Daewoo 2506,Daewoo,Maran Gas Maritime Inc.,maran gas maritime inc.
+9901350,2021,ig21,65,129,20,Daewoo 2508,Daewoo,Maran Gas Maritime Inc.,maran gas maritime inc.
+9896921,2021,ig21,65,129,21,Daewoo 2509,Daewoo,BW,bw
+9896933,2021,ig21,65,129,22,Daewoo 2510,Daewoo,BW,bw
+9918004,2021,ig21,65,129,23,Daewoo 2514,Daewoo,Sovcomflot,sovcomflot
+9878888,2021,ig21,66,130,3,Hudong- Zhonghua H1828A,Hudong- Zhonghua,China State Shipbuilding Corp.,china state shipbuilding corp.
+9892121,2021,ig21,66,130,4,Hudong- Zhonghua H1829A,Hudong- Zhonghua,"Cosco Shanghai, Cosco Oil Shipping, Jiafu Shipping","cosco shanghai, cosco oil shipping, jiafu shipping"
+9892133,2021,ig21,66,130,5,Hudong- Zhonghua H1830A,Hudong- Zhonghua,"Cosco Shanghai, Cosco Oil Shipping, Jiafu Shipping","cosco shanghai, cosco oil shipping, jiafu shipping"
+9902756,2021,ig21,66,131,1,Hyundai Samho 8026,Hyundai,H-Line Shipping,h-line shipping
+9904170,2021,ig21,66,131,3,Hyundai Samho 8091,Hyundai,Knutsen,knutsen
+9904194,2021,ig21,66,131,4,Hyundai Samho 8093,Hyundai,Knutsen,knutsen
+9904209,2021,ig21,66,131,5,Hyundai Samho 8094,Hyundai,Knutsen,knutsen
+9884473,2021,ig21,66,131,6,Hyundai Samho S971,Hyundai,France LNG Shipping,france lng shipping
+9886732,2021,ig21,66,131,7,Hyundai Ulsan 3137,Hyundai,Dynacom,dynacom
+9886744,2021,ig21,66,131,8,Hyundai Ulsan 3138,Hyundai,Dynacom,dynacom
+9902902,2021,ig21,66,131,9,Hyundai Ulsan 3185,Hyundai,Korea Line Corp.,korea line corp.
+9902914,2021,ig21,66,131,10,Hyundai Ulsan 3186,Hyundai,Korea Line Corp.,korea line corp.
+9902926,2021,ig21,66,131,11,Hyundai Ulsan 3187,Hyundai,Korea Line Corp.,korea line corp.
+9902938,2021,ig21,66,131,12,Hyundai Ulsan 3188,Hyundai,Korea Line Corp.,korea line corp.
+9922976,2021,ig21,66,131,13,Hyundai Ulsan 3243,Hyundai,Knutsen,knutsen
+9789037,2021,ig21,66,131,23,Imabari Saijo 8215,Imabari,Unknown,
+9789049,2021,ig21,66,131,24,Imabari Saijo 8216,Imabari,Unknown,
+9789051,2021,ig21,66,131,25,Imabari Saijo 8217,Imabari,Unknown,
+9884174,2021,ig21,67,132,14,Hyundai Samho 8032,Samsung,France LNG Shipping,france lng shipping
+9903437,2021,ig21,67,132,15,Samsung 2316,Samsung,Sinokor,sinokor
+9903449,2021,ig21,67,132,16,Samsung 2317,Samsung,Sinokor,sinokor
+9903451,2021,ig21,67,132,17,Samsung 2318,Samsung,Sinokor,sinokor
+9888766,2021,ig21,67,132,18,Samsung 2319,Samsung,Nisshin Shipping,nisshin shipping
+9885855,2021,ig21,67,132,19,Samsung 2332,Samsung,Minerva,minerva
+9889904,2021,ig21,67,132,20,Samsung 2336,Samsung,J.P.Morgan,j.p.morgan
+9889916,2021,ig21,67,132,21,Samsung 2337,Samsung,J.P.Morgan,j.p.morgan
+9896452,2021,ig21,67,133,1,Samsung 2365,Samsung,MISC,misc
+9948695,2022,ig22,63,126,1,Alexandre Dumas,Hyundai,Sovcomflot,sovcomflot
+9904546,2022,ig22,63,126,2,Alexey Kosygin,Samsung,Sovcomflot,sovcomflot
+9943841,2022,ig22,63,126,4,Amore Mio I,Hyundai,Capital Gas,capital gas
+9943853,2022,ig22,63,126,6,Axios II,Hyundai,Capital Gas,capital gas
+9918145,2022,ig22,63,126,12,El Ferrol Knutsen,Hyundai,Knutsen OAS Shipping,knutsen oas shipping
+9918157,2022,ig22,63,126,13,Extremedura Knutsen,Hyundai,Knutsen OAS Shipping,knutsen oas shipping
+9922988,2022,ig22,63,126,15,Grazyna Gesicka,Hyundai,Knutsen OAS Shipping,knutsen oas shipping
+9918028,2022,ig22,63,126,32,N/B Daewoo (DSME),Daewoo,Mitsui OSK Lines,mitsui osk lines
+9918030,2022,ig22,63,126,33,N/B Daewoo (DSME),Daewoo,Mitsui OSK Lines,mitsui osk lines
+9918042,2022,ig22,63,126,34,N/B Daewoo (DSME),Daewoo,Mitsui OSK Lines,mitsui osk lines
+9918054,2022,ig22,63,126,35,N/B Daewoo (DSME),Daewoo,Mitsui OSK Lines,mitsui osk lines
+9918016,2022,ig22,63,127,19,N/B Daewoo (DSME) Geoje 2515,Daewoo,Sovcomflot,sovcomflot
+9941013,2022,ig22,63,127,20,N/B Daewoo (DSME) Geoje 2521,Daewoo,Hyundai LNG Shipping,hyundai lng shipping
+9917543,2022,ig22,64,128,16,N/B Hyundai HI (Ulsan) Ulsan 3189,Hyundai,Unknown,
+9917555,2022,ig22,64,128,17,N/B Hyundai HI (Ulsan) Ulsan 3190,Hyundai,Unknown,
+9943475,2022,ig22,64,128,23,N/B Hyundai HI (Ulsan) Ulsan 3290,Hyundai,Dynagas Ltd,dynagas ltd
+9943487,2022,ig22,64,128,24,N/B Hyundai HI (Ulsan) Ulsan 3291,Hyundai,Dynagas Ltd,dynagas ltd
+9904675,2022,ig22,65,130,38,N/B Samsung HI / Zvezda Shipbuilding 042,Samsung,Smart LNG,smart lng
+9904687,2022,ig22,65,131,1,N/B Samsung HI / Zvezda Shipbuilding 043,Samsung,Smart LNG,smart lng
+9904699,2022,ig22,65,131,2,N/B Samsung HI / Zvezda Shipbuilding 044,Samsung,Smart LNG,smart lng
+9904704,2022,ig22,65,131,3,N/B Samsung HI / Zvezda Shipbuilding 045,Samsung,Smart LNG,smart lng
+9896440,2022,ig22,65,131,8,N/B Samsung HI Geoje 2364,Samsung,MISC,misc
+9924869,2022,ig22,65,131,10,N/B Samsung HI Geoje 2425,Samsung,Maran Gas Maritime,maran gas maritime
+9945435,2022,ig22,65,131,11,N/B Samsung HI Geoje 2459,Samsung,Celsius Tankers,celsius tankers
+9917567,2022,ig22,66,132,6,SM Golden Eagle,Hyundai,Korea Line LNG,korea line lng
+9917579,2022,ig22,66,132,7,SM Kestrel,Hyundai,Korea Line LNG,korea line lng
+9946350,2023,ig23,71,141,3,Hull 8101,Hyundai,Knutsen OAS,knutsen oas
+9953523,2023,ig23,71,141,17,Hull 2582,Samsung,NYK Line,nyk line
+9945447,2023,ig23,71,141,31,Hull 2460,Samsung,Celsius Shipping,celsius shipping
+9945459,2023,ig23,71,141,32,Hull 2461,Samsung,Celsius Shipping,celsius shipping
+9948700,2023,ig23,72,142,3,Hull 8107,Hyundai,Alpha Gas,alpha gas
+9948724,2023,ig23,72,142,6,Hull 2584,Samsung,Celsius Shipping,celsius shipping
+9958286,2023,ig23,72,142,7,Aktoras,Hyundai,Capital Gas,capital gas
+9964182,2023,ig23,72,142,11,Hull 8173,Hyundai,SK Shipping,sk shipping
+9937945,2023,ig23,72,142,12,Hull 3294,Hyundai,Hyundai LNG Shipping,hyundai lng shipping
+9928061,2023,ig23,72,142,15,Hull 2393,Samsung,Unknown,
+9928073,2023,ig23,72,142,16,Hull 2394,Samsung,Unknown,
+9928085,2023,ig23,72,142,17,Hull 2395,Samsung,Unknown,
+9928097,2023,ig23,72,142,18,Hull 2396,Samsung,Unknown,
+9957737,2023,ig23,72,142,19,Apostolos,Hyundai,Capital Gas,capital gas
+9926714,2023,ig23,72,142,20,Hull 8100,Hyundai,Knutsen OAS,knutsen oas
+9926922,2023,ig23,72,142,21,Hull 3223,Hyundai,Global Meridian,global meridian
+9926908,2023,ig23,72,142,25,Hull 3221,Hyundai,Pan Ocean,pan ocean
+9926910,2023,ig23,72,142,27,Hull 3222,Hyundai,Pan Ocean,pan ocean
+9918793,2023,ig23,72,142,34,Hull 048,Zvezda Shipbuilding,Smart LNG,smart lng
+9918808,2023,ig23,72,142,35,Hull 049,Zvezda Shipbuilding,Smart LNG,smart lng
+9957725,2023,ig23,72,142,36,Assos,Hyundai,Capital Gas,capital gas
+9941518,2023,ig23,72,142,38,Hull 2473,Samsung,Maran Gas Maritime,maran gas maritime
+9941520,2023,ig23,72,142,39,Hull 2474,Samsung,Maran Gas Maritime,maran gas maritime
+9937957,2023,ig23,72,142,40,Hull 3295,Hyundai,Hyundai LNG Shipping,hyundai lng shipping
+9958298,2023,ig23,72,143,8,Hull 2523,Daewoo,MOL,mol
+9958303,2023,ig23,72,143,9,Hull 2524,Daewoo,MOL,mol
+9956953,2023,ig23,72,143,10,Hull 2527,Daewoo,MOL,mol
+9958315,2023,ig23,72,143,11,Hull 2525,Daewoo,MOL,mol
+9953535,2023,ig23,72,143,12,Hull 2583,Samsung,NYK Line,nyk line
+9963853,2023,ig23,72,143,13,Hull 2604,Samsung,NYK Line,nyk line
+9937969,2023,ig23,72,143,14,Hull 3296,Hyundai,Hyundai LNG Shipping,hyundai lng shipping
+9962407,2023,ig23,72,143,15,Hull 2532,Daewoo,GasLog,gaslog
+9962419,2023,ig23,72,143,16,Hull 2533,Daewoo,GasLog,gaslog
+9946829,2023,ig23,72,143,17,Hull 2579,Samsung,Celsius Shipping,celsius shipping
+9947691,2023,ig23,72,143,18,Hull 2522,Daewoo,Hyundai LNG Shipping,hyundai lng shipping
+9947598,2023,ig23,72,143,20,Hull 3297,Hyundai,Hyundai LNG Shipping,hyundai lng shipping
+9953248,2023,ig23,72,143,21,Hull H1790A,Hudong-Zhonghua,MOL & CSLNG JV,mol & cslng jv
+9976903,2023,ig23,72,143,26,Hull 2546,Daewoo,H-Line/Pan Ocean/SK,h-line/pan ocean/sk
+9953250,2023,ig23,72,143,28,Hull H1791A,Hudong-Zhonghua,MOL & CSLNG JV,mol & cslng jv
+9947512,2023,ig23,72,143,33,Hull 3225,Hyundai,Pan Ocean,pan ocean
+9977220,2023,ig23,72,143,40,Hull 2596,Samsung,Oceonix Services Ltd,oceonix services ltd
+9948736,2023,ig23,73,144,3,Hull 2585,Samsung,Celsius Shipping,celsius shipping
+9947603,2023,ig23,73,144,4,Hull 3298,Hyundai,Hyundai LNG Shipping,hyundai lng shipping
+9918779,2023,ig23,73,144,8,Hull 046,Zvezda Shipbuilding,Smart LNG,smart lng
+9918781,2023,ig23,73,144,9,Hull 047,Zvezda Shipbuilding,Smart LNG,smart lng
+9956599,2023,ig23,73,144,14,Hull 2593,Samsung,Global Meridian,global meridian
+9958846,2023,ig23,73,144,15,Hull 2600,Samsung,Global Meridian,global meridian
+9956604,2023,ig23,73,144,16,Hull 2594,Samsung,Global Meridian,global meridian
+9958640,2023,ig23,73,144,28,Hull H1834A,Hudong-Zhonghua,United Liquefied Gas,united liquefied gas
+9958652,2023,ig23,73,144,29,Hull H1835A,Hudong-Zhonghua,United Liquefied Gas,united liquefied gas
+9977232,2023,ig23,73,144,31,Hull 2597,Samsung,Oceonix Services Ltd,oceonix services ltd
+9956587,2023,ig23,73,144,32,Hull 2592,Samsung,Global Meridian,global meridian
+9963449,2023,ig23,73,144,39,Hull 2536,Daewoo,MOL,mol
+9946362,2023,ig23,73,145,20,Hull 8102,Hyundai,Knutsen OAS,knutsen oas
+9976915,2023,ig23,73,145,24,Hull 2547,Daewoo,H-Line/Pan Ocean/SK,h-line/pan ocean/sk
+9965423,2024,ig24,72,143,6,Jiangnan H2700,Jiangnan,ADNOC L&S,adnoc l&s
+9965435,2024,ig24,72,143,7,Jiangnan H2701,Jiangnan,ADNOC L&S,adnoc l&s
+9972945,2024,ig24,72,143,8,Jiangnan H2702,Jiangnan,ADNOC L&S,adnoc l&s
+9960588,2024,ig24,72,143,9,Hull 2530,Hanwha Ocean,BW,bw
+9960590,2024,ig24,72,143,10,Hull 2531,Hanwha Ocean,BW,bw
+9968932,2024,ig24,72,143,11,Hull 2544,Hanwha Ocean,BW,bw
+9968944,2024,ig24,72,143,12,Hull 2545,Hanwha Ocean,BW,bw
+9958999,2024,ig24,72,143,13,Hull 2598,Samsung Heavy Industries,Celsius Shipping,celsius shipping
+9959008,2024,ig24,72,143,14,Hull 2599,Samsung Heavy Industries,Celsius Shipping,celsius shipping
+9969223,2024,ig24,72,143,15,Hull 2619,Samsung Heavy Industries,Celsius Shipping,celsius shipping
+9970650,2024,ig24,72,143,16,Dalian No 1 G175K-1,Dalian Shipbuilding Industry Co,China Merchants Energy Shipping,china merchants energy shipping
+9970662,2024,ig24,72,143,17,Dalian No 1 G175K-2,Dalian Shipbuilding Industry Co,China Merchants Energy Shipping,china merchants energy shipping
+9989118,2024,ig24,72,143,18,Dalian No 1 G175K-3,Dalian Shipbuilding Industry Co,China Merchants Energy Shipping,china merchants energy shipping
+9976147,2024,ig24,72,143,20,Kool Panther,Hyundai Heavy Industries Group,CoolCo,coolco
+9976135,2024,ig24,72,143,21,Kool Tiger,Hyundai Heavy Industries Group,CoolCo,coolco
+9967330,2024,ig24,72,143,22,Clean Levant,Hyundai Heavy Industries Group,Dynagas,dynagas
+9967328,2024,ig24,72,143,23,Clean Mistral,Hyundai Heavy Industries Group,Dynagas,dynagas
+9967342,2024,ig24,72,143,24,Clean Srocco,Hyundai Heavy Industries Group,Dynagas,dynagas
+9968451,2024,ig24,72,143,25,Hull 8177,Hyundai Heavy Industries Group,European owner,european owner
+9968463,2024,ig24,72,143,26,Hull 8178,Hyundai Heavy Industries Group,European owner,european owner
+9962421,2024,ig24,72,143,27,Hull 2534,Hanwha Ocean,Gaslog,gaslog
+9962433,2024,ig24,72,143,28,Hull 2535,Hanwha Ocean,Gaslog,gaslog
+9972359,2024,ig24,72,143,29,HL Alyssa Warner,Samsung Heavy Industries,H-Line Shipping,h-line shipping
+9972361,2024,ig24,72,143,30,HL Edward Austin,Samsung Heavy Industries,H-Line Shipping,h-line shipping
+9972373,2024,ig24,72,143,31,HL Sea Eagle,Samsung Heavy Industries,H-Line Shipping,h-line shipping
+9982677,2024,ig24,73,144,1,Al-Kheesha,Samsung Heavy Industries,H-Line Shipping,h-line shipping
+9982689,2024,ig24,73,144,2,Hull 2612,Samsung Heavy Industries,H-Line Shipping,h-line shipping
+9974149,2024,ig24,73,144,3,Hull 2631,Samsung Heavy Industries,H-Line Shipping,h-line shipping
+9974151,2024,ig24,73,144,4,Hull 2631,Hyundai Heavy Industries Group,H-Line Shipping,h-line shipping
+9975040,2024,ig24,73,144,5,Hull 8170,Hyundai Heavy Industries Group,Hyundai Glovis,hyundai glovis
+9947615,2024,ig24,73,144,6,Puteri Mayang,Hyundai Heavy Industries Group,Hyundai LNG Shipping,hyundai lng shipping
+9958858,2024,ig24,73,144,9,Hull 2601,Samsung Heavy Industries,JP Morgan,jp morgan
+9977244,2024,ig24,73,144,10,Hull 2634,Samsung Heavy Industries,JP Morgan,jp morgan
+9977256,2024,ig24,73,144,11,Hull 2637,Samsung Heavy Industries,JP Morgan,jp morgan
+9977268,2024,ig24,73,144,12,Hull 2638,Samsung Heavy Industries,JP Morgan,jp morgan
+9977270,2024,ig24,73,144,13,Hull 2641,Samsung Heavy Industries,JP Morgan,jp morgan
+9977282,2024,ig24,73,144,14,Hull 2642,Samsung Heavy Industries,JP Morgan,jp morgan
+9977294,2024,ig24,73,144,15,Hull 2643,Samsung Heavy Industries,JP Morgan,jp morgan
+9977309,2024,ig24,73,144,16,Hull 2644,Samsung Heavy Industries,JP Morgan,jp morgan
+9977311,2024,ig24,73,144,17,Hull 2645,Samsung Heavy Industries,JP Morgan,jp morgan
+9947639,2024,ig24,73,144,18,Orion Gaugin,Hyundai Heavy Industries Group,JP Morgan,jp morgan
+9947627,2024,ig24,73,144,19,Orion Hugo,Hyundai Heavy Industries Group,JP Morgan,jp morgan
+9997701,2024,ig24,73,144,20,Hull H1894A,Hudong-Zhonghua,"K Line, China Merchants Energy Shipping, CMC","k line, china merchants energy shipping, cmc"
+9997672,2024,ig24,73,144,21,Hull H1895A,Hudong-Zhonghua,"K Line, China Merchants Energy Shipping, CMC","k line, china merchants energy shipping, cmc"
+9997684,2024,ig24,73,144,22,Hull H1896A,Hudong-Zhonghua,"K Line, China Merchants Energy Shipping, CMC","k line, china merchants energy shipping, cmc"
+9976927,2024,ig24,73,144,25,Hull 2548,Hanwha Ocean,K3 Consortium,k3 consortium
+9976812,2024,ig24,73,144,26,Hull 2602,Samsung Heavy Industries,K3 Consortium,k3 consortium
+9976824,2024,ig24,73,144,27,Hull 2603,Samsung Heavy Industries,K3 Consortium,k3 consortium
+9975507,2024,ig24,73,145,1,Hull 3380,Hyundai Heavy Industries Group,Knutsen OAS,knutsen oas
+9975519,2024,ig24,73,145,2,Hull 3381,Hyundai Heavy Industries Group,Knutsen OAS,knutsen oas
+9981374,2024,ig24,73,145,3,Hull 3382,Hyundai Heavy Industries Group,Knutsen OAS,knutsen oas
+9981386,2024,ig24,73,145,4,Hull 3383,Hyundai Heavy Industries Group,Knutsen OAS,knutsen oas
+9981398,2024,ig24,73,145,5,Hull 3384,Hyundai Heavy Industries Group,Knutsen OAS,knutsen oas
+9969388,2024,ig24,73,145,7,Hull 8180,Hyundai Heavy Industries Group,Knutsen OAS,knutsen oas
+9972218,2024,ig24,73,145,8,Hull 8181,Hyundai Heavy Industries Group,Knutsen OAS,knutsen oas
+9961398,2024,ig24,73,145,9,Hull 2537,Hanwha Ocean,Maran Gas Maritime,maran gas maritime
+9961403,2024,ig24,73,145,10,Hull 2538,Hanwha Ocean,Maran Gas Maritime,maran gas maritime
+9963815,2024,ig24,73,145,11,Hull 2539,Hanwha Ocean,Maran Gas Maritime,maran gas maritime
+9963827,2024,ig24,73,145,12,Hull 2540,Hanwha Ocean,Maran Gas Maritime,maran gas maritime
+9986609,2024,ig24,73,145,14,Hull H1797A,Hudong-Zhonghua,"MISC, NYK Line, K Line, China LNG","misc, nyk line, k line, china lng"
+9986611,2024,ig24,73,145,15,Hull H1798A,Hudong-Zhonghua,"MISC, NYK Line, K Line, China LNG","misc, nyk line, k line, china lng"
+9970686,2024,ig24,73,145,16,Hull 2551,Hanwha Ocean,MOL,mol
+9961489,2024,ig24,73,145,17,Hull H1881A,Hudong-Zhonghua,MOL,mol
+9961491,2024,ig24,73,145,18,Hull H1882A,Hudong-Zhonghua,MOL,mol
+9953262,2024,ig24,73,145,19,Hull H1792A,Hudong-Zhonghua,"MOL, Cosco Shipping Energy Transportation","mol, cosco shipping energy transportation"
+9953274,2024,ig24,73,145,20,Hull H1793A,Hudong-Zhonghua,"MOL, Cosco Shipping Energy Transportation","mol, cosco shipping energy transportation"
+9980540,2024,ig24,73,145,21,Hull 8049,Hyundai Heavy Industries Group,NYK Line,nyk line
+1023906,2024,ig24,73,145,22,Hull 8238,Hyundai Heavy Industries Group,NYK Line,nyk line
+1023918,2024,ig24,73,145,23,Hull 8239,Hyundai Heavy Industries Group,NYK Line,nyk line
+9975521,2024,ig24,73,145,24,Hull 3370,Hyundai Heavy Industries Group,SK Shipping,sk shipping
+9975533,2024,ig24,73,145,25,Hull 3371,Hyundai Heavy Industries Group,SK Shipping,sk shipping
+9918810,2024,ig24,73,145,28,Hull 050,Zvezda Shipbuilding,Smart LNG,smart lng
+9918846,2024,ig24,73,145,29,Hull 053,Zvezda Shipbuilding,Smart LNG,smart lng
+9918858,2024,ig24,73,145,30,Hull 054,Zvezda Shipbuilding,Smart LNG,smart lng
+9918860,2024,ig24,73,145,31,Hull 055,Zvezda Shipbuilding,Smart LNG,smart lng
+9958664,2024,ig24,74,146,1,Hull H1836A,Hudong-Zhonghua,United Liquefied Gas,united liquefied gas
+1023865,2024,ig24,74,146,2,Hull H1908A,Hudong-Zhonghua,United Liquefied Gas,united liquefied gas

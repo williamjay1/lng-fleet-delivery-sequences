@@ -1,0 +1,86 @@
+source,target,builder,owner,imo,date,basis,y,card
+IGU,2016,Hanwha,sovcomflot,9737187,2017-03,hanhist,0,3
+IGU,2016,Hudong,"mol, china lng",9613161,2016-04,otherhist,1,0
+IGU,2016,Kawasaki,"mol, kepco",9666986,2016-06,icehist,1,0
+IGU,2016,Hanwha,teekay,9681699,2016-07,hanhist,1,0
+IGU,2016,Hudong,china shipping group,9672820,2016-10,otherhist,1,0
+IGU,2016,Hanwha,maran gas maritime,9701217,2016-07,hanhist,1,0
+IGU,2016,Hanwha,maran gas maritime,9732369,2016-12,hanhist,1,0
+IGU,2016,Hudong,china shipping group,9672832,2017-01,otherhist,0,1
+IGU,2016,Hanwha,korea line,9761827,2017-04,hanhist,0,4
+IGU,2016,Hanwha,mol,9713105,2017-10,hanhist,0,6
+IGU,2016,Hanwha,maran gas maritime,9701229,2017-01,hanhist,0,1
+IGU,2016,Hyundai,petronas,9714276,2016-09,otherhist,1,0
+IGU,2016,Hanwha,hyundai lng shipping,9761841,2017-05,hanhist,0,5
+IGU,2016,Hanwha,maran gas maritime,9732371,2017-02,hanhist,0,2
+IGU,2016,Hudong,china shipping group,9672844,2017-06,otherhist,0,6
+IGU,2016,Kawasaki,k line,9698123,2018-03,icehist,0,6
+IGU,2016,Hanwha,korea line,9761839,2017-05,hanhist,0,5
+IGU,2016,Samsung,bw,9724946,2017-03,otherhist,0,3
+IGU,2016,Mitsubishi,"k-line, inpex",9698111,2018-04,icehist,0,6
+IGU,2016,Hyundai,hyproc,9761243,2016-12,otherhist,1,0
+IGU,2016,Hanwha,hyundai lng shipping,9761853,2017-06,hanhist,0,6
+IGU,2016,Samsung,sk shipping,9761815,2018-03,otherhist,0,6
+IGU,2016,Hanwha,teekay,9721401,2017-02,hanhist,0,2
+IGU,2017,Imabari,elcano,9742819,2018-06,icehist,0,6
+IGU,2017,Imabari,elcano,9742807,2018-03,icehist,0,3
+IGU,2017,Hanwha,teekay,9705641,2017-11,hanhist,1,0
+IGU,2017,Hanwha,teekay,9705653,2017-10,hanhist,1,0
+IGU,2017,Hanwha,dynagas,9768368,2017-11,hanhist,1,0
+IGU,2017,Hanwha,dynagas,9768370,2017-11,hanhist,1,0
+IGU,2017,Hanwha,teekay,9750696,2017-12,hanhist,1,0
+IGU,2017,Hanwha,bw,9758064,2018-01,icehist,0,1
+IGU,2017,Hanwha,frontline management,9762261,2018-01,iceextra,0,1
+IGU,2017,Hanwha,frontline management,9762273,2018-01,iceextra,0,1
+IGU,2017,Hanwha,teekay,9770921,2018-02,hanhist,0,2
+IGU,2017,Hudong,teekay,9750220,2017-10,otherhist,1,0
+IGU,2017,Hudong,china shipping group,9694749,2017-09,otherhist,1,0
+IGU,2017,Hudong,china shipping group,9694751,2018-01,otherhist,0,1
+IGU,2017,Hudong,china shipping group,9672818,2018-05,otherhist,0,5
+IGU,2017,Hyundai,hoegh,9762962,2017-04,hanhist,1,0
+IGU,2017,Japan Marine,mol,9736092,2018-10,icehist,0,6
+IGU,2017,Japan Marine,nyk,9752565,2019-04,icehist,0,6
+IGU,2017,Japan Marine,mol,9758832,2019-05,icehist,0,6
+IGU,2017,Hyundai,gazprom jsc,9778313,2018-10,iceextra,0,6
+IGU,2017,Mitsubishi,nyk,9743875,2018-03,icehist,0,3
+IGU,2017,Hyundai,hyproc,9761267,2017-03,otherhist,1,0
+IGU,2017,Samsung,"sk shipping, marubeni",9693161,2017-07,otherhist,1,0
+IGU,2017,Samsung,"sk shipping, marubeni",9693173,2018-01,otherhist,0,1
+IGU,2017,Samsung,golar lng,9785500,2018-09,iceextra,0,6
+IGU,2017,Hyundai,petronas,9756389,2018-04,otherhist,0,4
+Trade,2015,Hyundai,dynagas,9655444,2015-07,archive_links,1,0
+Trade,2015,Hyundai,dynagas,9655456,2016-01,archive_links,0,1
+Trade,2015,Hyundai,bw gas,9640645,2015-09,archive_links,1,0
+Trade,2015,Hyundai,tsakos energy,9659725,2016-10,archive_links,0,6
+Trade,2015,Hyundai,brunei lng,9682552,2015-06,archive_links,1,0
+Trade,2015,Hyundai,bonny gas transport,9692002,2015-12,archive_links,1,0
+Trade,2016,Hyundai,bonny gas transport,9692014,2016-01,archive_links,1,0
+Trade,2016,Hyundai,petronas,9714288,2017-01,archive_links,0,1
+Trade,2016,Hyundai,petronas,9714290,2017-07,archive_links,0,6
+Trade,2016,Hyundai,petronas,9714305,2018-02,archive_links,0,6
+Trade,2016,Hyundai,knutsen,9721724,2016-09,archive_links,1,0
+Trade,2016,Hyundai,knutsen,9721736,2016-11,archive_links,1,0
+Trade,2016,Hyundai,india lng transport,9723801,2016-11,archive_links,1,0
+Trade,2015,Hyundai,maran gas,9650054,2015-09,archive_links,1,0
+Trade,2015,Hyundai,maran gas,9682576,2016-03,archive_links,0,3
+Trade,2015,Hyundai,maran gas,9682588,2016-01,archive_links,0,1
+Trade,2016,Hyundai,maran gas,9682590,2016-05,archive_links,1,0
+Trade,2016,Hyundai,maran gas,9682605,2016-11,archive_links,1,0
+Trade,2016,Hyundai,maran gas,9709489,2016-08,archive_links,1,0
+Trade,2016,Hyundai,maran gas,9709491,2017-01,archive_links,0,1
+Trade,2015,Samsung,golar lng,9655808,2015-11,archive_links,1,0
+Trade,2015,Samsung,gaslog,9638915,2015-04,archive_links,1,0
+Trade,2016,Samsung,gaslog,9687019,2016-03,archive_links,1,0
+Trade,2016,Samsung,gaslog,9687021,2016-06,archive_links,1,0
+Trade,2016,Samsung,gaslog,9707508,2016-09,archive_links,1,0
+Trade,2016,Samsung,gaslog,9707510,2016-10,archive_links,1,0
+Trade,2015,Samsung,chevron,9610767,2015-01,archive_links,1,0
+Trade,2015,Samsung,chevron,9610779,2015-06,archive_links,1,0
+Trade,2015,Samsung,chevron,9680188,2017-02,archive_links,0,6
+Trade,2016,Samsung,chevron,9680190,2017-07,archive_links,0,6
+Trade,2015,Samsung,thenamaris,9640023,2015-01,archive_links,1,0
+Trade,2015,Samsung,bw gas,9684495,2015-08,archive_links,1,0
+Trade,2015,Samsung,bonny gas transport,9690145,2015-11,archive_links,1,0
+Trade,2015,Samsung,bonny gas transport,9690157,2015-12,archive_links,1,0
+Trade,2015,Samsung,bonny gas transport,9690169,2016-06,archive_links,0,6
+Trade,2015,Samsung,bonny gas transport,9690171,2016-06,archive_links,0,6

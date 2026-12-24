@@ -1,0 +1,460 @@
+sample,target,builder,owner,ships,first,last,eligible,tied_min,first_gap,last_gap,low_imo_gap,uniform_gap,minimum
+panel,2018,Hanwha,bp,4,9766530,9766566,1,3,0,1,0,0.25,0
+panel,2018,Hanwha,bw,2,9758076,9792591,1,1,0,3,0,1.5,0
+panel,2018,Hanwha,chandris group,2,9766889,9785158,0,2,0,0,0,0,0
+panel,2018,Hanwha,dynagas,3,9750701,9750660,1,2,0,6,6,2,0
+panel,2018,Hanwha,sovcomflot,3,9768382,9768526,1,2,0,1,0,0.333333333333,0
+panel,2018,Hanwha,teekay,3,9770933,9771080,0,3,0,0,0,0,0
+panel,2018,Hudong,teekay,2,9750232,9750244,0,2,0,0,0,0,0
+panel,2018,Hyundai,hoegh,2,9780354,9822451,0,2,0,0,0,0,0
+panel,2018,Mitsubishi,mol,2,9774628,9796781,1,1,0,2,0,1,0
+panel,2018,Mitsubishi,nyk,4,9770438,9796793,1,2,3,6,3,2.25,0
+panel,2018,Samsung,flex lng,2,9709025,9709037,0,2,0,0,0,0,0
+panel,2018,Samsung,mitsui & co,3,9760768,9760782,1,2,0,1,0,0.333333333333,0
+panel,2019,Hanwha,bp,2,9766578,9766580,0,2,0,0,0,0,0
+panel,2019,Hanwha,frontline management,2,9825427,9825439,0,2,0,0,0,0,0
+panel,2019,Hanwha,maran gas maritime,3,9810379,9753026,0,3,0,0,0,0,0
+panel,2019,Hyundai,knutsen oas,2,9831220,9825568,0,2,0,0,0,0,0
+panel,2019,Hyundai,sk shipping,2,9810549,9810551,0,2,0,0,0,0,0
+panel,2019,Samsung,gaslog,3,9744025,9819650,1,2,0,4,0,1.33333333333,0
+panel,2020,Hanwha,alpha tankers,2,9854612,9854624,1,1,0,1,0,0.5,0
+panel,2020,Hanwha,flex lng,2,9851634,9851646,0,2,0,0,0,0,0
+panel,2020,Hanwha,maran gas maritime,4,9844863,9859753,0,4,0,0,0,0,0
+panel,2020,Hudong,mol,3,9834301,9834325,0,3,0,0,0,0,0
+panel,2020,Hyundai,capital ship management,2,9862891,9862906,1,1,0,1,0,0.5,0
+panel,2020,Hyundai,flex lng,2,9857377,9857365,0,2,0,0,0,0,0
+panel,2020,Hyundai,nyk,2,9862487,9852975,0,2,0,0,0,0,0
+panel,2020,Hyundai,sovcomflot,2,9864746,9849887,0,2,0,0,0,0,0
+panel,2020,Hyundai,tms cardiff gas,4,9845764,9864667,0,4,0,0,0,0,0
+panel,2020,Samsung,celsius shipping,2,9864784,9864796,1,1,0,1,0,0.5,0
+panel,2020,Samsung,gaslog,4,9855812,9864928,1,3,0,1,0,0.25,0
+panel,2020,Samsung,tms cardiff gas,2,9862346,9863182,0,2,0,0,0,0,0
+panel,2021,Hanwha,alpha gas,2,9859739,9881201,0,2,0,0,0,0,0
+panel,2021,Hanwha,bw,2,9873840,9873852,0,2,0,0,0,0,0
+panel,2021,Hanwha,minerva marine,2,9854363,9854375,0,2,0,0,0,0,0
+panel,2021,Hudong,dynagas,2,9861809,9861811,0,2,0,0,0,0,0
+panel,2021,Hyundai,capital gas,4,9879698,9862918,0,4,0,0,0,0,0
+panel,2021,Hyundai,consolidated marine,2,9872987,9872999,0,2,0,0,0,0,0
+panel,2021,Hyundai,flex lng,2,9862475,9862463,0,2,0,0,0,0,0
+panel,2021,Hyundai,n.y.k. line,2,9874454,9874466,0,2,0,0,0,0,0
+panel,2021,Hyundai,tms cardiff gas,3,9869306,9872949,0,3,0,0,0,0,0
+panel,2021,Samsung,gaslog lng services,2,9876660,9876737,0,2,0,0,0,0,0
+panel,2021,Samsung,n.y.k. line,3,9870159,9874492,0,3,0,0,0,0,0
+panel,2022,Hanwha,bw,2,9896921,9896933,0,2,0,0,0,0,0
+panel,2022,Hanwha,maran gas maritime inc.,3,9883742,9901350,0,3,0,0,0,0,0
+panel,2022,Hudong,"cosco shanghai, cosco oil shipping, jiafu shipping",2,9892121,9892133,0,2,0,0,0,0,6
+panel,2022,Hyundai,dynacom,2,9886732,9886744,0,2,0,0,0,0,0
+panel,2022,Hyundai,knutsen,3,9904170,9904209,0,3,0,0,0,0,0
+panel,2022,Hyundai,korea line corp.,4,9902902,9902938,1,3,0,1,0,0.25,0
+panel,2022,Samsung,j.p.morgan,2,9889904,9889916,0,2,0,0,0,0,0
+panel,2022,Samsung,sinokor,3,9903437,9903451,0,3,0,0,0,0,6
+panel,2023,Hanwha,mitsui osk lines,4,9918028,9918054,0,4,0,0,0,0,6
+panel,2023,Hyundai,capital gas,2,9943841,9943853,1,1,0,1,0,0.5,0
+panel,2023,Hyundai,dynagas ltd,2,9943475,9943487,0,2,0,0,0,0,0
+panel,2023,Hyundai,knutsen oas shipping,3,9918145,9922988,0,3,0,0,0,0,0
+panel,2023,Hyundai,korea line lng,2,9917567,9917579,0,2,0,0,0,0,0
+panel,2023,Samsung,smart lng,4,9904675,9904704,0,4,0,0,0,0,6
+panel,2024,Hanwha,gaslog,2,9962407,9962419,0,2,0,0,0,0,0
+panel,2024,Hanwha,h-line/pan ocean/sk,2,9976903,9976915,1,1,0,1,0,0.5,0
+panel,2024,Hanwha,mol,5,9958298,9963449,1,4,0,0,1,0.2,0
+panel,2024,Hudong,mol & cslng jv,2,9953248,9953250,0,2,0,0,0,0,0
+panel,2024,Hudong,united liquefied gas,2,9958640,9958652,0,2,0,0,0,0,0
+panel,2024,Hyundai,capital gas,3,9958286,9957725,0,3,0,0,0,0,0
+panel,2024,Hyundai,hyundai lng shipping,5,9937945,9947603,0,5,0,0,0,0,0
+panel,2024,Hyundai,knutsen oas,3,9946350,9946362,1,2,0,6,0,2,0
+panel,2024,Hyundai,pan ocean,3,9926908,9947512,1,2,0,1,0,0.333333333333,0
+panel,2024,Samsung,celsius shipping,5,9945447,9948736,0,5,0,0,0,0,0
+panel,2024,Samsung,global meridian,4,9956599,9956587,0,4,0,0,0,0,0
+panel,2024,Samsung,maran gas maritime,2,9941518,9941520,0,2,0,0,0,0,0
+panel,2024,Samsung,nyk line,3,9953523,9963853,0,3,0,0,0,0,0
+panel,2024,Samsung,oceonix services ltd,2,9977220,9977232,0,2,0,0,0,0,0
+panel,2024,Zvezda,smart lng,4,9918793,9918781,0,4,0,0,0,0,6
+panel,2025,Dalian,china merchants energy shipping,3,9970650,9989118,1,1,0,6,0,2.33333333333,0
+panel,2025,Hanwha,bw,4,9960588,9968944,1,2,0,3,0,1.25,0
+panel,2025,Hanwha,gaslog,2,9962421,9962433,0,2,0,0,0,0,0
+panel,2025,Hanwha,maran gas maritime,4,9961398,9963827,1,1,0,1,0,2.25,0
+panel,2025,Hudong,"k line, china merchants energy shipping, cmc",3,9997701,9997684,1,1,0,1,1,0.666666666667,5
+panel,2025,Hudong,"misc, nyk line, k line, china lng",2,9986609,9986611,0,2,0,0,0,0,0
+panel,2025,Hudong,mol,2,9961489,9961491,0,2,0,0,0,0,0
+panel,2025,Hudong,"mol, cosco shipping energy transportation",2,9953262,9953274,0,2,0,0,0,0,0
+panel,2025,Hudong,united liquefied gas,2,9958664,1023865,0,2,0,0,0,0,0
+panel,2025,Hyundai,coolco,2,9976147,9976135,0,2,0,0,0,0,0
+panel,2025,Hyundai,dynagas,3,9967330,9967342,1,2,0,1,0,0.333333333333,0
+panel,2025,Hyundai,jp morgan,2,9947639,9947627,0,2,0,0,0,0,0
+panel,2025,Hyundai,knutsen oas,7,9975507,9972218,1,6,0,0,0,0.285714285714,0
+panel,2025,Hyundai,nyk line,3,9980540,1023918,1,1,0,6,6,4,0
+panel,2025,Hyundai,sk shipping,2,9975521,9975533,0,2,0,0,0,0,0
+panel,2025,Jiangnan,adnoc l&s,3,9965423,9972945,0,3,0,0,0,0,0
+panel,2025,Samsung,celsius shipping,3,9958999,9969223,0,3,0,0,0,0,0
+panel,2025,Samsung,h-line shipping,6,9972359,9974149,0,6,0,0,0,0,0
+panel,2025,Samsung,jp morgan,9,9958858,9977311,1,6,0,5,0,1.11111111111,0
+panel,2025,Samsung,k3 consortium,2,9976812,9976824,0,2,0,0,0,0,0
+panel,2025,Zvezda,smart lng,4,9918810,9918860,0,4,0,0,0,0,6
+earlier,2016,Hanwha,hyundai lng shipping,2,9761841,9761853,1,1,0,1,0,0.5,5
+earlier,2016,Hanwha,korea line,2,9761827,9761839,1,1,0,1,0,0.5,4
+earlier,2016,Hanwha,maran gas maritime,4,9701217,9732371,1,2,0,2,0,0.75,0
+earlier,2016,Hanwha,teekay,2,9681699,9721401,1,1,0,2,0,1,0
+earlier,2016,Hudong,china shipping group,3,9672820,9672844,1,1,0,6,0,2.33333333333,0
+earlier,2017,Hanwha,dynagas,2,9768368,9768370,0,2,0,0,0,0,0
+earlier,2017,Hanwha,frontline management,2,9762261,9762273,0,2,0,0,0,0,1
+earlier,2017,Hanwha,teekay,4,9705641,9770921,1,3,0,2,0,0.5,0
+earlier,2017,Hudong,china shipping group,3,9694749,9672818,1,1,0,5,5,2,0
+earlier,2017,Imabari,elcano,2,9742819,9742807,1,1,3,0,0,1.5,3
+earlier,2017,Japan Marine,mol,2,9736092,9758832,0,2,0,0,0,0,6
+earlier,2017,Samsung,"sk shipping, marubeni",2,9693161,9693173,1,1,0,1,0,0.5,0
+trade,2015,Hyundai,dynagas,2,9655444,9655456,1,1,0,1,0,0.5,0
+trade,2015,Hyundai,maran gas,3,9650054,9682588,1,1,0,1,0,1.33333333333,0
+trade,2015,Samsung,bonny gas transport,4,9690145,9690171,1,2,0,6,0,3,0
+trade,2015,Samsung,chevron,3,9610767,9680188,1,2,0,6,0,2,0
+trade,2016,Hyundai,knutsen,2,9721724,9721736,0,2,0,0,0,0,0
+trade,2016,Hyundai,maran gas,4,9682590,9709491,1,3,0,1,0,0.25,0
+trade,2016,Hyundai,petronas,3,9714288,9714305,1,1,0,5,0,3.33333333333,1
+trade,2016,Samsung,gaslog,4,9687019,9707510,0,4,0,0,0,0,0
+both_out,2018,Hanwha,bp,4,9766530,9766566,1,3,0,1,0,0.25,0
+both_out,2018,Hanwha,bw,2,9758076,9792591,1,1,0,3,0,1.5,0
+both_out,2018,Hanwha,chandris group,2,9766889,9785158,0,2,0,0,0,0,0
+both_out,2018,Hanwha,dynagas,3,9750701,9750660,1,2,0,6,6,2,0
+both_out,2018,Hanwha,sovcomflot,3,9768382,9768526,1,2,0,1,0,0.333333333333,0
+both_out,2018,Hanwha,teekay,3,9770933,9771080,0,3,0,0,0,0,0
+both_out,2018,Hudong,teekay,2,9750232,9750244,0,2,0,0,0,0,0
+both_out,2018,Hyundai,hoegh,2,9780354,9822451,0,2,0,0,0,0,0
+both_out,2018,Mitsubishi,mol,2,9774628,9796781,1,1,0,2,0,1,0
+both_out,2018,Mitsubishi,nyk,4,9770438,9796793,1,2,3,6,3,2.25,0
+both_out,2019,Hanwha,bp,2,9766578,9766580,0,2,0,0,0,0,0
+both_out,2019,Hanwha,frontline management,2,9825427,9825439,0,2,0,0,0,0,0
+both_out,2019,Hanwha,maran gas maritime,3,9810379,9753026,0,3,0,0,0,0,0
+both_out,2019,Hyundai,knutsen oas,2,9831220,9825568,0,2,0,0,0,0,0
+both_out,2019,Hyundai,sk shipping,2,9810549,9810551,0,2,0,0,0,0,0
+both_out,2020,Hanwha,alpha tankers,2,9854612,9854624,1,1,0,1,0,0.5,0
+both_out,2020,Hanwha,flex lng,2,9851634,9851646,0,2,0,0,0,0,0
+both_out,2020,Hanwha,maran gas maritime,4,9844863,9859753,0,4,0,0,0,0,0
+both_out,2020,Hudong,mol,3,9834301,9834325,0,3,0,0,0,0,0
+both_out,2020,Hyundai,capital ship management,2,9862891,9862906,1,1,0,1,0,0.5,0
+both_out,2020,Hyundai,flex lng,2,9857377,9857365,0,2,0,0,0,0,0
+both_out,2020,Hyundai,nyk,2,9862487,9852975,0,2,0,0,0,0,0
+both_out,2020,Hyundai,sovcomflot,2,9864746,9849887,0,2,0,0,0,0,0
+both_out,2020,Hyundai,tms cardiff gas,4,9845764,9864667,0,4,0,0,0,0,0
+both_out,2021,Hanwha,alpha gas,2,9859739,9881201,0,2,0,0,0,0,0
+both_out,2021,Hanwha,bw,2,9873840,9873852,0,2,0,0,0,0,0
+both_out,2021,Hanwha,minerva marine,2,9854363,9854375,0,2,0,0,0,0,0
+both_out,2021,Hudong,dynagas,2,9861809,9861811,0,2,0,0,0,0,0
+both_out,2021,Hyundai,capital gas,4,9879698,9862918,0,4,0,0,0,0,0
+both_out,2021,Hyundai,consolidated marine,2,9872987,9872999,0,2,0,0,0,0,0
+both_out,2021,Hyundai,flex lng,2,9862475,9862463,0,2,0,0,0,0,0
+both_out,2021,Hyundai,n.y.k. line,2,9874454,9874466,0,2,0,0,0,0,0
+both_out,2021,Hyundai,tms cardiff gas,3,9869306,9872949,0,3,0,0,0,0,0
+both_out,2022,Hanwha,bw,2,9896921,9896933,0,2,0,0,0,0,0
+both_out,2022,Hanwha,maran gas maritime inc.,3,9883742,9901350,0,3,0,0,0,0,0
+both_out,2022,Hudong,"cosco shanghai, cosco oil shipping, jiafu shipping",2,9892121,9892133,0,2,0,0,0,0,6
+both_out,2022,Hyundai,dynacom,2,9886732,9886744,0,2,0,0,0,0,0
+both_out,2022,Hyundai,knutsen,3,9904170,9904209,0,3,0,0,0,0,0
+both_out,2022,Hyundai,korea line corp.,4,9902902,9902938,1,3,0,1,0,0.25,0
+both_out,2023,Hyundai,capital gas,2,9943841,9943853,1,1,0,1,0,0.5,0
+both_out,2023,Hyundai,dynagas ltd,2,9943475,9943487,0,2,0,0,0,0,0
+both_out,2023,Hyundai,knutsen oas shipping,3,9918145,9922988,0,3,0,0,0,0,0
+both_out,2023,Hyundai,korea line lng,2,9917567,9917579,0,2,0,0,0,0,0
+both_out,2024,Hanwha,gaslog,2,9962407,9962419,0,2,0,0,0,0,0
+both_out,2024,Hanwha,h-line/pan ocean/sk,2,9976903,9976915,1,1,0,1,0,0.5,0
+both_out,2024,Hanwha,mol,5,9958298,9963449,1,4,0,0,1,0.2,0
+both_out,2024,Hudong,mol & cslng jv,2,9953248,9953250,0,2,0,0,0,0,0
+both_out,2024,Hudong,united liquefied gas,2,9958640,9958652,0,2,0,0,0,0,0
+both_out,2024,Hyundai,capital gas,3,9958286,9957725,0,3,0,0,0,0,0
+both_out,2024,Hyundai,hyundai lng shipping,5,9937945,9947603,0,5,0,0,0,0,0
+both_out,2024,Hyundai,knutsen oas,3,9946350,9946362,1,2,0,6,0,2,0
+both_out,2024,Hyundai,pan ocean,3,9926908,9947512,1,2,0,1,0,0.333333333333,0
+both_out,2025,Dalian,china merchants energy shipping,3,9970650,9989118,1,1,0,6,0,2.33333333333,0
+both_out,2025,Hanwha,bw,4,9960588,9968944,1,2,0,3,0,1.25,0
+both_out,2025,Hanwha,gaslog,2,9962421,9962433,0,2,0,0,0,0,0
+both_out,2025,Hanwha,maran gas maritime,4,9961398,9963827,1,1,0,1,0,2.25,0
+both_out,2025,Hudong,"k line, china merchants energy shipping, cmc",3,9997701,9997684,1,1,0,1,1,0.666666666667,5
+both_out,2025,Hudong,"misc, nyk line, k line, china lng",2,9986609,9986611,0,2,0,0,0,0,0
+both_out,2025,Hudong,mol,2,9961489,9961491,0,2,0,0,0,0,0
+both_out,2025,Hudong,"mol, cosco shipping energy transportation",2,9953262,9953274,0,2,0,0,0,0,0
+both_out,2025,Hudong,united liquefied gas,2,9958664,1023865,0,2,0,0,0,0,0
+both_out,2025,Hyundai,coolco,2,9976147,9976135,0,2,0,0,0,0,0
+both_out,2025,Hyundai,dynagas,3,9967330,9967342,1,2,0,1,0,0.333333333333,0
+both_out,2025,Hyundai,jp morgan,2,9947639,9947627,0,2,0,0,0,0,0
+both_out,2025,Hyundai,knutsen oas,7,9975507,9972218,1,6,0,0,0,0.285714285714,0
+both_out,2025,Hyundai,nyk line,3,9980540,1023918,1,1,0,6,6,4,0
+both_out,2025,Hyundai,sk shipping,2,9975521,9975533,0,2,0,0,0,0,0
+both_out,2025,Jiangnan,adnoc l&s,3,9965423,9972945,0,3,0,0,0,0,0
+no_early,2018,Hanwha,bp,4,9766530,9766566,1,3,0,1,0,0.25,0
+no_early,2018,Hanwha,bw,2,9758076,9792591,1,1,0,3,0,1.5,0
+no_early,2018,Hanwha,chandris group,2,9766889,9785158,0,2,0,0,0,0,0
+no_early,2018,Hanwha,dynagas,3,9750701,9750660,1,2,0,6,6,2,0
+no_early,2018,Hanwha,sovcomflot,3,9768382,9768526,1,2,0,1,0,0.333333333333,0
+no_early,2018,Hanwha,teekay,3,9770933,9771080,0,3,0,0,0,0,0
+no_early,2018,Hudong,teekay,2,9750232,9750244,0,2,0,0,0,0,0
+no_early,2018,Hyundai,hoegh,2,9780354,9822451,0,2,0,0,0,0,0
+no_early,2018,Mitsubishi,mol,2,9774628,9796781,1,1,0,2,0,1,0
+no_early,2018,Mitsubishi,nyk,4,9770438,9796793,1,2,3,6,3,2.25,0
+no_early,2018,Samsung,flex lng,2,9709025,9709037,0,2,0,0,0,0,0
+no_early,2018,Samsung,mitsui & co,3,9760768,9760782,1,2,0,1,0,0.333333333333,0
+no_early,2019,Hanwha,bp,2,9766578,9766580,0,2,0,0,0,0,0
+no_early,2019,Hanwha,frontline management,2,9825427,9825439,0,2,0,0,0,0,0
+no_early,2019,Hanwha,maran gas maritime,3,9810379,9753026,0,3,0,0,0,0,0
+no_early,2019,Hyundai,knutsen oas,2,9831220,9825568,0,2,0,0,0,0,0
+no_early,2019,Hyundai,sk shipping,2,9810549,9810551,0,2,0,0,0,0,0
+no_early,2019,Samsung,gaslog,3,9744025,9819650,1,2,0,4,0,1.33333333333,0
+no_early,2020,Hanwha,alpha tankers,2,9854612,9854624,1,1,0,1,0,0.5,0
+no_early,2020,Hanwha,flex lng,2,9851634,9851646,0,2,0,0,0,0,0
+no_early,2020,Hanwha,maran gas maritime,4,9844863,9859753,0,4,0,0,0,0,0
+no_early,2020,Hudong,mol,3,9834301,9834325,0,3,0,0,0,0,0
+no_early,2020,Hyundai,capital ship management,2,9862891,9862906,1,1,0,1,0,0.5,0
+no_early,2020,Hyundai,flex lng,2,9857377,9857365,0,2,0,0,0,0,0
+no_early,2020,Hyundai,nyk,2,9862487,9852975,0,2,0,0,0,0,0
+no_early,2020,Hyundai,sovcomflot,2,9864746,9849887,0,2,0,0,0,0,0
+no_early,2020,Hyundai,tms cardiff gas,4,9845764,9864667,0,4,0,0,0,0,0
+no_early,2020,Samsung,celsius shipping,2,9864784,9864796,1,1,0,1,0,0.5,0
+no_early,2020,Samsung,gaslog,4,9855812,9864928,1,3,0,1,0,0.25,0
+no_early,2020,Samsung,tms cardiff gas,2,9862346,9863182,0,2,0,0,0,0,0
+no_early,2021,Hanwha,alpha gas,2,9859739,9881201,0,2,0,0,0,0,0
+no_early,2021,Hanwha,bw,2,9873840,9873852,0,2,0,0,0,0,0
+no_early,2021,Hanwha,minerva marine,2,9854363,9854375,0,2,0,0,0,0,0
+no_early,2021,Hudong,dynagas,2,9861809,9861811,0,2,0,0,0,0,0
+no_early,2021,Hyundai,capital gas,4,9879698,9862918,0,4,0,0,0,0,0
+no_early,2021,Hyundai,consolidated marine,2,9872987,9872999,0,2,0,0,0,0,0
+no_early,2021,Hyundai,flex lng,2,9862475,9862463,0,2,0,0,0,0,0
+no_early,2021,Hyundai,n.y.k. line,2,9874454,9874466,0,2,0,0,0,0,0
+no_early,2021,Hyundai,tms cardiff gas,3,9869306,9872949,0,3,0,0,0,0,0
+no_early,2021,Samsung,gaslog lng services,2,9876660,9876737,0,2,0,0,0,0,0
+no_early,2021,Samsung,n.y.k. line,3,9870159,9874492,0,3,0,0,0,0,0
+no_early,2022,Hanwha,bw,2,9896921,9896933,0,2,0,0,0,0,0
+no_early,2022,Hudong,"cosco shanghai, cosco oil shipping, jiafu shipping",2,9892121,9892133,0,2,0,0,0,0,6
+no_early,2022,Hyundai,dynacom,2,9886732,9886744,0,2,0,0,0,0,0
+no_early,2022,Hyundai,knutsen,3,9904170,9904209,0,3,0,0,0,0,0
+no_early,2022,Hyundai,korea line corp.,4,9902902,9902938,1,3,0,1,0,0.25,0
+no_early,2022,Samsung,j.p.morgan,2,9889904,9889916,0,2,0,0,0,0,0
+no_early,2022,Samsung,sinokor,3,9903437,9903451,0,3,0,0,0,0,6
+no_early,2023,Hanwha,mitsui osk lines,4,9918028,9918054,0,4,0,0,0,0,6
+no_early,2023,Hyundai,capital gas,2,9943841,9943853,1,1,0,1,0,0.5,0
+no_early,2023,Hyundai,dynagas ltd,2,9943475,9943487,0,2,0,0,0,0,0
+no_early,2023,Hyundai,knutsen oas shipping,3,9918145,9922988,0,3,0,0,0,0,0
+no_early,2023,Hyundai,korea line lng,2,9917567,9917579,0,2,0,0,0,0,0
+no_early,2023,Samsung,smart lng,4,9904675,9904704,0,4,0,0,0,0,6
+no_early,2024,Hanwha,gaslog,2,9962407,9962419,0,2,0,0,0,0,0
+no_early,2024,Hanwha,h-line/pan ocean/sk,2,9976903,9976915,1,1,0,1,0,0.5,0
+no_early,2024,Hanwha,mol,5,9958298,9963449,1,4,0,0,1,0.2,0
+no_early,2024,Hudong,mol & cslng jv,2,9953248,9953250,0,2,0,0,0,0,0
+no_early,2024,Hyundai,capital gas,3,9958286,9957725,0,3,0,0,0,0,0
+no_early,2024,Hyundai,hyundai lng shipping,5,9937945,9947603,0,5,0,0,0,0,0
+no_early,2024,Hyundai,knutsen oas,2,9926714,9946362,1,1,0,6,0,3,0
+no_early,2024,Hyundai,pan ocean,3,9926908,9947512,1,2,0,1,0,0.333333333333,0
+no_early,2024,Samsung,celsius shipping,4,9945459,9948736,0,4,0,0,0,0,0
+no_early,2024,Samsung,global meridian,4,9956599,9956587,0,4,0,0,0,0,0
+no_early,2024,Samsung,maran gas maritime,2,9941518,9941520,0,2,0,0,0,0,0
+no_early,2024,Samsung,nyk line,3,9953523,9963853,0,3,0,0,0,0,0
+no_early,2024,Samsung,oceonix services ltd,2,9977220,9977232,0,2,0,0,0,0,0
+no_early,2024,Zvezda,smart lng,4,9918793,9918781,0,4,0,0,0,0,6
+no_early,2025,Dalian,china merchants energy shipping,3,9970650,9989118,1,1,0,6,0,2.33333333333,0
+no_early,2025,Hanwha,bw,4,9960588,9968944,1,2,0,3,0,1.25,0
+no_early,2025,Hanwha,gaslog,2,9962421,9962433,0,2,0,0,0,0,0
+no_early,2025,Hanwha,maran gas maritime,4,9961398,9963827,1,1,0,1,0,2.25,0
+no_early,2025,Hudong,"k line, china merchants energy shipping, cmc",3,9997701,9997684,1,1,0,1,1,0.666666666667,5
+no_early,2025,Hudong,"misc, nyk line, k line, china lng",2,9986609,9986611,0,2,0,0,0,0,0
+no_early,2025,Hyundai,dynagas,3,9967330,9967342,1,2,0,1,0,0.333333333333,0
+no_early,2025,Hyundai,jp morgan,2,9947639,9947627,0,2,0,0,0,0,0
+no_early,2025,Hyundai,knutsen oas,7,9975507,9972218,1,6,0,0,0,0.285714285714,0
+no_early,2025,Hyundai,nyk line,2,1023906,1023918,0,2,0,0,0,0,6
+no_early,2025,Hyundai,sk shipping,2,9975521,9975533,0,2,0,0,0,0,0
+no_early,2025,Jiangnan,adnoc l&s,2,9965435,9972945,0,2,0,0,0,0,0
+no_early,2025,Samsung,celsius shipping,3,9958999,9969223,0,3,0,0,0,0,0
+no_early,2025,Samsung,h-line shipping,6,9972359,9974149,0,6,0,0,0,0,0
+no_early,2025,Samsung,jp morgan,9,9958858,9977311,1,6,0,5,0,1.11111111111,0
+no_early,2025,Zvezda,smart lng,4,9918810,9918860,0,4,0,0,0,0,6
+supplier,2018,Hanwha,bp,4,9766530,9766566,1,3,0,1,0,0.25,0
+supplier,2018,Hanwha,bw,2,9758076,9792591,1,1,0,3,0,1.5,0
+supplier,2018,Hanwha,chandris group,2,9766889,9785158,0,2,0,0,0,0,0
+supplier,2018,Hanwha,dynagas,3,9750701,9750660,1,2,0,6,6,2,0
+supplier,2018,Hanwha,sovcomflot,3,9768382,9768526,1,2,0,1,0,0.333333333333,0
+supplier,2018,Hanwha,teekay,3,9770933,9771080,0,3,0,0,0,0,0
+supplier,2018,Hudong,teekay,2,9750232,9750244,0,2,0,0,0,0,0
+supplier,2018,Hyundai,hoegh,2,9780354,9822451,0,2,0,0,0,0,0
+supplier,2018,Mitsubishi,mol,2,9774628,9796781,1,1,0,2,0,1,0
+supplier,2018,Mitsubishi,nyk,4,9770438,9796793,1,2,3,6,3,2.25,0
+supplier,2018,Samsung,flex lng,2,9709025,9709037,0,2,0,0,0,0,0
+supplier,2018,Samsung,mitsui & co,3,9760768,9760782,1,2,0,1,0,0.333333333333,0
+supplier,2019,Hanwha,bp,2,9766578,9766580,0,2,0,0,0,0,0
+supplier,2019,Hanwha,frontline management,2,9825427,9825439,0,2,0,0,0,0,0
+supplier,2019,Hanwha,maran gas maritime,3,9810379,9753026,0,3,0,0,0,0,0
+supplier,2019,Hyundai,knutsen oas,2,9831220,9825568,0,2,0,0,0,0,0
+supplier,2019,Hyundai,sk shipping,2,9810549,9810551,0,2,0,0,0,0,0
+supplier,2019,Samsung,gaslog,3,9744025,9819650,1,2,0,4,0,1.33333333333,0
+supplier,2020,Hanwha,alpha tankers,2,9854612,9854624,1,1,0,1,0,0.5,0
+supplier,2020,Hanwha,flex lng,2,9851634,9851646,0,2,0,0,0,0,0
+supplier,2020,Hanwha,maran gas maritime,4,9844863,9859753,0,4,0,0,0,0,0
+supplier,2020,Hudong,mol,3,9834301,9834325,0,3,0,0,0,0,0
+supplier,2020,Hyundai,capital ship management,2,9862891,9862906,1,1,0,1,0,0.5,0
+supplier,2020,Hyundai,flex lng,2,9857377,9857365,0,2,0,0,0,0,0
+supplier,2020,Hyundai,nyk,2,9862487,9852975,0,2,0,0,0,0,0
+supplier,2020,Hyundai,sovcomflot,2,9864746,9849887,0,2,0,0,0,0,0
+supplier,2020,Hyundai,tms cardiff gas,4,9845764,9864667,0,4,0,0,0,0,0
+supplier,2020,Samsung,celsius shipping,2,9864784,9864796,1,1,0,1,0,0.5,0
+supplier,2020,Samsung,gaslog,4,9855812,9864928,1,3,0,1,0,0.25,0
+supplier,2020,Samsung,tms cardiff gas,2,9862346,9863182,0,2,0,0,0,0,0
+supplier,2021,Hanwha,alpha gas,2,9859739,9881201,0,2,0,0,0,0,0
+supplier,2021,Hanwha,bw,2,9873840,9873852,0,2,0,0,0,0,0
+supplier,2021,Hanwha,minerva marine,2,9854363,9854375,0,2,0,0,0,0,0
+supplier,2021,Hudong,dynagas,2,9861809,9861811,0,2,0,0,0,0,0
+supplier,2021,Hyundai,capital gas,4,9879698,9862918,0,4,0,0,0,0,0
+supplier,2021,Hyundai,consolidated marine,2,9872987,9872999,0,2,0,0,0,0,0
+supplier,2021,Hyundai,flex lng,2,9862475,9862463,0,2,0,0,0,0,0
+supplier,2021,Hyundai,n.y.k. line,2,9874454,9874466,0,2,0,0,0,0,0
+supplier,2021,Hyundai,tms cardiff gas,3,9869306,9872949,0,3,0,0,0,0,0
+supplier,2021,Samsung,gaslog lng services,2,9876660,9876737,0,2,0,0,0,0,0
+supplier,2021,Samsung,n.y.k. line,3,9870159,9874492,0,3,0,0,0,0,0
+supplier,2022,Hanwha,bw,2,9896921,9896933,0,2,0,0,0,0,0
+supplier,2022,Hanwha,maran gas maritime inc.,3,9883742,9901350,0,3,0,0,0,0,0
+supplier,2022,Hudong,"cosco shanghai, cosco oil shipping, jiafu shipping",2,9892121,9892133,0,2,0,0,0,0,6
+supplier,2022,Hyundai,dynacom,2,9886732,9886744,0,2,0,0,0,0,0
+supplier,2022,Hyundai,knutsen,3,9904170,9904209,0,3,0,0,0,0,0
+supplier,2022,Hyundai,korea line corp.,4,9902902,9902938,1,3,0,1,0,0.25,0
+supplier,2022,Samsung,j.p.morgan,2,9889904,9889916,0,2,0,0,0,0,0
+supplier,2022,Samsung,sinokor,3,9903437,9903451,0,3,0,0,0,0,6
+supplier,2023,Hanwha,mitsui osk lines,4,9918028,9918054,0,4,0,0,0,0,6
+supplier,2023,Hyundai,capital gas,2,9943841,9943853,1,1,0,1,0,0.5,0
+supplier,2023,Hyundai,dynagas ltd,2,9943475,9943487,0,2,0,0,0,0,0
+supplier,2023,Hyundai,knutsen oas shipping,3,9918145,9922988,0,3,0,0,0,0,0
+supplier,2023,Hyundai,korea line lng,2,9917567,9917579,0,2,0,0,0,0,0
+supplier,2023,Samsung,smart lng,4,9904675,9904704,0,4,0,0,0,0,6
+supplier,2024,Hanwha,gaslog,2,9962407,9962419,0,2,0,0,0,0,0
+supplier,2024,Hanwha,h-line/pan ocean/sk,2,9976903,9976915,1,1,0,1,0,0.5,0
+supplier,2024,Hanwha,mol,5,9958298,9963449,1,4,0,0,1,0.2,0
+supplier,2024,Hudong,mol & cslng jv,2,9953248,9953250,0,2,0,0,0,0,0
+supplier,2024,Hudong,united liquefied gas,2,9958640,9958652,0,2,0,0,0,0,0
+supplier,2024,Hyundai,capital gas,3,9958286,9957725,0,3,0,0,0,0,0
+supplier,2024,Hyundai,hyundai lng shipping,5,9937945,9947603,0,5,0,0,0,0,0
+supplier,2024,Hyundai,knutsen oas,3,9946350,9946362,1,2,0,6,0,2,0
+supplier,2024,Hyundai,pan ocean,3,9926908,9947512,1,2,0,1,0,0.333333333333,0
+supplier,2024,Samsung,celsius shipping,5,9945447,9948736,0,5,0,0,0,0,0
+supplier,2024,Samsung,global meridian,4,9956599,9956587,0,4,0,0,0,0,0
+supplier,2024,Samsung,maran gas maritime,2,9941518,9941520,0,2,0,0,0,0,0
+supplier,2024,Samsung,nyk line,3,9953523,9963853,0,3,0,0,0,0,0
+supplier,2024,Samsung,oceonix services ltd,2,9977220,9977232,0,2,0,0,0,0,0
+supplier,2024,Zvezda,smart lng,4,9918793,9918781,0,4,0,0,0,0,6
+supplier,2025,Dalian,china merchants energy shipping,3,9970650,9989118,1,1,0,6,0,2.33333333333,0
+supplier,2025,Hanwha,bw,4,9960588,9968944,1,2,0,3,0,1.25,0
+supplier,2025,Hanwha,gaslog,2,9962421,9962433,0,2,0,0,0,0,0
+supplier,2025,Hanwha,maran gas maritime,4,9961398,9963827,1,1,0,2,0,2.5,0
+supplier,2025,Hudong,"k line, china merchants energy shipping, cmc",3,9997701,9997684,1,1,0,1,1,0.666666666667,5
+supplier,2025,Hudong,"misc, nyk line, k line, china lng",2,9986609,9986611,0,2,0,0,0,0,0
+supplier,2025,Hudong,mol,2,9961489,9961491,0,2,0,0,0,0,0
+supplier,2025,Hudong,"mol, cosco shipping energy transportation",2,9953262,9953274,0,2,0,0,0,0,0
+supplier,2025,Hudong,united liquefied gas,2,9958664,1023865,0,2,0,0,0,0,0
+supplier,2025,Hyundai,coolco,2,9976147,9976135,0,2,0,0,0,0,0
+supplier,2025,Hyundai,dynagas,3,9967330,9967342,1,2,0,1,0,0.333333333333,0
+supplier,2025,Hyundai,jp morgan,2,9947639,9947627,0,2,0,0,0,0,0
+supplier,2025,Hyundai,knutsen oas,7,9975507,9972218,1,6,0,0,0,0.285714285714,0
+supplier,2025,Hyundai,nyk line,3,9980540,1023918,1,1,0,6,6,4,0
+supplier,2025,Hyundai,sk shipping,2,9975521,9975533,0,2,0,0,0,0,0
+supplier,2025,Jiangnan,adnoc l&s,3,9965423,9972945,0,3,0,0,0,0,0
+supplier,2025,Samsung,celsius shipping,3,9958999,9969223,0,3,0,0,0,0,0
+supplier,2025,Samsung,h-line shipping,6,9972359,9974149,0,6,0,0,0,0,0
+supplier,2025,Samsung,jp morgan,9,9958858,9977311,1,6,0,5,0,1.11111111111,0
+supplier,2025,Samsung,k3 consortium,2,9976812,9976824,0,2,0,0,0,0,0
+supplier,2025,Zvezda,smart lng,4,9918810,9918860,0,4,0,0,0,0,6
+all_dates,2018,Hanwha,bp,4,9766530,9766566,1,1,0,8,0,5,5
+all_dates,2018,Hanwha,bw,2,9758076,9792591,1,1,0,12,0,6,3
+all_dates,2018,Hanwha,chandris group,2,9766889,9785158,1,1,0,9,0,4.5,1
+all_dates,2018,Hanwha,dynagas,3,9750701,9750660,1,1,0,18,18,8.33333333333,1
+all_dates,2018,Hanwha,sovcomflot,3,9768382,9768526,1,1,0,2,0,1,11
+all_dates,2018,Hanwha,teekay,3,9770933,9771080,1,1,0,3,0,1.66666666667,5
+all_dates,2018,Hudong,teekay,2,9750232,9750244,1,1,0,6,0,3,1
+all_dates,2018,Hyundai,hoegh,2,9780354,9822451,1,1,0,8,0,4,4
+all_dates,2018,Mitsubishi,mol,2,9774628,9796781,1,1,0,3,0,1.5,11
+all_dates,2018,Mitsubishi,nyk,4,9770438,9796793,1,1,9,13,9,6,6
+all_dates,2018,Samsung,flex lng,2,9709025,9709037,1,1,0,1,0,0.5,6
+all_dates,2018,Samsung,mitsui & co,3,9760768,9760782,1,1,0,9,0,5.33333333333,4
+all_dates,2019,Hanwha,bp,2,9766578,9766580,1,1,0,1,0,0.5,3
+all_dates,2019,Hanwha,frontline management,2,9825427,9825439,1,1,0,2,0,1,6
+all_dates,2019,Hanwha,maran gas maritime,3,9810379,9753026,1,1,8,4,0,4,3
+all_dates,2019,Hyundai,knutsen oas,2,9831220,9825568,1,1,0,2,2,1,7
+all_dates,2019,Hyundai,sk shipping,2,9810549,9810551,0,2,0,0,0,0,5
+all_dates,2019,Samsung,gaslog,3,9744025,9819650,1,1,0,13,0,5.66666666667,3
+all_dates,2020,Hanwha,alpha tankers,2,9854612,9854624,1,1,0,4,0,2,9
+all_dates,2020,Hanwha,flex lng,2,9851634,9851646,1,1,0,1,0,0.5,8
+all_dates,2020,Hanwha,maran gas maritime,4,9844863,9859753,1,2,0,5,1,1.5,5
+all_dates,2020,Hudong,mol,3,9834301,9834325,1,1,0,9,0,5,1
+all_dates,2020,Hyundai,capital ship management,2,9862891,9862906,1,1,0,2,0,1,11
+all_dates,2020,Hyundai,flex lng,2,9857377,9857365,1,1,3,0,0,1.5,7
+all_dates,2020,Hyundai,nyk,2,9862487,9852975,1,1,6,0,0,3,5
+all_dates,2020,Hyundai,sovcomflot,2,9864746,9849887,1,1,7,0,0,3.5,2
+all_dates,2020,Hyundai,tms cardiff gas,4,9845764,9864667,1,1,0,8,0,3.25,2
+all_dates,2020,Samsung,celsius shipping,2,9864784,9864796,1,1,0,3,0,1.5,10
+all_dates,2020,Samsung,gaslog,4,9855812,9864928,1,1,2,8,0,4,5
+all_dates,2020,Samsung,tms cardiff gas,2,9862346,9863182,1,1,0,5,0,2.5,7
+all_dates,2021,Hanwha,alpha gas,2,9859739,9881201,1,1,0,1,0,0.5,5
+all_dates,2021,Hanwha,bw,2,9873840,9873852,1,1,0,2,0,1,3
+all_dates,2021,Hanwha,minerva marine,2,9854363,9854375,1,1,0,5,0,2.5,1
+all_dates,2021,Hudong,dynagas,2,9861809,9861811,1,1,0,4,0,2,7
+all_dates,2021,Hyundai,capital gas,4,9879698,9862918,1,1,2,0,0,1.75,6
+all_dates,2021,Hyundai,consolidated marine,2,9872987,9872999,1,1,0,6,0,3,3
+all_dates,2021,Hyundai,flex lng,2,9862475,9862463,1,1,4,0,0,2,1
+all_dates,2021,Hyundai,n.y.k. line,2,9874454,9874466,0,2,0,0,0,0,7
+all_dates,2021,Hyundai,tms cardiff gas,3,9869306,9872949,1,1,0,1,0,1.33333333333,2
+all_dates,2021,Samsung,gaslog lng services,2,9876660,9876737,1,1,0,2,0,1,6
+all_dates,2021,Samsung,n.y.k. line,3,9870159,9874492,1,1,0,9,0,5.33333333333,3
+all_dates,2022,Hanwha,bw,2,9896921,9896933,1,1,0,1,0,0.5,8
+all_dates,2022,Hanwha,maran gas maritime inc.,3,9883742,9901350,1,1,0,6,0,2.66666666667,-3
+all_dates,2022,Hudong,"cosco shanghai, cosco oil shipping, jiafu shipping",2,9892121,9892133,1,1,0,1,0,0.5,22
+all_dates,2022,Hyundai,dynacom,2,9886732,9886744,1,1,0,2,0,1,5
+all_dates,2022,Hyundai,knutsen,3,9904170,9904209,1,1,0,4,0,2.33333333333,6
+all_dates,2022,Hyundai,korea line corp.,4,9902902,9902938,1,1,0,5,0,2.25,8
+all_dates,2022,Samsung,j.p.morgan,2,9889904,9889916,1,1,0,5,0,2.5,1
+all_dates,2023,Hyundai,capital gas,2,9943841,9943853,1,1,0,3,0,1.5,10
+all_dates,2023,Hyundai,dynagas ltd,2,9943475,9943487,1,1,0,2,0,1,9
+all_dates,2023,Hyundai,knutsen oas shipping,3,9918145,9922988,1,1,0,3,0,1.33333333333,1
+all_dates,2023,Hyundai,korea line lng,2,9917567,9917579,1,1,0,1,0,0.5,8
+all_dates,2024,Hanwha,gaslog,2,9962407,9962419,1,1,0,2,0,1,8
+all_dates,2024,Hanwha,h-line/pan ocean/sk,2,9976903,9976915,1,1,0,1,0,0.5,12
+all_dates,2024,Hanwha,mol,5,9958298,9963449,1,1,1,0,3,1.4,10
+all_dates,2024,Hudong,mol & cslng jv,2,9953248,9953250,0,2,0,0,0,0,9
+all_dates,2024,Hudong,united liquefied gas,2,9958640,9958652,1,1,0,5,0,2.5,0
+all_dates,2024,Hyundai,capital gas,3,9958286,9957725,1,1,1,0,0,0.666666666667,5
+all_dates,2024,Hyundai,hyundai lng shipping,5,9937945,9947603,1,1,0,8,0,3.8,2
+all_dates,2024,Hyundai,knutsen oas,3,9946350,9946362,1,1,0,24,12,12,-3
+all_dates,2024,Hyundai,pan ocean,3,9926908,9947512,1,1,0,5,0,2,8
+all_dates,2024,Samsung,celsius shipping,5,9945447,9948736,1,1,0,11,0,6,-2
+all_dates,2024,Samsung,global meridian,4,9956599,9956587,1,1,3,0,0,2.75,4
+all_dates,2024,Samsung,maran gas maritime,2,9941518,9941520,1,1,0,1,0,0.5,8
+all_dates,2024,Samsung,nyk line,3,9953523,9963853,1,1,0,10,0,3.66666666667,2
+all_dates,2024,Samsung,oceonix services ltd,2,9977220,9977232,1,1,0,1,0,0.5,11
+all_dates,2025,Dalian,china merchants energy shipping,3,9970650,9989118,1,1,0,9,0,4.33333333333,9
+all_dates,2025,Hanwha,bw,4,9960588,9968944,1,1,0,10,0,5.25,5
+all_dates,2025,Hanwha,gaslog,2,9962421,9962433,1,1,0,2,0,1,9
+all_dates,2025,Hanwha,maran gas maritime,4,9961398,9963827,1,1,0,3,0,3.75,10
+all_dates,2025,Hudong,"k line, china merchants energy shipping, cmc",3,9997701,9997684,1,1,0,4,1,1.66666666667,17
+all_dates,2025,Hudong,"misc, nyk line, k line, china lng",2,9986609,9986611,1,1,0,2,0,1,5
+all_dates,2025,Hudong,mol,2,9961489,9961491,1,1,0,10,0,5,0
+all_dates,2025,Hudong,"mol, cosco shipping energy transportation",2,9953262,9953274,1,1,0,1,0,0.5,0
+all_dates,2025,Hudong,united liquefied gas,2,9958664,1023865,1,1,0,14,14,7,-3
+all_dates,2025,Hyundai,coolco,2,9976147,9976135,1,1,3,0,0,1.5,-2
+all_dates,2025,Hyundai,dynagas,3,9967330,9967342,1,1,1,10,0,3.66666666667,3
+all_dates,2025,Hyundai,jp morgan,2,9947639,9947627,1,1,1,0,0,0.5,8
+all_dates,2025,Hyundai,knutsen oas,7,9975507,9972218,1,1,0,7,1,4,5
+all_dates,2025,Hyundai,sk shipping,2,9975521,9975533,1,1,0,1,0,0.5,2
+all_dates,2025,Jiangnan,adnoc l&s,3,9965423,9972945,1,1,0,9,0,5,-1
+all_dates,2025,Samsung,celsius shipping,3,9958999,9969223,1,1,0,8,0,3.66666666667,2
+all_dates,2025,Samsung,h-line shipping,6,9972359,9974149,1,1,2,6,2,3.16666666667,1
+all_dates,2025,Samsung,jp morgan,9,9958858,9977311,1,1,0,15,0,7.66666666667,2
+all_dates,2025,Samsung,k3 consortium,2,9976812,9976824,0,2,0,0,0,0,0
+earlier_dates,2016,Hanwha,hyundai lng shipping,2,9761841,9761853,1,1,0,1,0,0.5,17
+earlier_dates,2016,Hanwha,korea line,2,9761827,9761839,1,1,0,1,0,0.5,16
+earlier_dates,2016,Hanwha,maran gas maritime,4,9701217,9732371,1,1,0,7,0,4.5,7
+earlier_dates,2016,Hanwha,teekay,2,9681699,9721401,1,1,0,7,0,3.5,7
+earlier_dates,2016,Hudong,china shipping group,3,9672820,9672844,1,1,0,8,0,3.66666666667,10
+earlier_dates,2017,Hanwha,dynagas,2,9768368,9768370,0,2,0,0,0,0,11
+earlier_dates,2017,Hanwha,frontline management,2,9762261,9762273,0,2,0,0,0,0,13
+earlier_dates,2017,Hanwha,teekay,4,9705641,9770921,1,1,1,4,1,1.75,10
+earlier_dates,2017,Hudong,china shipping group,3,9694749,9672818,1,1,0,8,8,4,9
+earlier_dates,2017,Imabari,elcano,2,9742819,9742807,1,1,3,0,0,1.5,15
+earlier_dates,2017,Japan Marine,mol,2,9736092,9758832,1,1,0,7,0,3.5,22
+earlier_dates,2017,Samsung,"sk shipping, marubeni",2,9693161,9693173,1,1,0,6,0,3,7
+trade_dates,2015,Hyundai,dynagas,2,9655444,9655456,1,1,0,6,0,3,7
+trade_dates,2015,Hyundai,maran gas,3,9650054,9682588,1,1,0,4,0,3.33333333333,9
+trade_dates,2015,Samsung,bonny gas transport,4,9690145,9690171,1,1,0,7,0,3.75,11
+trade_dates,2015,Samsung,chevron,3,9610767,9680188,1,1,0,25,0,10,1
+trade_dates,2016,Hyundai,knutsen,2,9721724,9721736,1,1,0,2,0,1,9
+trade_dates,2016,Hyundai,maran gas,4,9682590,9709491,1,1,0,8,0,4.25,5
+trade_dates,2016,Hyundai,petronas,3,9714288,9714305,1,1,0,13,0,6.33333333333,13
+trade_dates,2016,Samsung,gaslog,4,9687019,9707510,1,1,0,7,0,4,3

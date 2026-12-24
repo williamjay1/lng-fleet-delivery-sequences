@@ -1,0 +1,21 @@
+subset,target,builder,owner,n,pairs,first,listed,fixed,gain,q_last,gain_last,pair_sum,profile
+IGU,2016,Hanwha,hyundai lng shipping,2,1,5,5,5.5,0.5,5,0.5,5,5 6
+IGU,2016,Hanwha,korea line,2,1,4,4,4.5,0.5,4,0.5,4,4 5
+IGU,2016,Hanwha,maran gas maritime,4,6,0,0,0.75,0.75,1,1.25,1,0 0 1 2
+IGU,2016,Hanwha,teekay,2,1,0,0,1,1,0,1,0,0 2
+IGU,2016,Hudong,china shipping group,3,3,0,0,2.33333333333,2.33333333333,1,3.66666666667,1,0 1 6
+IGU,2017,Hanwha,dynagas,2,1,0,0,0,0,0,0,0,0 0
+IGU,2017,Hanwha,frontline management,2,1,1,1,1,0,1,0,1,1 1
+IGU,2017,Hanwha,teekay,4,6,0,0,0.5,0.5,0,1.5,0,0 0 0 2
+IGU,2017,Hudong,china shipping group,3,3,0,0,2,2,1,3,1,0 1 5
+IGU,2017,Imabari,elcano,2,1,3,6,4.5,1.5,3,1.5,3,6 3
+IGU,2017,Japan Marine,mol,2,1,6,6,6,0,6,0,6,6 6
+IGU,2017,Samsung,"sk shipping, marubeni",2,1,0,0,0.5,0.5,0,0.5,0,0 1
+Trade,2015,Hyundai,dynagas,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+Trade,2015,Hyundai,maran gas,3,3,0,0,1.33333333333,1.33333333333,1,1.66666666667,1,0 3 1
+Trade,2015,Samsung,bonny gas transport,4,6,0,0,3,3,6,3,6,0 0 6 6
+Trade,2015,Samsung,chevron,3,3,0,0,2,2,0,4,0,0 0 6
+Trade,2016,Hyundai,knutsen,2,1,0,0,0,0,0,0,0,0 0
+Trade,2016,Hyundai,maran gas,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+Trade,2016,Hyundai,petronas,3,3,1,1,4.33333333333,3.33333333333,7,1.66666666667,8,1 6 6
+Trade,2016,Samsung,gaslog,4,6,0,0,0,0,0,0,0,0 0 0 0

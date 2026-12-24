@@ -1,0 +1,79 @@
+target,owner,builder,n,numbered,source,first,uniform,imo,varying,earliest,any_change
+2018,flex lng,Samsung,2,1,date,0,0.5,0,1,1,0
+2018,flex lng,Samsung,2,1,gtt,0,0.5,0,1,1,0
+2019,frontline management,Hanwha,2,0,date,0,1,0,1,1,0
+2019,frontline management,Hanwha,2,0,gtt,0,1,0,1,1,0
+2019,knutsen oas,Hyundai,2,1,date,0,1,2,1,1,0
+2019,knutsen oas,Hyundai,2,1,gtt,0,1,2,1,1,0
+2019,sk shipping,Hyundai,2,0,date,0,0,0,0,0,0
+2019,sk shipping,Hyundai,2,0,gtt,0,0,0,0,0,0
+2020,capital ship management,Hyundai,2,1,date,0,1,0,1,1,0
+2020,capital ship management,Hyundai,2,1,gtt,0,1,0,1,1,0
+2020,nyk,Hyundai,2,0,date,6,3,0,1,0,0
+2020,nyk,Hyundai,2,0,gtt,6,3,0,1,0,0
+2021,alpha gas,Hanwha,2,1,date,0,0.5,0,1,1,0
+2021,alpha gas,Hanwha,2,1,gtt,0,0.5,0,1,1,0
+2021,bw,Hanwha,2,1,date,0,1,0,1,1,0
+2021,bw,Hanwha,2,1,gtt,0,1,0,1,1,0
+2021,minerva marine,Hanwha,2,1,date,0,2.5,0,1,1,0
+2021,minerva marine,Hanwha,2,1,gtt,0,2.5,0,1,1,0
+2021,flex lng,Hyundai,2,0,date,4,2,0,1,0,0
+2021,flex lng,Hyundai,2,0,gtt,4,2,0,1,0,0
+2021,n.y.k. line,Hyundai,2,1,date,0,0,0,0,0,1
+2021,n.y.k. line,Hyundai,2,1,gtt,0,1,0,1,1,1
+2022,"cosco shanghai, cosco oil shipping, jiafu shipping",Hudong,2,1,date,0,0.5,0,1,1,0
+2022,"cosco shanghai, cosco oil shipping, jiafu shipping",Hudong,2,1,gtt,0,0.5,0,1,1,0
+2022,dynacom,Hyundai,2,1,date,0,1,0,1,1,0
+2022,dynacom,Hyundai,2,1,gtt,0,1,0,1,1,0
+2022,knutsen,Hyundai,3,1,date,0,2.33333333333,0,1,1,0
+2022,knutsen,Hyundai,3,1,gtt,0,2.33333333333,0,1,1,0
+2022,korea line corp.,Hyundai,4,1,date,0,2.25,0,1,1,0
+2022,korea line corp.,Hyundai,4,1,gtt,0,2.25,0,1,1,0
+2022,j.p.morgan,Samsung,2,1,date,0,2.5,0,1,1,0
+2022,j.p.morgan,Samsung,2,1,gtt,0,2.5,0,1,1,0
+2023,dynagas ltd,Hyundai,2,1,date,0,1,0,1,1,0
+2023,dynagas ltd,Hyundai,2,1,gtt,0,1,0,1,1,0
+2023,knutsen oas shipping,Hyundai,3,0,date,0,1.33333333333,0,1,1,0
+2023,knutsen oas shipping,Hyundai,3,0,gtt,0,1.33333333333,0,1,1,0
+2023,korea line lng,Hyundai,2,0,date,0,0.5,0,1,1,0
+2023,korea line lng,Hyundai,2,0,gtt,0,0.5,0,1,1,0
+2024,h-line/pan ocean/sk,Hanwha,2,1,date,0,0.5,0,1,1,0
+2024,h-line/pan ocean/sk,Hanwha,2,1,gtt,0,0.5,0,1,1,0
+2024,mol,Hanwha,5,1,date,1,1.4,3,1,0,0
+2024,mol,Hanwha,5,1,gtt,1,1.4,3,1,0,0
+2024,mol & cslng jv,Hudong,2,1,date,0,0,0,0,0,0
+2024,mol & cslng jv,Hudong,2,1,gtt,0,0,0,0,0,0
+2024,capital gas,Hyundai,3,0,date,1,0.666666666667,0,1,0,0
+2024,capital gas,Hyundai,3,0,gtt,1,0.666666666667,0,1,0,0
+2024,knutsen oas,Hyundai,3,1,date,0,12,12,1,1,0
+2024,knutsen oas,Hyundai,3,1,gtt,0,12,12,1,1,0
+2024,pan ocean,Hyundai,3,1,date,0,2,0,1,1,0
+2024,pan ocean,Hyundai,3,1,gtt,0,2,0,1,1,0
+2024,celsius shipping,Samsung,5,1,date,0,6,0,1,1,0
+2024,celsius shipping,Samsung,5,1,gtt,0,6,0,1,1,0
+2024,maran gas maritime,Samsung,2,1,date,0,0.5,0,1,1,0
+2024,maran gas maritime,Samsung,2,1,gtt,0,0.5,0,1,1,0
+2024,oceonix services ltd,Samsung,2,1,date,0,0.5,0,1,1,0
+2024,oceonix services ltd,Samsung,2,1,gtt,0,0.5,0,1,1,0
+2025,bw,Hanwha,4,1,date,0,5.25,0,1,1,0
+2025,bw,Hanwha,4,1,gtt,0,5.25,0,1,1,0
+2025,gaslog,Hanwha,2,1,date,0,1,0,1,1,1
+2025,gaslog,Hanwha,2,1,gtt,0,1.5,0,1,1,1
+2025,"k line, china merchants energy shipping, cmc",Hudong,3,1,date,0,1.66666666667,1,1,1,0
+2025,"k line, china merchants energy shipping, cmc",Hudong,3,1,gtt,0,1.66666666667,1,1,1,0
+2025,"misc, nyk line, k line, china lng",Hudong,2,1,date,0,1,0,1,1,0
+2025,"misc, nyk line, k line, china lng",Hudong,2,1,gtt,0,1,0,1,1,0
+2025,"mol, cosco shipping energy transportation",Hudong,2,1,date,0,0.5,0,1,1,0
+2025,"mol, cosco shipping energy transportation",Hudong,2,1,gtt,0,0.5,0,1,1,0
+2025,united liquefied gas,Hudong,2,1,date,0,7,14,1,1,0
+2025,united liquefied gas,Hudong,2,1,gtt,0,7,14,1,1,0
+2025,coolco,Hyundai,2,0,date,3,1.5,0,1,0,1
+2025,coolco,Hyundai,2,0,gtt,5,2.5,0,1,0,1
+2025,dynagas,Hyundai,3,0,date,1,3.66666666667,0,1,0,0
+2025,dynagas,Hyundai,3,0,gtt,1,3.66666666667,0,1,0,0
+2025,jp morgan,Hyundai,2,0,date,1,0.5,0,1,0,0
+2025,jp morgan,Hyundai,2,0,gtt,1,0.5,0,1,0,0
+2025,knutsen oas,Hyundai,7,1,date,0,4,1,1,1,1
+2025,knutsen oas,Hyundai,7,1,gtt,3,5.71428571429,0,1,0,1
+2025,k3 consortium,Samsung,2,1,date,0,0,0,0,0,0
+2025,k3 consortium,Samsung,2,1,gtt,0,0,0,0,0,0

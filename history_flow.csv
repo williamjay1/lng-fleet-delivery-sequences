@@ -1,0 +1,83 @@
+edition,page,row,ship,label,yard,target,marked,m3,imo,builder,active22,name26,page26,candidates,data_row,reported_month,gtt_name,gtt_type,gtt_m3,gtt_builder,technology,repeat,date,basis,owner,status
+2015,94,3,HYUNDAI SAMHO S690,Maran Gas Maritime,Hyundai,2016,0,174000,9682590,Hyundai,2016,Maran Gas Agamemnon,72,1,485,05/2016,MARAN GAS AGAMEMNON,LNG Carrier,174 000,HD HSHI,Mark III Flex,False,,,maran gas maritime,older
+2015,94,4,MARIA ENERGY,Tsakos,Hyundai,2016,0,174000,9659725,Hyundai,2016,Maria Energy,72,1,476,10/2016,MARIA ENERGY,LNG Carrier,174 000,HD HHI,Mark III Flex,False,,,tsakos,older
+2015,94,5,N/B SAMSUNG-NLNG 3,Nigeria LNG Ltd,Samsung,2016,0,170000,9690169,Samsung,2016,LNG Abuja II,71,1,490,03/2016,LNG ABUJA II,LNG Carrier,175 000,SHI,Mark III Flex,False,,,nigeria lng ltd,older
+2015,94,6,DAEWOO 2418,Sovcomflot,Daewoo,2016,0,170000,9737187,Hanwha,2016,Christophe De Margerie,67,1,457,03/2017,CHRISTOPHE DE MARGERIE,Ice Class LNG Carrier,172 600,Hanwha Ocean,NO96 GW,False,2017-03,hanhist,sovcomflot,use
+2015,94,7,HUDONG-ZHONGHUA H1673A,"MOL, China LNG",Hudong- Zhonghua,2016,0,172000,9613161,Hudong,2016,Kumul,70,1,486,04/2016,KUMUL,LNG Carrier,172 000,HZ,NO96,False,2016-04,otherhist,"mol, china lng",use
+2015,94,8,KAWASAKI SAKAIDE 1712,"MOL, KEPCO",Kawasaki Sakaide,2016,0,164700,9666986,Kawasaki,2016,LNG Fukurokuju,71,0,,,,,,,,False,2016-06,icehist,"mol, kepco",use
+2015,94,9,N/B Daewoo - TEEKAY 2,Teekay,Daewoo,2016,0,173400,9681699,Hanwha,2016,Seapeak Oak,74,0,,,,,,,,False,2016-07,hanhist,teekay,use
+2015,94,10,N/B HUDONG SINOPEC 2,China Shipping Group,Hudong- Zhonghua,2016,0,174000,9672820,Hudong,2016,Cesi Gladstone,67,1,474,10/2016,CESI GLADSTONE,LNG Carrier,174 100,HZ,NO96,False,2016-10,otherhist,china shipping group,use
+2015,94,11,N/B DAEWOO - MARAN 5,Maran Gas Maritime,Daewoo,2016,0,173400,9701217,Hanwha,2016,Maran Gas Amphipolis,72,1,480,07/2016,MARAN GAS AMPHIPOLIS,LNG Carrier,173 400,Hanwha Ocean,NO96 L03,False,2016-07,hanhist,maran gas maritime,use
+2015,94,12,DAEWOO 2456,Maran Gas Maritime,Daewoo,2016,0,173400,9753014,Hanwha,2019,Maran Gas Chios,72,1,389,03/2019,MARAN GAS CHIOS,LNG Carrier,173 400,Hanwha Ocean,NO96 GW,False,,,maran gas maritime,panel
+2015,94,13,N/B DAEWOO - MARAN 7,Maran Gas Maritime,Daewoo,2016,0,173400,9732369,Hanwha,2016,Maran Gas Vergina,72,0,,,,,,,,False,2016-12,hanhist,maran gas maritime,use
+2015,94,14,N/B HUDONG SINOPEC 3,China Shipping Group,Hudong- Zhonghua,2016,0,174000,9672832,Hudong,2017,Cesi Qingdao,67,1,466,01/2017,CESI QINGDAO,LNG Carrier,174 100,HZ,NO96,False,2017-01,otherhist,china shipping group,use
+2015,94,15,N/B SAMSUNG-NLNG 4,Nigeria LNG Ltd,Samsung,2016,0,170000,9690171,Samsung,2016,LNG Abalamabie,71,0,,,,,,,,False,,,nigeria lng ltd,older
+2015,94,16,SAMSUNG Chevron 6,Chevron,Samsung,2016,0,154948,9680190,Samsung,2017,Asia Venture,66,1,446,06/2017,ASIA VENTURE,LNG Carrier,160 000,SHI,Mark III,False,,,chevron,older
+2015,94,17,DAEWOO 2457,Maran Gas Maritime,Daewoo,2016,0,173400,9753026,Hanwha,2019,Woodside Chaney,76,2,,,,,,,,False,,,maran gas maritime,panel
+2015,94,18,N/B HYUNDAI-MARAN S734,Maran Gas Maritime,Hyundai,2016,0,174000,9709489,Hyundai,2016,Maran Gas Pericles,72,1,479,08/2016,MARAN GAS PERICLES,LNG Carrier,174 000,HD HSHI,Mark III Flex,False,,,maran gas maritime,older
+2015,94,19,N/B HYUNDAI-NYK/SCI,NYK,Hyundai,2016,0,173000,9723801,Hyundai,2016,Prachi,74,1,469,11/2016,PRACHI,LNG Carrier,173 000,HD HHI,Mark III Flex,False,,,nyk,older
+2015,94,20,N/B SAMSUNG-GASLOG 9,GasLog,Samsung,2016,0,174000,9687019,Samsung,2016,Gaslog Greece,69,1,488,03/2016,GASLOG GREECE,LNG Carrier,174 000,SHI,Mark III Flex,False,,,gaslog,older
+2015,94,21,NORSPAN LNG 9,Knutsen OAS,Hyundai,2016,0,176300,9721724,Hyundai,2016,La Mancha Knutsen,70,1,478,09/2016,LA MANCHA KNUTSEN,LNG Carrier,176 000,HD HHI,Mark III Flex,False,,,knutsen oas,older
+2015,94,22,KL-DAEWOO 1,Korea Line,Daewoo,2016,0,174000,9761827,Hanwha,2017,SM Eagle,75,1,453,04/2017,SM EAGLE,LNG Carrier,174 000,Hanwha Ocean,NO96 GW,False,2017-04,hanhist,korea line,use
+2015,94,23,GNL DEL PLATA,MOL,Daewoo,2016,0,263000,9713105,Hanwha,2017,Bauhinia Spirit,66,0,,,,,,,,False,2017-10,hanhist,mol,use
+2015,94,24,HYUNDAI SAMHO S691,Maran Gas Maritime,Hyundai,2016,0,174000,9682605,Hyundai,2016,Maran Gas Hector,72,1,471,11/2016,MARAN GAS HECTOR,LNG Carrier,174 000,HD HSHI,Mark III Flex,False,,,maran gas maritime,older
+2015,94,25,N/B DAEWOO - MARAN 6,Maran Gas Maritime,Daewoo,2016,0,173400,9701229,Hanwha,2017,Maran Gas Roxana,72,1,465,01/2017,MARAN GAS ROXANA,LNG Carrier,173 400,Hanwha Ocean,NO96 L03,False,2017-01,hanhist,maran gas maritime,use
+2015,94,26,N/B HYUNDAI-PETRONAS 1,PETRONAS,Hyundai,2016,0,150200,9714276,Hyundai,2016,Seri Camellia,75,0,,,,,,,,False,2016-09,otherhist,petronas,use
+2015,94,27,SAMSUNG 2102,GasLog,Samsung,2016,0,174000,9707508,Samsung,2016,Gaslog Geneva,69,1,477,09/2016,GASLOG GENEVA,LNG Carrier,174 000,SHI,Mark III Flex,False,,,gaslog,older
+2015,94,28,HYUNDAI-DAEWOO 1,Hyundai LNG Shipping,Daewoo,2016,0,174000,9761841,Hanwha,2017,Hyundai Princepia,70,1,451,05/2017,HYUNDAI PRINCEPIA,LNG Carrier,174 000,Hanwha Ocean,NO96 GW,False,2017-05,hanhist,hyundai lng shipping,use
+2015,94,29,N/B DAEWOO - MARAN 8,Maran Gas Maritime,Daewoo,2016,0,173400,9732371,Hanwha,2017,Maran Gas Olympias,72,1,461,02/2017,MARAN GAS OLYMPIAS,LNG Carrier,173 400,Hanwha Ocean,NO96 L03,False,2017-02,hanhist,maran gas maritime,use
+2015,94,30,N/B HUDONG SINOPEC 4,China Shipping Group,Hudong- Zhonghua,2016,0,174000,9672844,Hudong,2017,Cesi Beihai,67,1,449,06/2017,CESI BEIHAI,LNG Carrier,174 100,HZ,NO96,False,2017-06,otherhist,china shipping group,use
+2015,94,31,N/B HYUNDAI-MARAN S735,Maran Gas Maritime,Hyundai,2016,0,174000,9709491,Hyundai,2017,Maran Gas Ulysses,72,1,463,01/2017,MARAN GAS ULYSSES,LNG Carrier,174 000,HD HSHI,Mark III Flex,False,,,maran gas maritime,older
+2015,94,32,N/B KAWASAKI-Kline 1,K Line,Kawaski,2016,0,182000,9698123,Kawasaki,2018,Pacific Breeze,73,0,,,,,,,,False,2018-03,icehist,k line,use
+2015,94,33,N/B SAMSUNG-GASLOG 10,GasLog,Samsung,2016,0,174000,9687021,Samsung,2016,Gaslog Glasgow,69,1,483,06/2016,GASLOG GLASGOW,LNG Carrier,174 000,SHI,Mark III Flex,False,,,gaslog,older
+2015,94,34,KL-DAEWOO 2,Korea Line,Daewoo,2016,0,174000,9761839,Hanwha,2017,SM Seahawk,75,1,450,05/2017,SM SEAHAWK,LNG Carrier,174 000,Hanwha Ocean,NO96 GW,False,2017-05,hanhist,korea line,use
+2015,94,35,N/B BW FSRU 2,BW,Samsung,2016,0,170000,9724946,Samsung,2017,BW Integrity,66,1,455,04/2017,BW INTEGRITY,Regas Vessel,170 000,SHI,Mark III,False,2017-03,otherhist,bw,use
+2015,94,36,N/B HYUNDAI-PETRONAS 2,PETRONAS,Hyundai,2016,0,150200,9714288,Hyundai,2017,Seri Cenderawasih,75,0,,,,,,,,False,,,petronas,older
+2015,95,1,N/B KAWASAKI-Unknown 1,,Kawaski,2016,0,164700,9749609,Kawasaki,2018,Enshu Maru,68,0,,,,,,,,False,,,,owner missing
+2015,95,2,N/B MITSUBISHI -KLINE 1,"K-Line, Inpex",Mitsubishi,2016,0,153300,9698111,Mitsubishi,2018,Oceanic Breeze,73,0,,,,,,,,False,2018-04,icehist,"k-line, inpex",use
+2015,95,3,NORSPAN LNG 10,Knutsen OAS,Hyundai,2016,0,176300,9721736,Hyundai,2016,Rioja Knutsen,74,1,470,11/2016,RIOJA KNUTSEN,LNG Carrier,176 000,HD HHI,Mark III Flex,False,,,knutsen oas,older
+2015,95,4,HYUNDAI ULSAN 2813,HYPROC,Hyundai,2016,0,171800,9761243,Hyundai,2016,Tessala,75,0,,,,,,,,False,2016-12,otherhist,hyproc,use
+2015,95,5,HYUNDAI-DAEWOO 2,Hyundai LNG Shipping,Daewoo,2016,0,174000,9761853,Hanwha,2017,Hyundai Peacepia,70,1,448,06/2017,HYUNDAI PEACEPIA,LNG Carrier,174 000,Hanwha Ocean,NO96 GW,False,2017-06,hanhist,hyundai lng shipping,use
+2015,95,6,KAWASAKI SAKAIDE 3,K Line,Kawasaki Sakaide,2016,0,164700,9766023,Kawasaki,,,,0,,,,,,,,False,,,k line,date missing
+2015,95,7,SK-SAMSUNG 2,SK Shipping,Samsung,2016,0,174000,9761815,Samsung,2018,,,0,,,,,,,,False,2018-03,otherhist,sk shipping,use
+2015,95,8,N/B DAEWOO-TEEKAY 2411,Teekay,Daewoo,2016,0,173400,9721401,Hanwha,2017,Seapeak Vancouver,74,0,,,,,,,,False,2017-02,hanhist,teekay,use
+2015,95,9,N/B SAMSUNG-GASLOG 12,GasLog,Samsung,2016,0,174000,9707510,Samsung,2016,Gaslog Gibraltar,69,1,473,10/2016,GASLOG GIBRALTAR,LNG Carrier,174 000,SHI,Mark III Flex,False,,,gaslog,older
+2016,83,4,,Elcano,Imabari,2017,,178000,9742819,Imabari,,,,,,,,,,,,False,2018-06,icehist,elcano,use
+2016,83,5,,Elcano,Imabari,2017,,178000,9742807,Imabari,,,,,,,,,,,,False,2018-03,icehist,elcano,use
+2016,83,11,,Teekay,Daewoo,2017,,173400,9705641,Hanwha,,,,,,,,,,,,False,2017-11,hanhist,teekay,use
+2016,83,12,,Teekay,Daewoo,2017,,173400,9705653,Hanwha,,,,,,,,,,,,False,2017-10,hanhist,teekay,use
+2016,83,13,,Dynagas,Daewoo,2017,,172000,9768368,Hanwha,,,,,,,,,,,,False,2017-11,hanhist,dynagas,use
+2016,83,14,,Dynagas,Daewoo,2017,,172000,9768370,Hanwha,,,,,,,,,,,,False,2017-11,hanhist,dynagas,use
+2016,83,15,,Teekay,Daewoo,2017,,172000,9750696,Hanwha,,,,,,,,,,,,False,2017-12,hanhist,teekay,use
+2016,83,27,,BW,Daewoo,2017,,174300,9758064,Hanwha,,,,,,,,,,,,False,2018-01,icehist,bw,use
+2016,83,35,,Frontline Management,Daewoo,2017,,173400,9762261,Hanwha,,,,,,,,,,,,False,2018-01,iceextra,frontline management,use
+2016,83,36,,Frontline Management,Daewoo,2017,,174000,9762273,Hanwha,,,,,,,,,,,,False,2018-01,iceextra,frontline management,use
+2016,83,37,,Korea Line,Daewoo,2017,,174000,9761827,Hanwha,,,,,,,,,,,,True,2017-04,hanhist,korea line,repeat
+2016,83,38,,Korea Line,Daewoo,2017,,174000,9761839,Hanwha,,,,,,,,,,,,True,2017-05,hanhist,korea line,repeat
+2016,83,39,,Hyundai LNG Shipping,Daewoo,2017,,174000,9761841,Hanwha,,,,,,,,,,,,True,2017-05,hanhist,hyundai lng shipping,repeat
+2016,84,2,,Teekay,Daewoo,2017,,173400,9770921,Hanwha,,,,,,,,,,,,False,2018-02,hanhist,teekay,use
+2016,84,16,,MOL,Daewoo,2017,,263000,9713105,Hanwha,,,,,,,,,,,,True,2017-10,hanhist,mol,repeat
+2016,84,18,,Teekay,Hudong-Zhonghua,2017,,174000,9750220,Hudong,,,,,,,,,,,,False,2017-10,otherhist,teekay,use
+2016,84,24,,China Shipping Group,Hudong-Zhonghua,2017,,174000,9694749,Hudong,,,,,,,,,,,,False,2017-09,otherhist,china shipping group,use
+2016,84,25,,China Shipping Group,Hudong-Zhonghua,2017,,174000,9694751,Hudong,,,,,,,,,,,,False,2018-01,otherhist,china shipping group,use
+2016,84,26,,China Shipping Group,Hudong-Zhonghua,2017,,174000,9672818,Hudong,,,,,,,,,,,,False,2018-05,otherhist,china shipping group,use
+2016,85,3,,Hoegh,Hyundai,2017,,170000,9762962,Hyundai,,,,,,,,,,,,False,2017-04,hanhist,hoegh,use
+2016,85,4,,GasLog,Hyundai,2017,,174000,9748899,Hyundai,,,,,,,,,,,,False,,,gaslog,plans
+2016,85,5,,GasLog,Hyundai,2017,,174000,9748904,Hyundai,,,,,,,,,,,,False,,,gaslog,panel
+2016,85,12,,MOL,Japan Marine,2017,,165000,9736092,Japan Marine,,,,,,,,,,,,False,2018-10,icehist,mol,use
+2016,85,13,,NYK,Japan Marine,2017,,165000,9752565,Japan Marine,,,,,,,,,,,,False,2019-04,icehist,nyk,use
+2016,85,14,,MOL,Japan Marine,2017,,165000,9758832,Japan Marine,,,,,,,,,,,,False,2019-05,icehist,mol,use
+2016,85,16,,Gazprom JSC,Hyundai,2017,,174000,9778313,Hyundai,,,,,,,,,,,,False,2018-10,iceextra,gazprom jsc,use
+2016,85,19,,Mitsui & Co,Kawasaki Sakaide,2017,,155000,9759240,Kawasaki,,,,,,,,,,,,False,,,mitsui & co,panel
+2016,85,20,,Mitsui & Co,Kawasaki Sakaide,2017,,155000,9759252,Kawasaki,,,,,,,,,,,,False,,,mitsui & co,panel
+2016,85,21,,,Kawasaki Sakaide,2017,,177000,9774135,Kawasaki,,,,,,,,,,,,False,2018-02,iceextra,,owner missing
+2016,86,7,,NYK,Mitsubishi,2017,,155300,9743875,Mitsubishi,,,,,,,,,,,,False,2018-03,icehist,nyk,use
+2016,86,16,,HYPROC,Hyundai,2017,,171800,9761267,Hyundai,,,,,,,,,,,,False,2017-03,otherhist,hyproc,use
+2016,86,20,,"SK Shipping, Marubeni",Samsung,2017,,180000,9693161,Samsung,,,,,,,,,,,,False,2017-07,otherhist,"sk shipping, marubeni",use
+2016,86,21,,"SK Shipping, Marubeni",Samsung,2017,,180000,9693173,Samsung,,,,,,,,,,,,False,2018-01,otherhist,"sk shipping, marubeni",use
+2016,86,27,,GasLog,Samsung,2017,,174000,9744013,Samsung,,,,,,,,,,,,False,,,gaslog,panel
+2016,86,28,,GasLog,Samsung,2017,,174000,9744025,Samsung,,,,,,,,,,,,False,,,gaslog,panel
+2016,86,34,,Golar LNG,Samsung,2017,,170000,9785500,Samsung,,,,,,,,,,,,False,2018-09,iceextra,golar lng,use
+2016,86,36,,PETRONAS,Hyundai,2017,,150200,9714305,Hyundai,,,,,,,,,,,,False,,,petronas,older
+2016,87,2,,PETRONAS,Hyundai,2017,,150200,9756389,Hyundai,,,,,,,,,,,,False,2018-04,otherhist,petronas,use
+2016,87,3,,PETRONAS,Hyundai,2017,,150200,9714290,Hyundai,,,,,,,,,,,,False,,,petronas,older

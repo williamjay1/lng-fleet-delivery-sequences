@@ -1,0 +1,332 @@
+cohort,metric,target,builder,owner,n,project,early,same_size,same_charter,print_ids,labels,profile,numbered,numbered_wide,numbered_four,low_number_slot,low_imo_slot,varies,first_best,first,uniform,imo,number,diff_uniform,diff_imo
+panel,calendar,2018,Hanwha,bp,4,0,0,1,0,9766530 9766542 9766554 9766566,DAEWOO 2441 | DAEWOO 2442 | DAEWOO 2443 | DAEWOO 2444,5 10 12 13,1,1,1,1,1,1,1,0,5,0,0,5,0
+panel,reviews18,2018,Hanwha,bp,4,0,0,1,0,9766530 9766542 9766554 9766566,DAEWOO 2441 | DAEWOO 2442 | DAEWOO 2443 | DAEWOO 2444,5 10 12 13,1,1,1,1,1,1,1,0,5,0,0,5,0
+panel,card,2018,Hanwha,bp,4,0,0,1,0,9766530 9766542 9766554 9766566,DAEWOO 2441 | DAEWOO 2442 | DAEWOO 2443 | DAEWOO 2444,0 0 0 1,1,1,1,1,1,1,1,0,0.25,0,0,0.25,0
+panel,calendar,2018,Hanwha,bw,2,0,0,0,0,9758076 9792591,DAEWOO 2436 | DAEWOO 2488,3 15,1,1,1,1,1,1,1,0,6,0,0,6,0
+panel,reviews18,2018,Hanwha,bw,2,0,0,0,0,9758076 9792591,DAEWOO 2436 | DAEWOO 2488,3 15,1,1,1,1,1,1,1,0,6,0,0,6,0
+panel,card,2018,Hanwha,bw,2,0,0,0,0,9758076 9792591,DAEWOO 2436 | DAEWOO 2488,0 3,1,1,1,1,1,1,1,0,1.5,0,0,1.5,0
+panel,calendar,2018,Hanwha,chandris group,2,0,0,0,0,9766889 9785158,DAEWOO 2460 | DAEWOO 2464,1 10,1,1,1,1,1,1,1,0,4.5,0,0,4.5,0
+panel,reviews18,2018,Hanwha,chandris group,2,0,0,0,0,9766889 9785158,DAEWOO 2460 | DAEWOO 2464,1 10,1,1,1,1,1,1,1,0,4.5,0,0,4.5,0
+panel,card,2018,Hanwha,chandris group,2,0,0,0,0,9766889 9785158,DAEWOO 2460 | DAEWOO 2464,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2018,Hanwha,dynagas,3,0,0,1,0,9750701 9750713 9750660,DAEWOO 2424 | DAEWOO 2425 | DAEWOO 2432,1 8 19,1,1,1,1,3,1,1,0,8.33333333333,18,0,8.33333333333,18
+panel,reviews18,2018,Hanwha,dynagas,3,0,0,1,0,9750701 9750713 9750660,DAEWOO 2424 | DAEWOO 2425 | DAEWOO 2432,1 8 18,1,1,1,1,3,1,1,0,8,17,0,8,17
+panel,card,2018,Hanwha,dynagas,3,0,0,1,0,9750701 9750713 9750660,DAEWOO 2424 | DAEWOO 2425 | DAEWOO 2432,0 0 6,1,1,1,1,3,1,1,0,2,6,0,2,6
+panel,calendar,2018,Hanwha,sovcomflot,3,0,0,1,0,9768382 9768394 9768526,DAEWOO 2427 | DAEWOO 2428 | DAEWOO 2429,11 12 13,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,reviews18,2018,Hanwha,sovcomflot,3,0,0,1,0,9768382 9768394 9768526,DAEWOO 2427 | DAEWOO 2428 | DAEWOO 2429,11 12 13,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,card,2018,Hanwha,sovcomflot,3,0,0,1,0,9768382 9768394 9768526,DAEWOO 2427 | DAEWOO 2428 | DAEWOO 2429,0 0 1,1,1,1,1,1,1,1,0,0.333333333333,0,0,0.333333333333,0
+panel,calendar,2018,Hanwha,teekay,3,0,0,1,0,9770933 9770945 9771080,DAEWOO 2454 | DAEWOO 2455 | DAEWOO 2461,5 7 8,1,1,1,1,1,1,1,0,1.66666666667,0,0,1.66666666667,0
+panel,reviews18,2018,Hanwha,teekay,3,0,0,1,0,9770933 9770945 9771080,DAEWOO 2454 | DAEWOO 2455 | DAEWOO 2461,5 7 8,1,1,1,1,1,1,1,0,1.66666666667,0,0,1.66666666667,0
+panel,card,2018,Hanwha,teekay,3,0,0,1,0,9770933 9770945 9771080,DAEWOO 2454 | DAEWOO 2455 | DAEWOO 2461,0 0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2018,Hudong,teekay,2,0,0,1,0,9750232 9750244,HUDONG- ZHONGHUA H1664A | HUDONG- ZHONGHUA H1665A,1 7,1,1,1,1,1,1,1,0,3,0,0,3,0
+panel,reviews18,2018,Hudong,teekay,2,0,0,1,0,9750232 9750244,HUDONG- ZHONGHUA H1664A | HUDONG- ZHONGHUA H1665A,1 7,1,1,1,1,1,1,1,0,3,0,0,3,0
+panel,card,2018,Hudong,teekay,2,0,0,1,0,9750232 9750244,HUDONG- ZHONGHUA H1664A | HUDONG- ZHONGHUA H1665A,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2018,Hyundai,hoegh,2,0,0,0,0,9780354 9822451,FSRU ESPERANZA | HYUNDAI ULSAN 2909,4 12,0,0,0,,1,1,1,0,4,0,,4,0
+panel,reviews18,2018,Hyundai,hoegh,2,0,0,0,0,9780354 9822451,FSRU ESPERANZA | HYUNDAI ULSAN 2909,4 12,0,0,0,,1,1,1,0,4,0,,4,0
+panel,card,2018,Hyundai,hoegh,2,0,0,0,0,9780354 9822451,FSRU ESPERANZA | HYUNDAI ULSAN 2909,0 0,0,0,0,,1,0,0,0,0,0,,0,0
+panel,calendar,2018,Mitsubishi,mol,2,0,0,1,0,9774628 9796781,MITSUBISHI NAGASAKI 2323 | MITSUBISHI NAGASAKI 2326,11 14,1,1,1,1,1,1,1,0,1.5,0,0,1.5,0
+panel,reviews18,2018,Mitsubishi,mol,2,0,0,1,0,9774628 9796781,MITSUBISHI NAGASAKI 2323 | MITSUBISHI NAGASAKI 2326,11 14,1,1,1,1,1,1,1,0,1.5,0,0,1.5,0
+panel,card,2018,Mitsubishi,mol,2,0,0,1,0,9774628 9796781,MITSUBISHI NAGASAKI 2323 | MITSUBISHI NAGASAKI 2326,0 2,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,calendar,2018,Mitsubishi,nyk,4,0,0,0,0,9770438 9779226 9779238 9796793,MITSUBISHI NAGASAKI 2321 | MITSUBISHI NAGASAKI 2324 | MITSUBISHI NAGASAKI 2325 | MITSUBISHI NAGASAKI 2327,15 6 8 19,1,1,1,1,1,1,0,9,6,9,9,-3,0
+panel,reviews18,2018,Mitsubishi,nyk,4,0,0,0,0,9770438 9779226 9779238 9796793,MITSUBISHI NAGASAKI 2321 | MITSUBISHI NAGASAKI 2324 | MITSUBISHI NAGASAKI 2325 | MITSUBISHI NAGASAKI 2327,15 6 8 18,1,1,1,1,1,1,0,9,5.75,9,9,-3.25,0
+panel,card,2018,Mitsubishi,nyk,4,0,0,0,0,9770438 9779226 9779238 9796793,MITSUBISHI NAGASAKI 2321 | MITSUBISHI NAGASAKI 2324 | MITSUBISHI NAGASAKI 2325 | MITSUBISHI NAGASAKI 2327,3 0 0 6,1,1,1,1,1,1,0,3,2.25,3,3,-0.75,0
+panel,calendar,2018,Samsung,flex lng,2,0,0,1,0,9709025 9709037,SAMSUNG 2107 | SAMSUNG 2108,6 7,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,reviews18,2018,Samsung,flex lng,2,0,0,1,0,9709025 9709037,SAMSUNG 2107 | SAMSUNG 2108,6 7,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,card,2018,Samsung,flex lng,2,0,0,1,0,9709025 9709037,SAMSUNG 2107 | SAMSUNG 2108,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2018,Samsung,mitsui & co,3,0,0,1,0,9760768 9760770 9760782,SAMSUNG 2148 | SAMSUNG 2149 | SAMSUNG 2150,4 11 13,1,1,1,1,1,1,1,0,5.33333333333,0,0,5.33333333333,0
+panel,reviews18,2018,Samsung,mitsui & co,3,0,0,1,0,9760768 9760770 9760782,SAMSUNG 2148 | SAMSUNG 2149 | SAMSUNG 2150,4 11 13,1,1,1,1,1,1,1,0,5.33333333333,0,0,5.33333333333,0
+panel,card,2018,Samsung,mitsui & co,3,0,0,1,0,9760768 9760770 9760782,SAMSUNG 2148 | SAMSUNG 2149 | SAMSUNG 2150,0 0 1,1,1,1,1,1,1,1,0,0.333333333333,0,0,0.333333333333,0
+panel,calendar,2019,Hanwha,bp,2,0,0,1,0,9766578 9766580,DAEWOO 2445 | DAEWOO 2446,3 4,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,reviews18,2019,Hanwha,bp,2,0,0,1,0,9766578 9766580,DAEWOO 2445 | DAEWOO 2446,3 4,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,card,2019,Hanwha,bp,2,0,0,1,0,9766578 9766580,DAEWOO 2445 | DAEWOO 2446,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2019,Hanwha,frontline management,2,0,0,1,0,9825427 9825439,FLEX CONSTELLATION | FLEX COURAGEOUS,6 8,0,0,0,,1,1,1,0,1,0,,1,0
+panel,reviews18,2019,Hanwha,frontline management,2,0,0,1,0,9825427 9825439,FLEX CONSTELLATION | FLEX COURAGEOUS,6 8,0,0,0,,1,1,1,0,1,0,,1,0
+panel,card,2019,Hanwha,frontline management,2,0,0,1,0,9825427 9825439,FLEX CONSTELLATION | FLEX COURAGEOUS,0 0,0,0,0,,1,0,0,0,0,0,,0,0
+panel,calendar,2019,Hanwha,maran gas maritime,3,0,0,0,0,9810379 9753014 9753026,DAEWOO 2467 | MARAN GAS CHIOS | MARAN GAS SYROS,11 3 7,0,0,0,,2,1,0,8,4,0,,-4,-8
+panel,reviews18,2019,Hanwha,maran gas maritime,3,0,0,0,0,9810379 9753014 9753026,DAEWOO 2467 | MARAN GAS CHIOS | MARAN GAS SYROS,11 3 7,0,0,0,,2,1,0,8,4,0,,-4,-8
+panel,card,2019,Hanwha,maran gas maritime,3,0,0,0,0,9810379 9753014 9753026,DAEWOO 2467 | MARAN GAS CHIOS | MARAN GAS SYROS,0 0 0,0,0,0,,2,0,0,0,0,0,,0,0
+panel,calendar,2019,Hyundai,knutsen oas,2,0,0,1,0,9831220 9825568,HYUNDAI ULSAN 2963 | HYUNDAI ULSAN 2964,7 9,1,1,1,1,2,1,1,0,1,2,0,1,2
+panel,reviews18,2019,Hyundai,knutsen oas,2,0,0,1,0,9831220 9825568,HYUNDAI ULSAN 2963 | HYUNDAI ULSAN 2964,7 9,1,1,1,1,2,1,1,0,1,2,0,1,2
+panel,card,2019,Hyundai,knutsen oas,2,0,0,1,0,9831220 9825568,HYUNDAI ULSAN 2963 | HYUNDAI ULSAN 2964,0 0,1,1,1,1,2,0,0,0,0,0,0,0,0
+panel,calendar,2019,Hyundai,sk shipping,2,0,0,1,0,9810549 9810551,PRISM AGILITY | PRISM BRILLIANCE,5 5,0,0,0,,1,0,0,0,0,0,,0,0
+panel,reviews18,2019,Hyundai,sk shipping,2,0,0,1,0,9810549 9810551,PRISM AGILITY | PRISM BRILLIANCE,5 5,0,0,0,,1,0,0,0,0,0,,0,0
+panel,card,2019,Hyundai,sk shipping,2,0,0,1,0,9810549 9810551,PRISM AGILITY | PRISM BRILLIANCE,0 0,0,0,0,,1,0,0,0,0,0,,0,0
+panel,calendar,2019,Samsung,gaslog,3,0,0,0,0,9744025 9816763 9819650,GASLOG GLADSTONE | GASLOG WINDSOR | SAMSUNG 2213,3 7 16,0,0,0,,1,1,1,0,5.66666666667,0,,5.66666666667,0
+panel,reviews18,2019,Samsung,gaslog,3,0,0,0,0,9744025 9816763 9819650,GASLOG GLADSTONE | GASLOG WINDSOR | SAMSUNG 2213,3 7 16,0,0,0,,1,1,1,0,5.66666666667,0,,5.66666666667,0
+panel,card,2019,Samsung,gaslog,3,0,0,0,0,9744025 9816763 9819650,GASLOG GLADSTONE | GASLOG WINDSOR | SAMSUNG 2213,0 0 4,0,0,0,,1,1,1,0,1.33333333333,0,,1.33333333333,0
+panel,calendar,2020,Hanwha,alpha tankers,2,0,0,1,0,9854612 9854624,DAEWOO 2483 | DAEWOO 2484,9 13,1,1,1,1,1,1,1,0,2,0,0,2,0
+panel,reviews18,2020,Hanwha,alpha tankers,2,0,0,1,0,9854612 9854624,DAEWOO 2483 | DAEWOO 2484,9 13,1,1,1,1,1,1,1,0,2,0,0,2,0
+panel,card,2020,Hanwha,alpha tankers,2,0,0,1,0,9854612 9854624,DAEWOO 2483 | DAEWOO 2484,0 1,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,calendar,2020,Hanwha,flex lng,2,0,0,1,0,9851634 9851646,FLEX RELIANCE | FLEX RESOLUTE,8 9,0,0,0,,1,1,1,0,0.5,0,,0.5,0
+panel,reviews18,2020,Hanwha,flex lng,2,0,0,1,0,9851634 9851646,FLEX RELIANCE | FLEX RESOLUTE,8 9,0,0,0,,1,1,1,0,0.5,0,,0.5,0
+panel,card,2020,Hanwha,flex lng,2,0,0,1,0,9851634 9851646,FLEX RELIANCE | FLEX RESOLUTE,0 0,0,0,0,,1,0,0,0,0,0,,0,0
+panel,calendar,2020,Hanwha,maran gas maritime,4,0,0,0,0,9844863 9820843 9845013 9859753,DAEWOO 2469 | DAEWOO 2477 | DAEWOO 2478 | DAEWOO 2486,5 6 5 10,1,1,1,1,2,1,1,0,1.5,1,0,1.5,1
+panel,reviews18,2020,Hanwha,maran gas maritime,4,0,0,0,0,9844863 9820843 9845013 9859753,DAEWOO 2469 | DAEWOO 2477 | DAEWOO 2478 | DAEWOO 2486,5 6 5 10,1,1,1,1,2,1,1,0,1.5,1,0,1.5,1
+panel,card,2020,Hanwha,maran gas maritime,4,0,0,0,0,9844863 9820843 9845013 9859753,DAEWOO 2469 | DAEWOO 2477 | DAEWOO 2478 | DAEWOO 2486,0 0 0 0,1,1,1,1,2,0,0,0,0,0,0,0,0
+panel,calendar,2020,Hudong,mol,3,0,0,0,0,9834301 9834313 9834325,HUDONG- ZHONGHUA H1811A | HUDONG- ZHONGHUA H1812A | HUDONG- ZHONGHUA H1813A,1 7 10,1,1,1,1,1,1,1,0,5,0,0,5,0
+panel,reviews18,2020,Hudong,mol,3,0,0,0,0,9834301 9834313 9834325,HUDONG- ZHONGHUA H1811A | HUDONG- ZHONGHUA H1812A | HUDONG- ZHONGHUA H1813A,1 7 10,1,1,1,1,1,1,1,0,5,0,0,5,0
+panel,card,2020,Hudong,mol,3,0,0,0,0,9834301 9834313 9834325,HUDONG- ZHONGHUA H1811A | HUDONG- ZHONGHUA H1812A | HUDONG- ZHONGHUA H1813A,0 0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2020,Hyundai,capital ship management,2,0,0,1,0,9862891 9862906,HYUNDAI ULSAN 3105 | HYUNDAI ULSAN 3106,11 13,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,reviews18,2020,Hyundai,capital ship management,2,0,0,1,0,9862891 9862906,HYUNDAI ULSAN 3105 | HYUNDAI ULSAN 3106,11 13,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,card,2020,Hyundai,capital ship management,2,0,0,1,0,9862891 9862906,HYUNDAI ULSAN 3105 | HYUNDAI ULSAN 3106,0 1,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,calendar,2020,Hyundai,flex lng,2,0,0,1,0,9857377 9857365,FLEX AMBER | FLEX AUROA,10 7,0,0,0,,2,1,0,3,1.5,0,,-1.5,-3
+panel,reviews18,2020,Hyundai,flex lng,2,0,0,1,0,9857377 9857365,FLEX AMBER | FLEX AUROA,10 7,0,0,0,,2,1,0,3,1.5,0,,-1.5,-3
+panel,card,2020,Hyundai,flex lng,2,0,0,1,0,9857377 9857365,FLEX AMBER | FLEX AUROA,0 0,0,0,0,,2,0,0,0,0,0,,0,0
+panel,calendar,2020,Hyundai,nyk,2,0,0,1,0,9862487 9852975,HYUNDAI SAMHO 8029 | HYUNDAI SAMHO S970,11 5,0,0,0,,2,1,0,6,3,0,,-3,-6
+panel,reviews18,2020,Hyundai,nyk,2,0,0,1,0,9862487 9852975,HYUNDAI SAMHO 8029 | HYUNDAI SAMHO S970,11 5,0,0,0,,2,1,0,6,3,0,,-3,-6
+panel,card,2020,Hyundai,nyk,2,0,0,1,0,9862487 9852975,HYUNDAI SAMHO 8029 | HYUNDAI SAMHO S970,0 0,0,0,0,,2,0,0,0,0,0,,0,0
+panel,calendar,2020,Hyundai,sovcomflot,2,0,0,1,0,9864746 9849887,HYUNDAI SAMHO 8007 | SCF LA PEROUSE,9 2,0,0,0,,2,1,0,7,3.5,0,,-3.5,-7
+panel,reviews18,2020,Hyundai,sovcomflot,2,0,0,1,0,9864746 9849887,HYUNDAI SAMHO 8007 | SCF LA PEROUSE,9 2,0,0,0,,2,1,0,7,3.5,0,,-3.5,-7
+panel,card,2020,Hyundai,sovcomflot,2,0,0,1,0,9864746 9849887,HYUNDAI SAMHO 8007 | SCF LA PEROUSE,0 0,0,0,0,,2,0,0,0,0,0,,0,0
+panel,calendar,2020,Hyundai,tms cardiff gas,4,0,0,1,0,9845764 9845776 9845788 9864667,HYUNDAI ULSAN 3020 | HYUNDAI ULSAN 3021 | HYUNDAI ULSAN 3022 | HYUNDAI ULSAN 3037,2 4 5 10,1,1,1,1,1,1,1,0,3.25,0,0,3.25,0
+panel,reviews18,2020,Hyundai,tms cardiff gas,4,0,0,1,0,9845764 9845776 9845788 9864667,HYUNDAI ULSAN 3020 | HYUNDAI ULSAN 3021 | HYUNDAI ULSAN 3022 | HYUNDAI ULSAN 3037,2 4 5 10,1,1,1,1,1,1,1,0,3.25,0,0,3.25,0
+panel,card,2020,Hyundai,tms cardiff gas,4,0,0,1,0,9845764 9845776 9845788 9864667,HYUNDAI ULSAN 3020 | HYUNDAI ULSAN 3021 | HYUNDAI ULSAN 3022 | HYUNDAI ULSAN 3037,0 0 0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2020,Samsung,celsius shipping,2,0,0,1,0,9864784 9864796,SAMSUNG 2297 | SAMSUNG 2298,10 13,1,1,1,1,1,1,1,0,1.5,0,0,1.5,0
+panel,reviews18,2020,Samsung,celsius shipping,2,0,0,1,0,9864784 9864796,SAMSUNG 2297 | SAMSUNG 2298,10 13,1,1,1,1,1,1,1,0,1.5,0,0,1.5,0
+panel,card,2020,Samsung,celsius shipping,2,0,0,1,0,9864784 9864796,SAMSUNG 2297 | SAMSUNG 2298,0 1,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,calendar,2020,Samsung,gaslog,4,0,0,0,0,9855812 9853137 9864916 9864928,SAMSUNG 2262 | SAMSUNG 2274 | SAMSUNG 2300 | SAMSUNG 2301,7 5 11 13,1,1,1,1,2,1,0,2,4,0,2,2,-2
+panel,reviews18,2020,Samsung,gaslog,4,0,0,0,0,9855812 9853137 9864916 9864928,SAMSUNG 2262 | SAMSUNG 2274 | SAMSUNG 2300 | SAMSUNG 2301,7 5 11 13,1,1,1,1,2,1,0,2,4,0,2,2,-2
+panel,card,2020,Samsung,gaslog,4,0,0,0,0,9855812 9853137 9864916 9864928,SAMSUNG 2262 | SAMSUNG 2274 | SAMSUNG 2300 | SAMSUNG 2301,0 0 0 1,1,1,1,1,2,1,1,0,0.25,0,0,0.25,0
+panel,calendar,2020,Samsung,tms cardiff gas,2,0,0,1,0,9862346 9863182,SAMSUNG 2275 | SAMSUNG 2276,7 12,1,1,1,1,1,1,1,0,2.5,0,0,2.5,0
+panel,reviews18,2020,Samsung,tms cardiff gas,2,0,0,1,0,9862346 9863182,SAMSUNG 2275 | SAMSUNG 2276,7 12,1,1,1,1,1,1,1,0,2.5,0,0,2.5,0
+panel,card,2020,Samsung,tms cardiff gas,2,0,0,1,0,9862346 9863182,SAMSUNG 2275 | SAMSUNG 2276,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2021,Hanwha,alpha gas,2,0,0,1,0,9859739 9881201,Daewoo 2485 | Daewoo 2500,5 6,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,reviews18,2021,Hanwha,alpha gas,2,0,0,1,0,9859739 9881201,Daewoo 2485 | Daewoo 2500,5 6,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,card,2021,Hanwha,alpha gas,2,0,0,1,0,9859739 9881201,Daewoo 2485 | Daewoo 2500,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2021,Hanwha,bw,2,0,0,1,0,9873840 9873852,Daewoo 2496 | Daewoo 2497,3 5,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,reviews18,2021,Hanwha,bw,2,0,0,1,0,9873840 9873852,Daewoo 2496 | Daewoo 2497,3 5,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,card,2021,Hanwha,bw,2,0,0,1,0,9873840 9873852,Daewoo 2496 | Daewoo 2497,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2021,Hanwha,minerva marine,2,0,0,1,0,9854363 9854375,Daewoo 2481 | Daewoo 2482,1 6,1,1,1,1,1,1,1,0,2.5,0,0,2.5,0
+panel,reviews18,2021,Hanwha,minerva marine,2,0,0,1,0,9854363 9854375,Daewoo 2481 | Daewoo 2482,1 6,1,1,1,1,1,1,1,0,2.5,0,0,2.5,0
+panel,card,2021,Hanwha,minerva marine,2,0,0,1,0,9854363 9854375,Daewoo 2481 | Daewoo 2482,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2021,Hudong,dynagas,2,0,0,1,0,9861809 9861811,Hudong Zhonghua H1786A | Hudong Zhonghua H1787A,7 11,1,1,1,1,1,1,1,0,2,0,0,2,0
+panel,reviews18,2021,Hudong,dynagas,2,0,0,1,0,9861809 9861811,Hudong Zhonghua H1786A | Hudong Zhonghua H1787A,7 11,1,1,1,1,1,1,1,0,2,0,0,2,0
+panel,card,2021,Hudong,dynagas,2,0,0,1,0,9861809 9861811,Hudong Zhonghua H1786A | Hudong Zhonghua H1787A,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2021,Hyundai,capital gas,4,0,0,1,0,9879698 9862920 9884021 9862918,Adamastos | Aristarchos | Asterix I | Attalos,8 8 9 6,0,0,0,,4,1,0,2,1.75,0,,-0.25,-2
+panel,reviews18,2021,Hyundai,capital gas,4,0,0,1,0,9879698 9862920 9884021 9862918,Adamastos | Aristarchos | Asterix I | Attalos,8 8 9 6,0,0,0,,4,1,0,2,1.75,0,,-0.25,-2
+panel,card,2021,Hyundai,capital gas,4,0,0,1,0,9879698 9862920 9884021 9862918,Adamastos | Aristarchos | Asterix I | Attalos,0 0 0 0,0,0,0,,4,0,0,0,0,0,,0,0
+panel,calendar,2021,Hyundai,consolidated marine,2,0,0,1,0,9872987 9872999,Hyundai Samho 8039 | Hyundai Samho 8040,3 9,1,1,1,1,1,1,1,0,3,0,0,3,0
+panel,reviews18,2021,Hyundai,consolidated marine,2,0,0,1,0,9872987 9872999,Hyundai Samho 8039 | Hyundai Samho 8040,3 9,1,1,1,1,1,1,1,0,3,0,0,3,0
+panel,card,2021,Hyundai,consolidated marine,2,0,0,1,0,9872987 9872999,Hyundai Samho 8039 | Hyundai Samho 8040,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2021,Hyundai,flex lng,2,0,0,1,0,9862475 9862463,Flex Vigilant | Flex Volunter,5 1,0,0,0,,2,1,0,4,2,0,,-2,-4
+panel,reviews18,2021,Hyundai,flex lng,2,0,0,1,0,9862475 9862463,Flex Vigilant | Flex Volunter,5 1,0,0,0,,2,1,0,4,2,0,,-2,-4
+panel,card,2021,Hyundai,flex lng,2,0,0,1,0,9862475 9862463,Flex Vigilant | Flex Volunter,0 0,0,0,0,,2,0,0,0,0,0,,0,0
+panel,calendar,2021,Hyundai,n.y.k. line,2,0,0,1,0,9874454 9874466,Hyundai Samho 8030 | Hyundai Samho 8031,7 7,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,reviews18,2021,Hyundai,n.y.k. line,2,0,0,1,0,9874454 9874466,Hyundai Samho 8030 | Hyundai Samho 8031,7 7,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,card,2021,Hyundai,n.y.k. line,2,0,0,1,0,9874454 9874466,Hyundai Samho 8030 | Hyundai Samho 8031,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2021,Hyundai,tms cardiff gas,3,0,0,1,0,9869306 9872901 9872949,Cobia LNG | Hyundai Ulsan 3039 | Hyundai Ulsan 3112,2 5 3,0,0,0,,1,1,1,0,1.33333333333,0,,1.33333333333,0
+panel,reviews18,2021,Hyundai,tms cardiff gas,3,0,0,1,0,9869306 9872901 9872949,Cobia LNG | Hyundai Ulsan 3039 | Hyundai Ulsan 3112,2 5 3,0,0,0,,1,1,1,0,1.33333333333,0,,1.33333333333,0
+panel,card,2021,Hyundai,tms cardiff gas,3,0,0,1,0,9869306 9872901 9872949,Cobia LNG | Hyundai Ulsan 3039 | Hyundai Ulsan 3112,0 0 0,0,0,0,,1,0,0,0,0,0,,0,0
+panel,calendar,2021,Samsung,gaslog lng services,2,0,0,1,0,9876660 9876737,Samsung 2311 | Samsung 2312,6 8,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,reviews18,2021,Samsung,gaslog lng services,2,0,0,1,0,9876660 9876737,Samsung 2311 | Samsung 2312,6 8,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,card,2021,Samsung,gaslog lng services,2,0,0,1,0,9876660 9876737,Samsung 2311 | Samsung 2312,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2021,Samsung,n.y.k. line,3,0,0,0,0,9870159 9874480 9874492,Samsung 2302 | Samsung 2306 | Samsung 2307,3 10 12,1,1,1,1,1,1,1,0,5.33333333333,0,0,5.33333333333,0
+panel,reviews18,2021,Samsung,n.y.k. line,3,0,0,0,0,9870159 9874480 9874492,Samsung 2302 | Samsung 2306 | Samsung 2307,3 10 12,1,1,1,1,1,1,1,0,5.33333333333,0,0,5.33333333333,0
+panel,card,2021,Samsung,n.y.k. line,3,0,0,0,0,9870159 9874480 9874492,Samsung 2302 | Samsung 2306 | Samsung 2307,0 0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2022,Hanwha,bw,2,0,0,1,0,9896921 9896933,Daewoo 2509 | Daewoo 2510,8 9,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,reviews18,2022,Hanwha,bw,2,0,0,1,0,9896921 9896933,Daewoo 2509 | Daewoo 2510,8 9,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,card,2022,Hanwha,bw,2,0,0,1,0,9896921 9896933,Daewoo 2509 | Daewoo 2510,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2022,Hanwha,maran gas maritime inc.,3,0,1,1,0,9883742 9887217 9901350,Daewoo 2504 | Daewoo 2506 | Daewoo 2508,-3 -1 3,1,1,1,1,1,1,1,0,2.66666666667,0,0,2.66666666667,0
+panel,reviews18,2022,Hanwha,maran gas maritime inc.,3,0,1,1,0,9883742 9887217 9901350,Daewoo 2504 | Daewoo 2506 | Daewoo 2508,0 0 3,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,card,2022,Hanwha,maran gas maritime inc.,3,0,1,1,0,9883742 9887217 9901350,Daewoo 2504 | Daewoo 2506 | Daewoo 2508,0 0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2022,Hudong,"cosco shanghai, cosco oil shipping, jiafu shipping",2,0,0,1,0,9892121 9892133,Hudong- Zhonghua H1829A | Hudong- Zhonghua H1830A,22 23,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,reviews18,2022,Hudong,"cosco shanghai, cosco oil shipping, jiafu shipping",2,0,0,1,0,9892121 9892133,Hudong- Zhonghua H1829A | Hudong- Zhonghua H1830A,18 18,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,card,2022,Hudong,"cosco shanghai, cosco oil shipping, jiafu shipping",2,0,0,1,0,9892121 9892133,Hudong- Zhonghua H1829A | Hudong- Zhonghua H1830A,6 6,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2022,Hyundai,dynacom,2,0,0,1,0,9886732 9886744,Hyundai Ulsan 3137 | Hyundai Ulsan 3138,5 7,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,reviews18,2022,Hyundai,dynacom,2,0,0,1,0,9886732 9886744,Hyundai Ulsan 3137 | Hyundai Ulsan 3138,5 7,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,card,2022,Hyundai,dynacom,2,0,0,1,0,9886732 9886744,Hyundai Ulsan 3137 | Hyundai Ulsan 3138,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2022,Hyundai,knutsen,3,0,0,1,0,9904170 9904194 9904209,Hyundai Samho 8091 | Hyundai Samho 8093 | Hyundai Samho 8094,6 9 10,1,1,1,1,1,1,1,0,2.33333333333,0,0,2.33333333333,0
+panel,reviews18,2022,Hyundai,knutsen,3,0,0,1,0,9904170 9904194 9904209,Hyundai Samho 8091 | Hyundai Samho 8093 | Hyundai Samho 8094,6 9 10,1,1,1,1,1,1,1,0,2.33333333333,0,0,2.33333333333,0
+panel,card,2022,Hyundai,knutsen,3,0,0,1,0,9904170 9904194 9904209,Hyundai Samho 8091 | Hyundai Samho 8093 | Hyundai Samho 8094,0 0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2022,Hyundai,korea line corp.,4,0,0,1,0,9902902 9902914 9902926 9902938,Hyundai Ulsan 3185 | Hyundai Ulsan 3186 | Hyundai Ulsan 3187 | Hyundai Ulsan 3188,8 9 11 13,1,1,1,1,1,1,1,0,2.25,0,0,2.25,0
+panel,reviews18,2022,Hyundai,korea line corp.,4,0,0,1,0,9902902 9902914 9902926 9902938,Hyundai Ulsan 3185 | Hyundai Ulsan 3186 | Hyundai Ulsan 3187 | Hyundai Ulsan 3188,8 9 11 13,1,1,1,1,1,1,1,0,2.25,0,0,2.25,0
+panel,card,2022,Hyundai,korea line corp.,4,0,0,1,0,9902902 9902914 9902926 9902938,Hyundai Ulsan 3185 | Hyundai Ulsan 3186 | Hyundai Ulsan 3187 | Hyundai Ulsan 3188,0 0 0 1,1,1,1,1,1,1,1,0,0.25,0,0,0.25,0
+panel,calendar,2022,Samsung,j.p.morgan,2,0,0,1,0,9889904 9889916,Samsung 2336 | Samsung 2337,1 6,1,1,1,1,1,1,1,0,2.5,0,0,2.5,0
+panel,reviews18,2022,Samsung,j.p.morgan,2,0,0,1,0,9889904 9889916,Samsung 2336 | Samsung 2337,1 6,1,1,1,1,1,1,1,0,2.5,0,0,2.5,0
+panel,card,2022,Samsung,j.p.morgan,2,0,0,1,0,9889904 9889916,Samsung 2336 | Samsung 2337,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,reviews18,2022,Samsung,sinokor,3,0,0,1,0,9903437 9903449 9903451,Samsung 2316 | Samsung 2317 | Samsung 2318,18 18 18,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,card,2022,Samsung,sinokor,3,0,0,1,0,9903437 9903449 9903451,Samsung 2316 | Samsung 2317 | Samsung 2318,6 6 6,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,reviews18,2023,Hanwha,mitsui osk lines,4,1,0,0,0,9918028 9918030 9918042 9918054,N/B Daewoo (DSME) | N/B Daewoo (DSME) | N/B Daewoo (DSME) | N/B Daewoo (DSME),18 18 18 18,0,0,0,,1,0,0,0,0,0,,0,0
+panel,card,2023,Hanwha,mitsui osk lines,4,1,0,0,0,9918028 9918030 9918042 9918054,N/B Daewoo (DSME) | N/B Daewoo (DSME) | N/B Daewoo (DSME) | N/B Daewoo (DSME),6 6 6 6,0,0,0,,1,0,0,0,0,0,,0,0
+panel,calendar,2023,Hyundai,capital gas,2,0,0,1,0,9943841 9943853,Amore Mio I | Axios II,10 13,0,0,0,,1,1,1,0,1.5,0,,1.5,0
+panel,reviews18,2023,Hyundai,capital gas,2,0,0,1,0,9943841 9943853,Amore Mio I | Axios II,10 13,0,0,0,,1,1,1,0,1.5,0,,1.5,0
+panel,card,2023,Hyundai,capital gas,2,0,0,1,0,9943841 9943853,Amore Mio I | Axios II,0 1,0,0,0,,1,1,1,0,0.5,0,,0.5,0
+panel,calendar,2023,Hyundai,dynagas ltd,2,0,0,1,0,9943475 9943487,N/B Hyundai HI (Ulsan) Ulsan 3290 | N/B Hyundai HI (Ulsan) Ulsan 3291,9 11,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,reviews18,2023,Hyundai,dynagas ltd,2,0,0,1,0,9943475 9943487,N/B Hyundai HI (Ulsan) Ulsan 3290 | N/B Hyundai HI (Ulsan) Ulsan 3291,9 11,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,card,2023,Hyundai,dynagas ltd,2,0,0,1,0,9943475 9943487,N/B Hyundai HI (Ulsan) Ulsan 3290 | N/B Hyundai HI (Ulsan) Ulsan 3291,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2023,Hyundai,knutsen oas shipping,3,0,0,1,0,9918145 9918157 9922988,El Ferrol Knutsen | Extremedura Knutsen | Grazyna Gesicka,1 2 4,0,0,0,,1,1,1,0,1.33333333333,0,,1.33333333333,0
+panel,reviews18,2023,Hyundai,knutsen oas shipping,3,0,0,1,0,9918145 9918157 9922988,El Ferrol Knutsen | Extremedura Knutsen | Grazyna Gesicka,1 2 4,0,0,0,,1,1,1,0,1.33333333333,0,,1.33333333333,0
+panel,card,2023,Hyundai,knutsen oas shipping,3,0,0,1,0,9918145 9918157 9922988,El Ferrol Knutsen | Extremedura Knutsen | Grazyna Gesicka,0 0 0,0,0,0,,1,0,0,0,0,0,,0,0
+panel,calendar,2023,Hyundai,korea line lng,2,0,0,1,0,9917567 9917579,SM Golden Eagle | SM Kestrel,8 9,0,0,0,,1,1,1,0,0.5,0,,0.5,0
+panel,reviews18,2023,Hyundai,korea line lng,2,0,0,1,0,9917567 9917579,SM Golden Eagle | SM Kestrel,8 9,0,0,0,,1,1,1,0,0.5,0,,0.5,0
+panel,card,2023,Hyundai,korea line lng,2,0,0,1,0,9917567 9917579,SM Golden Eagle | SM Kestrel,0 0,0,0,0,,1,0,0,0,0,0,,0,0
+panel,reviews18,2023,Samsung,smart lng,4,1,0,1,0,9904675 9904687 9904699 9904704,N/B Samsung HI / Zvezda Shipbuilding 042 | N/B Samsung HI / Zvezda Shipbuilding 043 | N/B Samsung HI / Zvezda Shipbuilding 044 | N/B Samsung HI / Zvezda Shipbuilding 045,18 18 18 18,1,1,0,1,1,0,0,0,0,0,0,0,0
+panel,card,2023,Samsung,smart lng,4,1,0,1,0,9904675 9904687 9904699 9904704,N/B Samsung HI / Zvezda Shipbuilding 042 | N/B Samsung HI / Zvezda Shipbuilding 043 | N/B Samsung HI / Zvezda Shipbuilding 044 | N/B Samsung HI / Zvezda Shipbuilding 045,6 6 6 6,1,1,0,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2024,Hanwha,gaslog,2,0,0,1,0,9962407 9962419,Hull 2532 | Hull 2533,8 10,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,reviews18,2024,Hanwha,gaslog,2,0,0,1,0,9962407 9962419,Hull 2532 | Hull 2533,8 10,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,card,2024,Hanwha,gaslog,2,0,0,1,0,9962407 9962419,Hull 2532 | Hull 2533,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2024,Hanwha,h-line/pan ocean/sk,2,0,0,1,0,9976903 9976915,Hull 2546 | Hull 2547,12 13,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,reviews18,2024,Hanwha,h-line/pan ocean/sk,2,0,0,1,0,9976903 9976915,Hull 2546 | Hull 2547,12 13,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,card,2024,Hanwha,h-line/pan ocean/sk,2,0,0,1,0,9976903 9976915,Hull 2546 | Hull 2547,0 1,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,calendar,2024,Hanwha,mol,5,0,0,1,0,9958298 9958303 9956953 9958315 9963449,Hull 2523 | Hull 2524 | Hull 2527 | Hull 2525 | Hull 2536,11 11 13 12 10,1,1,1,1,3,1,0,1,1.4,3,1,0.4,2
+panel,reviews18,2024,Hanwha,mol,5,0,0,1,0,9958298 9958303 9956953 9958315 9963449,Hull 2523 | Hull 2524 | Hull 2527 | Hull 2525 | Hull 2536,11 11 13 12 10,1,1,1,1,3,1,0,1,1.4,3,1,0.4,2
+panel,card,2024,Hanwha,mol,5,0,0,1,0,9958298 9958303 9956953 9958315 9963449,Hull 2523 | Hull 2524 | Hull 2527 | Hull 2525 | Hull 2536,0 0 1 0 0,1,1,1,1,3,1,1,0,0.2,1,0,0.2,1
+panel,calendar,2024,Hudong,mol & cslng jv,2,0,0,1,0,9953248 9953250,Hull H1790A | Hull H1791A,9 9,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,reviews18,2024,Hudong,mol & cslng jv,2,0,0,1,0,9953248 9953250,Hull H1790A | Hull H1791A,9 9,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,card,2024,Hudong,mol & cslng jv,2,0,0,1,0,9953248 9953250,Hull H1790A | Hull H1791A,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2024,Hudong,united liquefied gas,2,0,1,1,0,9958640 9958652,Hull H1834A | Hull H1835A,0 5,1,1,1,1,1,1,1,0,2.5,0,0,2.5,0
+panel,reviews18,2024,Hudong,united liquefied gas,2,0,1,1,0,9958640 9958652,Hull H1834A | Hull H1835A,0 5,1,1,1,1,1,1,1,0,2.5,0,0,2.5,0
+panel,card,2024,Hudong,united liquefied gas,2,0,1,1,0,9958640 9958652,Hull H1834A | Hull H1835A,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2024,Hyundai,capital gas,3,0,0,1,0,9958286 9957737 9957725,Aktoras | Apostolos | Assos,6 6 5,0,0,0,,3,1,0,1,0.666666666667,0,,-0.333333333333,-1
+panel,reviews18,2024,Hyundai,capital gas,3,0,0,1,0,9958286 9957737 9957725,Aktoras | Apostolos | Assos,6 6 5,0,0,0,,3,1,0,1,0.666666666667,0,,-0.333333333333,-1
+panel,card,2024,Hyundai,capital gas,3,0,0,1,0,9958286 9957737 9957725,Aktoras | Apostolos | Assos,0 0 0,0,0,0,,3,0,0,0,0,0,,0,0
+panel,calendar,2024,Hyundai,hyundai lng shipping,5,0,0,1,0,9937945 9937957 9937969 9947598 9947603,Hull 3294 | Hull 3295 | Hull 3296 | Hull 3297 | Hull 3298,2 6 7 4 10,1,1,1,1,1,1,1,0,3.8,0,0,3.8,0
+panel,reviews18,2024,Hyundai,hyundai lng shipping,5,0,0,1,0,9937945 9937957 9937969 9947598 9947603,Hull 3294 | Hull 3295 | Hull 3296 | Hull 3297 | Hull 3298,2 6 7 4 10,1,1,1,1,1,1,1,0,3.8,0,0,3.8,0
+panel,card,2024,Hyundai,hyundai lng shipping,5,0,0,1,0,9937945 9937957 9937969 9947598 9947603,Hull 3294 | Hull 3295 | Hull 3296 | Hull 3297 | Hull 3298,0 0 0 0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2024,Hyundai,knutsen oas,3,0,1,1,0,9946350 9926714 9946362,Hull 8101 | Hull 8100 | Hull 8102,-3 9 21,1,1,1,2,2,1,1,0,12,12,12,12,12
+panel,reviews18,2024,Hyundai,knutsen oas,3,0,1,1,0,9946350 9926714 9946362,Hull 8101 | Hull 8100 | Hull 8102,0 9 18,1,1,1,2,2,1,1,0,9,9,9,9,9
+panel,card,2024,Hyundai,knutsen oas,3,0,1,1,0,9946350 9926714 9946362,Hull 8101 | Hull 8100 | Hull 8102,0 0 6,1,1,1,2,2,1,1,0,2,0,0,2,0
+panel,calendar,2024,Hyundai,pan ocean,3,0,0,1,0,9926908 9926910 9947512,Hull 3221 | Hull 3222 | Hull 3225,8 9 13,1,1,1,1,1,1,1,0,2,0,0,2,0
+panel,reviews18,2024,Hyundai,pan ocean,3,0,0,1,0,9926908 9926910 9947512,Hull 3221 | Hull 3222 | Hull 3225,8 9 13,1,1,1,1,1,1,1,0,2,0,0,2,0
+panel,card,2024,Hyundai,pan ocean,3,0,0,1,0,9926908 9926910 9947512,Hull 3221 | Hull 3222 | Hull 3225,0 0 1,1,1,1,1,1,1,1,0,0.333333333333,0,0,0.333333333333,0
+panel,calendar,2024,Samsung,celsius shipping,5,0,1,1,0,9945447 9945459 9948724 9946829 9948736,Hull 2460 | Hull 2461 | Hull 2584 | Hull 2579 | Hull 2585,-2 1 8 4 9,1,1,1,1,1,1,1,0,6,0,0,6,0
+panel,reviews18,2024,Samsung,celsius shipping,5,0,1,1,0,9945447 9945459 9948724 9946829 9948736,Hull 2460 | Hull 2461 | Hull 2584 | Hull 2579 | Hull 2585,0 1 8 4 9,1,1,1,1,1,1,1,0,4.4,0,0,4.4,0
+panel,card,2024,Samsung,celsius shipping,5,0,1,1,0,9945447 9945459 9948724 9946829 9948736,Hull 2460 | Hull 2461 | Hull 2584 | Hull 2579 | Hull 2585,0 0 0 0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2024,Samsung,global meridian,4,0,0,1,0,9956599 9958846 9956604 9956587,Hull 2593 | Hull 2600 | Hull 2594 | Hull 2592,7 7 9 4,1,1,1,4,4,1,0,3,2.75,0,0,-0.25,-3
+panel,reviews18,2024,Samsung,global meridian,4,0,0,1,0,9956599 9958846 9956604 9956587,Hull 2593 | Hull 2600 | Hull 2594 | Hull 2592,7 7 9 4,1,1,1,4,4,1,0,3,2.75,0,0,-0.25,-3
+panel,card,2024,Samsung,global meridian,4,0,0,1,0,9956599 9958846 9956604 9956587,Hull 2593 | Hull 2600 | Hull 2594 | Hull 2592,0 0 0 0,1,1,1,4,4,0,0,0,0,0,0,0,0
+panel,calendar,2024,Samsung,maran gas maritime,2,0,0,1,0,9941518 9941520,Hull 2473 | Hull 2474,8 9,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,reviews18,2024,Samsung,maran gas maritime,2,0,0,1,0,9941518 9941520,Hull 2473 | Hull 2474,8 9,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,card,2024,Samsung,maran gas maritime,2,0,0,1,0,9941518 9941520,Hull 2473 | Hull 2474,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2024,Samsung,nyk line,3,0,0,1,0,9953523 9953535 9963853,Hull 2582 | Hull 2583 | Hull 2604,2 3 12,1,1,1,1,1,1,1,0,3.66666666667,0,0,3.66666666667,0
+panel,reviews18,2024,Samsung,nyk line,3,0,0,1,0,9953523 9953535 9963853,Hull 2582 | Hull 2583 | Hull 2604,2 3 12,1,1,1,1,1,1,1,0,3.66666666667,0,0,3.66666666667,0
+panel,card,2024,Samsung,nyk line,3,0,0,1,0,9953523 9953535 9963853,Hull 2582 | Hull 2583 | Hull 2604,0 0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2024,Samsung,oceonix services ltd,2,0,0,1,0,9977220 9977232,Hull 2596 | Hull 2597,11 12,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,reviews18,2024,Samsung,oceonix services ltd,2,0,0,1,0,9977220 9977232,Hull 2596 | Hull 2597,11 12,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,card,2024,Samsung,oceonix services ltd,2,0,0,1,0,9977220 9977232,Hull 2596 | Hull 2597,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,reviews18,2024,Zvezda,smart lng,4,1,0,1,0,9918793 9918808 9918779 9918781,Hull 048 | Hull 049 | Hull 046 | Hull 047,18 18 18 18,1,1,0,3,3,0,0,0,0,0,0,0,0
+panel,card,2024,Zvezda,smart lng,4,1,0,1,0,9918793 9918808 9918779 9918781,Hull 048 | Hull 049 | Hull 046 | Hull 047,6 6 6 6,1,1,0,3,3,0,0,0,0,0,0,0,0
+panel,calendar,2025,Dalian,china merchants energy shipping,3,0,0,1,0,9970650 9970662 9989118,Dalian No 1 G175K-1 | Dalian No 1 G175K-2 | Dalian No 1 G175K-3,9 13 18,0,1,0,,1,1,1,0,4.33333333333,0,,4.33333333333,0
+panel,reviews18,2025,Dalian,china merchants energy shipping,3,0,0,1,0,9970650 9970662 9989118,Dalian No 1 G175K-1 | Dalian No 1 G175K-2 | Dalian No 1 G175K-3,9 13 18,0,1,0,,1,1,1,0,4.33333333333,0,,4.33333333333,0
+panel,card,2025,Dalian,china merchants energy shipping,3,0,0,1,0,9970650 9970662 9989118,Dalian No 1 G175K-1 | Dalian No 1 G175K-2 | Dalian No 1 G175K-3,0 1 6,0,1,0,,1,1,1,0,2.33333333333,0,,2.33333333333,0
+panel,calendar,2025,Hanwha,bw,4,0,0,1,0,9960588 9960590 9968932 9968944,Hull 2530 | Hull 2531 | Hull 2544 | Hull 2545,5 7 14 15,1,1,1,1,1,1,1,0,5.25,0,0,5.25,0
+panel,reviews18,2025,Hanwha,bw,4,0,0,1,0,9960588 9960590 9968932 9968944,Hull 2530 | Hull 2531 | Hull 2544 | Hull 2545,5 7 14 15,1,1,1,1,1,1,1,0,5.25,0,0,5.25,0
+panel,card,2025,Hanwha,bw,4,0,0,1,0,9960588 9960590 9968932 9968944,Hull 2530 | Hull 2531 | Hull 2544 | Hull 2545,0 0 2 3,1,1,1,1,1,1,1,0,1.25,0,0,1.25,0
+panel,calendar,2025,Hanwha,gaslog,2,0,0,1,0,9962421 9962433,Hull 2534 | Hull 2535,9 11,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,reviews18,2025,Hanwha,gaslog,2,0,0,1,0,9962421 9962433,Hull 2534 | Hull 2535,9 11,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,card,2025,Hanwha,gaslog,2,0,0,1,0,9962421 9962433,Hull 2534 | Hull 2535,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2025,Hanwha,maran gas maritime,4,0,0,1,0,9961398 9961403 9963815 9963827,Hull 2537 | Hull 2538 | Hull 2539 | Hull 2540,10 16 16 13,1,1,1,1,1,1,1,0,3.75,0,0,3.75,0
+panel,reviews18,2025,Hanwha,maran gas maritime,4,0,0,1,0,9961398 9961403 9963815 9963827,Hull 2537 | Hull 2538 | Hull 2539 | Hull 2540,10 16 16 13,1,1,1,1,1,1,1,0,3.75,0,0,3.75,0
+panel,card,2025,Hanwha,maran gas maritime,4,0,0,1,0,9961398 9961403 9963815 9963827,Hull 2537 | Hull 2538 | Hull 2539 | Hull 2540,0 4 4 1,1,1,1,1,1,1,1,0,2.25,0,0,2.25,0
+panel,calendar,2025,Hudong,"k line, china merchants energy shipping, cmc",3,0,0,1,0,9997701 9997672 9997684,Hull H1894A | Hull H1895A | Hull H1896A,17 18 21,1,1,1,1,2,1,1,0,1.66666666667,1,0,1.66666666667,1
+panel,reviews18,2025,Hudong,"k line, china merchants energy shipping, cmc",3,0,0,1,0,9997701 9997672 9997684,Hull H1894A | Hull H1895A | Hull H1896A,17 18 18,1,1,1,1,2,1,1,0,0.666666666667,1,0,0.666666666667,1
+panel,card,2025,Hudong,"k line, china merchants energy shipping, cmc",3,0,0,1,0,9997701 9997672 9997684,Hull H1894A | Hull H1895A | Hull H1896A,5 6 6,1,1,1,1,2,1,1,0,0.666666666667,1,0,0.666666666667,1
+panel,calendar,2025,Hudong,"misc, nyk line, k line, china lng",2,0,0,1,0,9986609 9986611,Hull H1797A | Hull H1798A,5 7,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,reviews18,2025,Hudong,"misc, nyk line, k line, china lng",2,0,0,1,0,9986609 9986611,Hull H1797A | Hull H1798A,5 7,1,1,1,1,1,1,1,0,1,0,0,1,0
+panel,card,2025,Hudong,"misc, nyk line, k line, china lng",2,0,0,1,0,9986609 9986611,Hull H1797A | Hull H1798A,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2025,Hudong,mol,2,0,1,1,0,9961489 9961491,Hull H1881A | Hull H1882A,0 10,1,1,1,1,1,1,1,0,5,0,0,5,0
+panel,reviews18,2025,Hudong,mol,2,0,1,1,0,9961489 9961491,Hull H1881A | Hull H1882A,0 10,1,1,1,1,1,1,1,0,5,0,0,5,0
+panel,card,2025,Hudong,mol,2,0,1,1,0,9961489 9961491,Hull H1881A | Hull H1882A,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2025,Hudong,"mol, cosco shipping energy transportation",2,0,1,1,0,9953262 9953274,Hull H1792A | Hull H1793A,0 1,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,reviews18,2025,Hudong,"mol, cosco shipping energy transportation",2,0,1,1,0,9953262 9953274,Hull H1792A | Hull H1793A,0 1,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,card,2025,Hudong,"mol, cosco shipping energy transportation",2,0,1,1,0,9953262 9953274,Hull H1792A | Hull H1793A,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2025,Hudong,united liquefied gas,2,0,1,1,0,9958664 1023865,Hull H1836A | Hull H1908A,-3 11,1,1,1,1,2,1,1,0,7,14,0,7,14
+panel,reviews18,2025,Hudong,united liquefied gas,2,0,1,1,0,9958664 1023865,Hull H1836A | Hull H1908A,0 11,1,1,1,1,2,1,1,0,5.5,11,0,5.5,11
+panel,card,2025,Hudong,united liquefied gas,2,0,1,1,0,9958664 1023865,Hull H1836A | Hull H1908A,0 0,1,1,1,1,2,0,0,0,0,0,0,0,0
+panel,calendar,2025,Hyundai,coolco,2,0,1,1,0,9976147 9976135,Kool Panther | Kool Tiger,1 -2,0,0,0,,2,1,0,3,1.5,0,,-1.5,-3
+panel,reviews18,2025,Hyundai,coolco,2,0,1,1,0,9976147 9976135,Kool Panther | Kool Tiger,1 0,0,0,0,,2,1,0,1,0.5,0,,-0.5,-1
+panel,card,2025,Hyundai,coolco,2,0,1,1,0,9976147 9976135,Kool Panther | Kool Tiger,0 0,0,0,0,,2,0,0,0,0,0,,0,0
+panel,calendar,2025,Hyundai,dynagas,3,0,0,1,0,9967330 9967328 9967342,Clean Levant | Clean Mistral | Clean Srocco,4 3 13,0,0,0,,2,1,0,1,3.66666666667,0,,2.66666666667,-1
+panel,reviews18,2025,Hyundai,dynagas,3,0,0,1,0,9967330 9967328 9967342,Clean Levant | Clean Mistral | Clean Srocco,4 3 13,0,0,0,,2,1,0,1,3.66666666667,0,,2.66666666667,-1
+panel,card,2025,Hyundai,dynagas,3,0,0,1,0,9967330 9967328 9967342,Clean Levant | Clean Mistral | Clean Srocco,0 0 1,0,0,0,,2,1,1,0,0.333333333333,0,,0.333333333333,0
+panel,calendar,2025,Hyundai,jp morgan,2,0,0,1,0,9947639 9947627,Orion Gaugin | Orion Hugo,9 8,0,0,0,,2,1,0,1,0.5,0,,-0.5,-1
+panel,reviews18,2025,Hyundai,jp morgan,2,0,0,1,0,9947639 9947627,Orion Gaugin | Orion Hugo,9 8,0,0,0,,2,1,0,1,0.5,0,,-0.5,-1
+panel,card,2025,Hyundai,jp morgan,2,0,0,1,0,9947639 9947627,Orion Gaugin | Orion Hugo,0 0,0,0,0,,2,0,0,0,0,0,,0,0
+panel,calendar,2025,Hyundai,knutsen oas,7,0,0,1,0,9975507 9975519 9981374 9981386 9981398 9969388 9972218,Hull 3380 | Hull 3381 | Hull 3382 | Hull 3383 | Hull 3384 | Hull 8180 | Hull 8181,5 7 8 11 14 6 12,1,1,1,1,6,1,1,0,4,1,0,4,1
+panel,reviews18,2025,Hyundai,knutsen oas,7,0,0,1,0,9975507 9975519 9981374 9981386 9981398 9969388 9972218,Hull 3380 | Hull 3381 | Hull 3382 | Hull 3383 | Hull 3384 | Hull 8180 | Hull 8181,5 7 8 11 14 6 12,1,1,1,1,6,1,1,0,4,1,0,4,1
+panel,card,2025,Hyundai,knutsen oas,7,0,0,1,0,9975507 9975519 9981374 9981386 9981398 9969388 9972218,Hull 3380 | Hull 3381 | Hull 3382 | Hull 3383 | Hull 3384 | Hull 8180 | Hull 8181,0 0 0 0 2 0 0,1,1,1,1,6,1,1,0,0.285714285714,0,0,0.285714285714,0
+panel,reviews18,2025,Hyundai,nyk line,3,0,1,1,0,9980540 1023906 1023918,Hull 8049 | Hull 8238 | Hull 8239,0 18 18,1,1,1,1,2,1,1,0,12,18,0,12,18
+panel,card,2025,Hyundai,nyk line,3,0,1,1,0,9980540 1023906 1023918,Hull 8049 | Hull 8238 | Hull 8239,0 6 6,1,1,1,1,2,1,1,0,4,6,0,4,6
+panel,calendar,2025,Hyundai,sk shipping,2,0,0,0,0,9975521 9975533,Hull 3370 | Hull 3371,2 3,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,reviews18,2025,Hyundai,sk shipping,2,0,0,0,0,9975521 9975533,Hull 3370 | Hull 3371,2 3,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+panel,card,2025,Hyundai,sk shipping,2,0,0,0,0,9975521 9975533,Hull 3370 | Hull 3371,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2025,Jiangnan,adnoc l&s,3,0,1,1,0,9965423 9965435 9972945,Jiangnan H2700 | Jiangnan H2701 | Jiangnan H2702,-1 5 8,1,1,1,1,1,1,1,0,5,0,0,5,0
+panel,reviews18,2025,Jiangnan,adnoc l&s,3,0,1,1,0,9965423 9965435 9972945,Jiangnan H2700 | Jiangnan H2701 | Jiangnan H2702,0 5 8,1,1,1,1,1,1,1,0,4.33333333333,0,0,4.33333333333,0
+panel,card,2025,Jiangnan,adnoc l&s,3,0,1,1,0,9965423 9965435 9972945,Jiangnan H2700 | Jiangnan H2701 | Jiangnan H2702,0 0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2025,Samsung,celsius shipping,3,0,0,1,0,9958999 9959008 9969223,Hull 2598 | Hull 2599 | Hull 2619,2 5 10,1,1,1,1,1,1,1,0,3.66666666667,0,0,3.66666666667,0
+panel,reviews18,2025,Samsung,celsius shipping,3,0,0,1,0,9958999 9959008 9969223,Hull 2598 | Hull 2599 | Hull 2619,2 5 10,1,1,1,1,1,1,1,0,3.66666666667,0,0,3.66666666667,0
+panel,card,2025,Samsung,celsius shipping,3,0,0,1,0,9958999 9959008 9969223,Hull 2598 | Hull 2599 | Hull 2619,0 0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,calendar,2025,Samsung,h-line shipping,6,0,0,1,0,9972359 9972361 9972373 9982677 9982689 9974149,HL Alyssa Warner | HL Edward Austin | HL Sea Eagle | Al-Kheesha | Hull 2612 | Hull 2631,3 5 6 1 3 7,0,0,0,,1,1,0,2,3.16666666667,2,,1.16666666667,0
+panel,reviews18,2025,Samsung,h-line shipping,6,0,0,1,0,9972359 9972361 9972373 9982677 9982689 9974149,HL Alyssa Warner | HL Edward Austin | HL Sea Eagle | Al-Kheesha | Hull 2612 | Hull 2631,3 5 6 1 3 7,0,0,0,,1,1,0,2,3.16666666667,2,,1.16666666667,0
+panel,card,2025,Samsung,h-line shipping,6,0,0,1,0,9972359 9972361 9972373 9982677 9982689 9974149,HL Alyssa Warner | HL Edward Austin | HL Sea Eagle | Al-Kheesha | Hull 2612 | Hull 2631,0 0 0 0 0 0,0,0,0,,1,0,0,0,0,0,,0,0
+panel,calendar,2025,Samsung,jp morgan,9,0,0,1,0,9958858 9977244 9977256 9977268 9977270 9977282 9977294 9977309 9977311,Hull 2601 | Hull 2634 | Hull 2637 | Hull 2638 | Hull 2641 | Hull 2642 | Hull 2643 | Hull 2644 | Hull 2645,2 4 6 7 10 12 13 16 17,1,1,1,1,1,1,1,0,7.66666666667,0,0,7.66666666667,0
+panel,reviews18,2025,Samsung,jp morgan,9,0,0,1,0,9958858 9977244 9977256 9977268 9977270 9977282 9977294 9977309 9977311,Hull 2601 | Hull 2634 | Hull 2637 | Hull 2638 | Hull 2641 | Hull 2642 | Hull 2643 | Hull 2644 | Hull 2645,2 4 6 7 10 12 13 16 17,1,1,1,1,1,1,1,0,7.66666666667,0,0,7.66666666667,0
+panel,card,2025,Samsung,jp morgan,9,0,0,1,0,9958858 9977244 9977256 9977268 9977270 9977282 9977294 9977309 9977311,Hull 2601 | Hull 2634 | Hull 2637 | Hull 2638 | Hull 2641 | Hull 2642 | Hull 2643 | Hull 2644 | Hull 2645,0 0 0 0 0 0 1 4 5,1,1,1,1,1,1,1,0,1.11111111111,0,0,1.11111111111,0
+panel,calendar,2025,Samsung,k3 consortium,2,0,1,1,0,9976812 9976824,Hull 2602 | Hull 2603,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,reviews18,2025,Samsung,k3 consortium,2,0,1,1,0,9976812 9976824,Hull 2602 | Hull 2603,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,card,2025,Samsung,k3 consortium,2,0,1,1,0,9976812 9976824,Hull 2602 | Hull 2603,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+panel,reviews18,2025,Zvezda,smart lng,4,1,0,1,0,9918810 9918846 9918858 9918860,Hull 050 | Hull 053 | Hull 054 | Hull 055,18 18 18 18,1,1,0,1,1,0,0,0,0,0,0,0,0
+panel,card,2025,Zvezda,smart lng,4,1,0,1,0,9918810 9918846 9918858 9918860,Hull 050 | Hull 053 | Hull 054 | Hull 055,6 6 6 6,1,1,0,1,1,0,0,0,0,0,0,0,0
+earlier,calendar,2016,Hanwha,hyundai lng shipping,2,0,0,0,0,9761841 9761853,HYUNDAI-DAEWOO 1 | HYUNDAI-DAEWOO 2,17 18,0,1,0,,1,1,1,0,0.5,0,,0.5,0
+earlier,reviews18,2016,Hanwha,hyundai lng shipping,2,0,0,0,0,9761841 9761853,HYUNDAI-DAEWOO 1 | HYUNDAI-DAEWOO 2,17 18,0,1,0,,1,1,1,0,0.5,0,,0.5,0
+earlier,card,2016,Hanwha,hyundai lng shipping,2,0,0,0,0,9761841 9761853,HYUNDAI-DAEWOO 1 | HYUNDAI-DAEWOO 2,5 6,0,1,0,,1,1,1,0,0.5,0,,0.5,0
+earlier,calendar,2016,Hanwha,korea line,2,0,0,0,0,9761827 9761839,KL-DAEWOO 1 | KL-DAEWOO 2,16 17,0,1,0,,1,1,1,0,0.5,0,,0.5,0
+earlier,reviews18,2016,Hanwha,korea line,2,0,0,0,0,9761827 9761839,KL-DAEWOO 1 | KL-DAEWOO 2,16 17,0,1,0,,1,1,1,0,0.5,0,,0.5,0
+earlier,card,2016,Hanwha,korea line,2,0,0,0,0,9761827 9761839,KL-DAEWOO 1 | KL-DAEWOO 2,4 5,0,1,0,,1,1,1,0,0.5,0,,0.5,0
+earlier,calendar,2016,Hanwha,maran gas maritime,4,0,0,0,0,9701217 9732369 9701229 9732371,N/B DAEWOO - MARAN 5 | N/B DAEWOO - MARAN 7 | N/B DAEWOO - MARAN 6 | N/B DAEWOO - MARAN 8,7 12 13 14,0,1,0,,1,1,1,0,4.5,0,,4.5,0
+earlier,reviews18,2016,Hanwha,maran gas maritime,4,0,0,0,0,9701217 9732369 9701229 9732371,N/B DAEWOO - MARAN 5 | N/B DAEWOO - MARAN 7 | N/B DAEWOO - MARAN 6 | N/B DAEWOO - MARAN 8,7 12 13 14,0,1,0,,1,1,1,0,4.5,0,,4.5,0
+earlier,card,2016,Hanwha,maran gas maritime,4,0,0,0,0,9701217 9732369 9701229 9732371,N/B DAEWOO - MARAN 5 | N/B DAEWOO - MARAN 7 | N/B DAEWOO - MARAN 6 | N/B DAEWOO - MARAN 8,0 0 1 2,0,1,0,,1,1,1,0,0.75,0,,0.75,0
+earlier,calendar,2016,Hanwha,teekay,2,0,0,0,0,9681699 9721401,N/B Daewoo - TEEKAY 2 | N/B DAEWOO-TEEKAY 2411,7 14,0,0,0,,1,1,1,0,3.5,0,,3.5,0
+earlier,reviews18,2016,Hanwha,teekay,2,0,0,0,0,9681699 9721401,N/B Daewoo - TEEKAY 2 | N/B DAEWOO-TEEKAY 2411,7 14,0,0,0,,1,1,1,0,3.5,0,,3.5,0
+earlier,card,2016,Hanwha,teekay,2,0,0,0,0,9681699 9721401,N/B Daewoo - TEEKAY 2 | N/B DAEWOO-TEEKAY 2411,0 2,0,0,0,,1,1,1,0,1,0,,1,0
+earlier,calendar,2016,Hudong,china shipping group,3,0,0,0,0,9672820 9672832 9672844,N/B HUDONG SINOPEC 2 | N/B HUDONG SINOPEC 3 | N/B HUDONG SINOPEC 4,10 13 18,0,1,0,,1,1,1,0,3.66666666667,0,,3.66666666667,0
+earlier,reviews18,2016,Hudong,china shipping group,3,0,0,0,0,9672820 9672832 9672844,N/B HUDONG SINOPEC 2 | N/B HUDONG SINOPEC 3 | N/B HUDONG SINOPEC 4,10 13 18,0,1,0,,1,1,1,0,3.66666666667,0,,3.66666666667,0
+earlier,card,2016,Hudong,china shipping group,3,0,0,0,0,9672820 9672832 9672844,N/B HUDONG SINOPEC 2 | N/B HUDONG SINOPEC 3 | N/B HUDONG SINOPEC 4,0 1 6,0,1,0,,1,1,1,0,2.33333333333,0,,2.33333333333,0
+earlier,calendar,2017,Hanwha,dynagas,2,0,0,0,0,9768368 9768370,missing | missing,11 11,-1,-1,-1,,1,0,0,0,0,0,,0,0
+earlier,reviews18,2017,Hanwha,dynagas,2,0,0,0,0,9768368 9768370,missing | missing,11 11,-1,-1,-1,,1,0,0,0,0,0,,0,0
+earlier,card,2017,Hanwha,dynagas,2,0,0,0,0,9768368 9768370,missing | missing,0 0,-1,-1,-1,,1,0,0,0,0,0,,0,0
+earlier,calendar,2017,Hanwha,frontline management,2,0,0,0,0,9762261 9762273,missing | missing,13 13,-1,-1,-1,,1,0,0,0,0,0,,0,0
+earlier,reviews18,2017,Hanwha,frontline management,2,0,0,0,0,9762261 9762273,missing | missing,13 13,-1,-1,-1,,1,0,0,0,0,0,,0,0
+earlier,card,2017,Hanwha,frontline management,2,0,0,0,0,9762261 9762273,missing | missing,1 1,-1,-1,-1,,1,0,0,0,0,0,,0,0
+earlier,calendar,2017,Hanwha,teekay,4,0,0,0,0,9705641 9705653 9750696 9770921,missing | missing | missing | missing,11 10 12 14,-1,-1,-1,,1,1,0,1,1.75,1,,0.75,0
+earlier,reviews18,2017,Hanwha,teekay,4,0,0,0,0,9705641 9705653 9750696 9770921,missing | missing | missing | missing,11 10 12 14,-1,-1,-1,,1,1,0,1,1.75,1,,0.75,0
+earlier,card,2017,Hanwha,teekay,4,0,0,0,0,9705641 9705653 9750696 9770921,missing | missing | missing | missing,0 0 0 2,-1,-1,-1,,1,1,1,0,0.5,0,,0.5,0
+earlier,calendar,2017,Hudong,china shipping group,3,0,0,0,0,9694749 9694751 9672818,missing | missing | missing,9 13 17,-1,-1,-1,,3,1,1,0,4,8,,4,8
+earlier,reviews18,2017,Hudong,china shipping group,3,0,0,0,0,9694749 9694751 9672818,missing | missing | missing,9 13 17,-1,-1,-1,,3,1,1,0,4,8,,4,8
+earlier,card,2017,Hudong,china shipping group,3,0,0,0,0,9694749 9694751 9672818,missing | missing | missing,0 1 5,-1,-1,-1,,3,1,1,0,2,5,,2,5
+earlier,calendar,2017,Imabari,elcano,2,0,0,0,0,9742819 9742807,missing | missing,18 15,-1,-1,-1,,2,1,0,3,1.5,0,,-1.5,-3
+earlier,reviews18,2017,Imabari,elcano,2,0,0,0,0,9742819 9742807,missing | missing,18 15,-1,-1,-1,,2,1,0,3,1.5,0,,-1.5,-3
+earlier,card,2017,Imabari,elcano,2,0,0,0,0,9742819 9742807,missing | missing,6 3,-1,-1,-1,,2,1,0,3,1.5,0,,-1.5,-3
+earlier,calendar,2017,Japan Marine,mol,2,0,0,0,0,9736092 9758832,missing | missing,22 29,-1,-1,-1,,1,1,1,0,3.5,0,,3.5,0
+earlier,reviews18,2017,Japan Marine,mol,2,0,0,0,0,9736092 9758832,missing | missing,18 18,-1,-1,-1,,1,0,0,0,0,0,,0,0
+earlier,card,2017,Japan Marine,mol,2,0,0,0,0,9736092 9758832,missing | missing,6 6,-1,-1,-1,,1,0,0,0,0,0,,0,0
+earlier,calendar,2017,Samsung,"sk shipping, marubeni",2,0,0,0,0,9693161 9693173,missing | missing,7 13,-1,-1,-1,,1,1,1,0,3,0,,3,0
+earlier,reviews18,2017,Samsung,"sk shipping, marubeni",2,0,0,0,0,9693161 9693173,missing | missing,7 13,-1,-1,-1,,1,1,1,0,3,0,,3,0
+earlier,card,2017,Samsung,"sk shipping, marubeni",2,0,0,0,0,9693161 9693173,missing | missing,0 1,-1,-1,-1,,1,1,1,0,0.5,0,,0.5,0
+trade,calendar,2015,Hyundai,dynagas,2,0,0,0,0,9655444 9655456,2566 | 2567,7 13,1,1,1,1,1,1,1,0,3,0,0,3,0
+trade,reviews18,2015,Hyundai,dynagas,2,0,0,0,0,9655444 9655456,2566 | 2567,7 13,1,1,1,1,1,1,1,0,3,0,0,3,0
+trade,card,2015,Hyundai,dynagas,2,0,0,0,0,9655444 9655456,2566 | 2567,0 1,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0
+trade,calendar,2015,Hyundai,maran gas,3,0,0,0,0,9650054 9682576 9682588,S627 | S688 | S689,9 15 13,1,1,0,1,1,1,1,0,3.33333333333,0,0,3.33333333333,0
+trade,reviews18,2015,Hyundai,maran gas,3,0,0,0,0,9650054 9682576 9682588,S627 | S688 | S689,9 15 13,1,1,0,1,1,1,1,0,3.33333333333,0,0,3.33333333333,0
+trade,card,2015,Hyundai,maran gas,3,0,0,0,0,9650054 9682576 9682588,S627 | S688 | S689,0 3 1,1,1,0,1,1,1,1,0,1.33333333333,0,0,1.33333333333,0
+trade,calendar,2015,Samsung,bonny gas transport,4,0,0,0,1,9690145 9690157 9690169 9690171,2076 | 2077 | 2078 | 2079,11 12 18 18,1,1,1,1,1,1,1,0,3.75,0,0,3.75,0
+trade,reviews18,2015,Samsung,bonny gas transport,4,0,0,0,1,9690145 9690157 9690169 9690171,2076 | 2077 | 2078 | 2079,11 12 18 18,1,1,1,1,1,1,1,0,3.75,0,0,3.75,0
+trade,card,2015,Samsung,bonny gas transport,4,0,0,0,1,9690145 9690157 9690169 9690171,2076 | 2077 | 2078 | 2079,0 0 6 6,1,1,1,1,1,1,1,0,3,0,0,3,0
+trade,calendar,2015,Samsung,chevron,3,0,0,0,1,9610767 9610779 9680188,1941 | 1942 | 2069,1 6 26,1,1,1,1,1,1,1,0,10,0,0,10,0
+trade,reviews18,2015,Samsung,chevron,3,0,0,0,1,9610767 9610779 9680188,1941 | 1942 | 2069,1 6 18,1,1,1,1,1,1,1,0,7.33333333333,0,0,7.33333333333,0
+trade,card,2015,Samsung,chevron,3,0,0,0,1,9610767 9610779 9680188,1941 | 1942 | 2069,0 0 6,1,1,1,1,1,1,1,0,2,0,0,2,0
+trade,calendar,2016,Hyundai,knutsen,2,0,0,0,1,9721724 9721736,2733 | 2734,9 11,1,1,1,1,1,1,1,0,1,0,0,1,0
+trade,reviews18,2016,Hyundai,knutsen,2,0,0,0,1,9721724 9721736,2733 | 2734,9 11,1,1,1,1,1,1,1,0,1,0,0,1,0
+trade,card,2016,Hyundai,knutsen,2,0,0,0,1,9721724 9721736,2733 | 2734,0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+trade,calendar,2016,Hyundai,maran gas,4,0,0,0,0,9682590 9682605 9709489 9709491,S690 | S691 | S734 | S735,5 11 8 13,1,1,0,1,1,1,1,0,4.25,0,0,4.25,0
+trade,reviews18,2016,Hyundai,maran gas,4,0,0,0,0,9682590 9682605 9709489 9709491,S690 | S691 | S734 | S735,5 11 8 13,1,1,0,1,1,1,1,0,4.25,0,0,4.25,0
+trade,card,2016,Hyundai,maran gas,4,0,0,0,0,9682590 9682605 9709489 9709491,S690 | S691 | S734 | S735,0 0 0 1,1,1,0,1,1,1,1,0,0.25,0,0,0.25,0
+trade,calendar,2016,Hyundai,petronas,3,0,0,0,1,9714288 9714290 9714305,2730 | 2731 | 2732,13 19 26,1,1,1,1,1,1,1,0,6.33333333333,0,0,6.33333333333,0
+trade,reviews18,2016,Hyundai,petronas,3,0,0,0,1,9714288 9714290 9714305,2730 | 2731 | 2732,13 18 18,1,1,1,1,1,1,1,0,3.33333333333,0,0,3.33333333333,0
+trade,card,2016,Hyundai,petronas,3,0,0,0,1,9714288 9714290 9714305,2730 | 2731 | 2732,1 6 6,1,1,1,1,1,1,1,0,3.33333333333,0,0,3.33333333333,0
+trade,calendar,2016,Samsung,gaslog,4,0,0,0,1,9687019 9687021 9707508 9707510,2072 | 2073 | 2102 | 2103,3 6 9 10,1,1,1,1,1,1,1,0,4,0,0,4,0
+trade,reviews18,2016,Samsung,gaslog,4,0,0,0,1,9687019 9687021 9707508 9707510,2072 | 2073 | 2102 | 2103,3 6 9 10,1,1,1,1,1,1,1,0,4,0,0,4,0
+trade,card,2016,Samsung,gaslog,4,0,0,0,1,9687019 9687021 9707508 9707510,2072 | 2073 | 2102 | 2103,0 0 0 0,1,1,1,1,1,0,0,0,0,0,0,0,0
+plan,calendar,2026,HD Hyundai Heavy Industries,Knutsen Group,5,0,0,0,0,9981403 9981415 9981427 9981439 9981441,Hull 3385 | Hull 3386 | Hull 3387 | Hull 3393 | Hull 3394,4 5 8 10 11,1,1,1,1,1,1,1,0,3.6,0,0,3.6,0
+plan,calendar,2026,Hanwha Ocean,Venture Global,3,0,0,0,0,9970583 9997634 9997658,Hull 2543 | Hull 2574 | Hull 2575,2 9 11,1,1,1,1,1,1,1,0,5.33333333333,0,0,5.33333333333,0
+plan,calendar,2026,Hyundai Samho Heavy Industries,Asyad Shipping,2,0,0,0,0,9992880 9992878,Hull 8204 | Hull 8205,5 6,1,1,1,1,2,1,1,0,0.5,1,0,0.5,1
+plan,calendar,2026,Jiangnan,ADNOC Logistics & Services,2,0,0,0,0,9972969 9972971,Jiangnan H2704 | Jiangnan H2705,3 4,1,1,1,1,1,1,1,0,0.5,0,0,0.5,0

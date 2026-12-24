@@ -1,0 +1,240 @@
+imo,edition,target,builder,plan_m3,y,status,name_source,pdf_page,page_half,reported_name,fleet_builder,fleet_m3,data_row,gtt_name,gtt_builder,gtt_type,gtt_m3,gtt_month,gtt_y,strict
+9750701,2017,2018,Hanwha,172000,1,capacity_differs,ig26,76,1,Vladimir Rusanov,Hanwha Ocean,172000,425,VLADIMIR RUSANOV,Hanwha Ocean,Ice Class LNG Carrier,172400,2018-03,1,0
+9750713,2017,2018,Hanwha,172000,1,capacity_differs,ig26,74,2,Rudolf Samoylovich,Hanwha Ocean,172000,409,RUDOLF SAMOYLOVICH,Hanwha Ocean,LNG Carrier,172400,2018-09,1,0
+9750658,2017,2018,Hanwha,172000,1,capacity_differs,ig26,76,1,Vladimir Vize,Hanwha Ocean,172000,406,VLADIMIR VIZE,Hanwha Ocean,Ice Class LNG Carrier,172400,2018-10,1,0
+9768382,2017,2018,Hanwha,172000,1,capacity_differs,ig26,69,2,Georgiy Brusilov,Hanwha Ocean,172600,399,GEORGIY BRUSILOV,Hanwha Ocean,Ice Class LNG,172400,2018-12,1,0
+9768394,2017,2018,Hanwha,172000,1,capacity_differs,ig26,66,2,Boris Davydov,Hanwha Ocean,172000,397,BORIS DAVYDOV,Hanwha Ocean,Ice Class LNG Carrier,172400,2019-01,0,0
+9768526,2017,2018,Hanwha,172000,0,capacity_differs,ig26,73,1,Nikolay Zubov,Hanwha Ocean,172000,391,NIKOLAY ZUBOV,Hanwha Ocean,Ice Class LNG Carrier,172400,2019-02,0,0
+9750660,2017,2018,Hanwha,172000,0,capacity_differs,ig26,73,1,Nikolay Urvantsev,Hanwha Ocean,172000,373,NIKOLAY URVANTSEV,Hanwha Ocean,Ice Class LNG Carrier,172400,2019-11,0,0
+9758076,2017,2018,Hanwha,174300,1,capacity_differs,ig26,66,2,BW Lilac,Hanwha Ocean,173400,427,BW LILAC,Hanwha Ocean,LNG Carrier,173400,2018-03,1,0
+9766530,2017,2018,Hanwha,174000,1,capacity_differs,ig26,66,2,British Partner,Hanwha Ocean,173400,419,BRITISH PARTNER,Hanwha Ocean,LNG Carrier,173400,2018-05,1,0
+9766542,2017,2018,Hanwha,174000,1,no_unique_name,ig26,66,2,British Achiever,Hanwha Ocean,173400,,,,,,,,
+9766554,2017,2018,Hanwha,174000,1,capacity_differs,ig26,66,2,British Contributor,Hanwha Ocean,173400,400,BRITISH CONTRIBUTOR,Hanwha Ocean,LNG Carrier,173400,2018-12,1,0
+9766566,2017,2018,Hanwha,174000,0,capacity_differs,ig26,66,2,British Listener,Hanwha Ocean,173400,396,BRITISH LISTENER,Hanwha Ocean,LNG Carrier,173400,2019-01,0,0
+9770933,2017,2018,Hanwha,173400,1,strict,ig26,73,1,Myrina,Hanwha Ocean,173000,420,MYRINA,Hanwha Ocean,LNG Carrier,173400,2018-05,1,1
+9770945,2017,2018,Hanwha,173400,1,strict,ig26,72,2,Megara,Hanwha Ocean,173000,412,MEGARA,Hanwha Ocean,LNG Carrier,173400,2018-07,1,1
+9767950,2017,2018,Hanwha,173400,1,strict,ig26,72,2,Maran Gas Spetses,Hanwha Ocean,173400,415,MARAN GAS SPETSES,Hanwha Ocean,LNG Carrier,173400,2018-07,1,1
+9767962,2017,2018,Hanwha,173400,0,strict,ig26,72,1,Maran Gas Hydra,Hanwha Ocean,173400,393,MARAN GAS HYDRA,Hanwha Ocean,LNG Carrier,173400,2019-02,0,1
+9766889,2017,2018,Hanwha,174000,1,capacity_differs,ig26,74,1,Patris,Hanwha Ocean,173400,436,PATRIS,Hanwha Ocean,LNG Carrier,173400,2018-01,1,0
+9771080,2017,2018,Hanwha,173400,1,no_unique_name,ig26,74,2,Seapeak Bahrain,Hanwha Ocean,173400,,,,,,,,
+9771913,2017,2018,Hanwha,180000,1,strict,ig26,71,2,LNG Schneeweisschen,Hanwha Ocean,180000,411,LNG SCHNEEWEISSCHEN,Hanwha Ocean,LNG Carrier,180000,2018-08,1,1
+9785158,2017,2018,Hanwha,173400,1,strict,ig26,70,2,Kinisis,Hanwha Ocean,173400,408,KINISIS,Hanwha Ocean,LNG Carrier,173400,2018-10,1,1
+9792591,2017,2018,Hanwha,173400,0,strict,ig26,67,1,BW Magna,Hanwha Ocean,173400,392,BW MAGNA,Hanwha Ocean,FSRU,173400,2019-02,0,1
+9780354,2017,2018,Hyundai,170000,1,strict,ig26,70,1,Hoegh Esperanza,HD Hyundai,170000,422,HOEGH ESPERANZA,HD HHI,FSRU,170000,2018-04,1,1
+9750232,2017,2018,Hudong,174000,1,capacity_differs,ig26,73,2,Pan Americas,Hudong- Zhonghua,174000,429,PAN AMERICAS,HZ,LNG Carrier,174400,2018-02,1,0
+9750244,2017,2018,Hudong,174000,1,capacity_differs,ig26,74,1,Pan Europe,Hudong- Zhonghua,174000,413,PAN EUROPE,HZ,LNG Carrier,174400,2018-07,1,0
+9748904,2017,2018,Hyundai,174000,1,capacity_differs,ig26,69,1,Gaslog Hongkong,HD Hyundai,174000,426,GASLOG HONG KONG,HD HHI,LNG Carrier,174100,2018-03,1,0
+9822451,2017,2018,Hyundai,166630,1,capacity_differs,ig26,70,1,Hoegh Gannet,HD Hyundai,170000,401,HOEGH GANNET,HD HHI,FSRU,170000,2018-12,1,0
+9758844,2017,2018,Japan Marine,165000,0,no_unique_name,ig26,68,2,Energy Universe,Japan Marine,165000,,,,,,,,
+9759240,2017,2018,Kawasaki,155000,1,no_unique_name,ig26,72,2,Marvel Eagle,Kawasaki,155000,,,,,,,,
+9770438,2017,2018,Mitsubishi,177000,0,no_unique_name,ig26,72,2,Marvel Crane,Mitsubishi,177000,,,,,,,,
+9770440,2017,2018,Mitsubishi,177000,0,no_unique_name,ig26,72,2,Marvel Heron,Mitsubishi,177000,,,,,,,,
+9774628,2017,2018,Mitsubishi,180000,1,no_unique_name,ig26,71,1,LNG Juno,Mitsubishi,177300,,,,,,,,
+9779226,2017,2018,Mitsubishi,165000,1,no_unique_name,ig26,68,1,Diamond Gas Orchid,Mitsubishi,165000,,,,,,,,
+9779238,2017,2018,Mitsubishi,165000,1,no_unique_name,ig26,68,1,Diamond Gas Rose,Mitsubishi,165000,,,,,,,,
+9796781,2017,2018,Mitsubishi,180000,0,no_unique_name,ig26,73,1,Nohshu Maru,Mitsubishi,177300,,,,,,,,
+9796793,2017,2018,Mitsubishi,180000,0,no_unique_name,ig26,66,2,Bushu Maru,Mitsubishi,180000,,,,,,,,
+9709025,2017,2018,Samsung,174000,1,strict,ig26,69,1,Flex Ranger,Samsung,174000,416,FLEX RANGER,SHI,LNG Carrier,174000,2018-06,1,1
+9709037,2017,2018,Samsung,174000,1,strict,ig26,69,1,Flex Rainbow,Samsung,174000,414,FLEX RAINBOW,SHI,LNG Carrier,174000,2018-07,1,1
+9744013,2017,2018,Samsung,174000,1,strict,ig26,69,1,Gaslog Genoa,Samsung,174000,423,GASLOG GENOA,SHI,LNG Carrier,174000,2018-03,1,1
+9760768,2017,2018,Samsung,174000,1,strict,ig26,72,2,Marvel Falcon,Samsung,174000,421,MARVEL FALCON,SHI,LNG Carrier,174000,2018-04,1,1
+9760770,2017,2018,Samsung,174000,1,strict,ig26,72,2,Marvel Hawk,Samsung,174000,403,MARVEL HAWK,SHI,LNG Carrier,174000,2018-11,1,1
+9760782,2017,2018,Samsung,174000,0,no_unique_name,ig26,72,2,Marvel Kite,Samsung,174000,,,,,,,,
+9792606,2018,2019,Hanwha,173400,1,strict,ig26,67,1,BW Pavilion Aranda,Hanwha Ocean,173400,375,BW PAVILION ARANDA,Hanwha Ocean,LNG Carrier,173400,2019-09,1,1
+9766578,2018,2019,Hanwha,174000,1,capacity_differs,ig26,66,2,British Mentor,Hanwha Ocean,173400,390,BRITISH MENTOR,Hanwha Ocean,LNG Carrier,173400,2019-03,1,0
+9766580,2018,2019,Hanwha,174000,1,capacity_differs,ig26,66,2,British Sponsor,Hanwha Ocean,173400,388,BRITISH SPONSOR,Hanwha Ocean,LNG Carrier,173400,2019-04,1,0
+9810367,2018,2019,Hanwha,170000,1,no_unique_name,ig26,76,1,Woodside Rees Wither,Hanwha Ocean,173400,,,,,,,,
+9810379,2018,2019,Hanwha,170000,1,capacity_differs,ig26,72,1,Maran Gas Andros,Hanwha Ocean,173400,370,MARAN GAS ANDROS,Hanwha Ocean,LNG Carrier,173400,2019-11,1,0
+9825427,2018,2019,Hanwha,173400,1,strict,ig26,69,1,Flex Constellation,Hanwha Ocean,173400,383,FLEX CONSTELLATION,Hanwha Ocean,LNG Carrier,173400,2019-06,1,1
+9825439,2018,2019,Hanwha,173400,1,strict,ig26,69,1,Flex Courageous,Hanwha Ocean,173400,378,FLEX COURAGEOUS,Hanwha Ocean,LNG Carrier,173400,2019-08,1,1
+9744025,2018,2019,Samsung,174000,1,no_unique_name,ig26,69,1,Gaslog Gladstone,Samsung,174000,,,,,,,,
+9816763,2018,2019,Samsung,180000,1,strict,ig26,69,2,Gaslog Warsaw,Samsung,180000,381,GASLOG WARSAW,SHI,LNG Carrier,180000,2019-07,1,1
+9834296,2018,2019,Hudong,174000,1,strict,ig26,71,1,LNG Dubhe,Hudong- Zhonghua,174000,371,LNG DUBHE,HZ,LNG Carrier,174000,2019-11,1,1
+9823883,2018,2019,Hyundai,167042,1,capacity_differs,ig26,75,2,Turquoise P,HD Hyundai,170000,387,TURQUOISE P,HD HHI,FSRU,170000,2019-05,1,0
+9831220,2018,2019,Hyundai,180000,1,strict,ig26,65,2,Adriano Knutsen,HD Hyundai,180000,382,ADRIANO KNUTSEN,HD HHI,LNG Carrier,180000,2019-07,1,1
+9825568,2018,2019,Hyundai,180000,1,strict,ig26,74,2,Rias Baixas Knutsen,HD Hyundai,180000,374,RIAS BAIXAS KNUTSEN,HD HHI,LNG Carrier,180000,2019-09,1,1
+9837066,2018,2019,Hyundai,180000,0,no_unique_name,ig26,75,2,Vasant 1,HD Hyundai,180000,,,,,,,,
+9759252,2018,2019,Kawasaki,155000,1,no_unique_name,ig26,72,2,Marvel Pelican,Kawasaki,155985,,,,,,,,
+9753014,2018,2019,Hanwha,173400,1,strict,ig26,72,1,Maran Gas Chios,Hanwha Ocean,173400,389,MARAN GAS CHIOS,Hanwha Ocean,LNG Carrier,173400,2019-03,1,1
+9753026,2018,2019,Hanwha,174000,1,no_unique_name,ig26,76,1,Woodside Chaney,HD Hyundai,174000,,,,,,,,
+9750725,2018,2019,Hanwha,172000,1,no_unique_name,ig26,73,1,Nikolay Yevgenov,Hanwha Ocean,172000,,,,,,,,
+9750256,2018,2019,Hudong,174000,1,capacity_differs,ig26,73,2,Pan Africa,Hudong- Zhonghua,174000,398,PAN AFRICA,HZ,LNG Carrier,174400,2019-01,1,0
+9810549,2018,2019,Hyundai,180000,1,strict,ig26,74,1,Prism Agility,HD Hyundai,180000,385,PRISM AGILITY,HD HHI,LNG Carrier,180000,2019-05,1,1
+9810551,2018,2019,Hyundai,180000,1,strict,ig26,74,1,Prism Brilliance,HD Hyundai,180000,386,PRISM BRILLIANCE,HD HHI,LNG Carrier,180000,2019-05,1,1
+9819650,2018,2019,Samsung,180000,0,strict,ig26,69,2,Gaslog Windsor,Samsung,180000,362,GASLOG WINDSOR,SHI,LNGC,180000,2020-04,0,1
+9820013,2018,2019,Samsung,170000,1,strict,ig26,70,1,Hoegh Galleon,Samsung,170000,377,HOEGH GALLEON,SHI,FSRU,170000,2019-08,1,1
+9781918,2018,2019,Hyundai,174000,1,strict,ig22,60,1,Sean Spirit,Hyundai,174000,402,SEAN SPIRIT,HD HSHI,LNG Carrier,174000,2018-12,1,1
+9844863,2019,2020,Hanwha,169540,1,capacity_differs,ig26,72,2,Maran Gas Psara,Hanwha Ocean,173400,360,MARAN GAS PSARA,Hanwha Ocean,LNGC,173400,2020-05,1,0
+9820843,2019,2020,Hanwha,173400,1,strict,ig26,68,2,Excelerate Sequoia,Hanwha Ocean,173400,354,EXCELERATE SEQUOIA,Hanwha Ocean,FSRU,173400,2020-06,1,1
+9845013,2019,2020,Hanwha,169540,1,capacity_differs,ig26,69,2,Global Energy,Hanwha Ocean,173400,356,GLOBAL ENERGY,Hanwha Ocean,LNGC,173400,2020-05,1,0
+9854612,2019,2020,Hanwha,170000,1,capacity_differs,ig26,68,2,Energy Pacific,Hanwha Ocean,173400,348,ENERGY PACIFIC,Hanwha Ocean,LNGC,173400,2020-08,1,0
+9854624,2019,2020,Hanwha,170000,0,capacity_differs,ig26,68,1,Energy Endeavour,Hanwha Ocean,173400,332,ENERGY ENDEAVOUR,Hanwha Ocean,LNGC,173400,2021-01,0,0
+9859753,2019,2020,Hanwha,169540,1,capacity_differs,ig24,71,1,Woodside Charles Allen,Hanwha Ocean,173400,340,WOODSIDE CHARLES ALLEN,Hanwha Ocean,LNGC,173400,2020-10,1,0
+9850678,2019,2020,Hanwha,170799,1,before_edition,ig26,67,1,Bw Pavilion Aranthera,Hanwha Ocean,170800,,,,,,,,
+9877133,2019,2020,Hanwha,176523,0,builder_conflict_or_missing,ig26,71,2,LNG Rosenrot,Hanwha Ocean,174000,,,,,,,,
+9857377,2019,2020,Hyundai,170520,1,capacity_differs,ig26,69,1,Flex Amber,HD Hyundai,174000,344,FLEX AMBER,HD HSHI,LNGC,174000,2020-10,1,0
+9857365,2019,2020,Hyundai,170520,1,capacity_differs,ig26,69,1,Flex Aurora,HD Hyundai,174000,351,FLEX AURORA,HD HSHI,LNGC,174000,2020-07,1,0
+9862308,2019,2020,Hanwha,170234,0,capacity_differs,ig26,69,1,Flex Freedom,Hanwha Ocean,173400,333,FLEX FREEDOM,Hanwha Ocean,LNGC,173400,2021-01,0,0
+9851634,2019,2020,Hanwha,170234,1,capacity_differs,ig26,69,1,Flex Artemis,Hanwha Ocean,173400,350,FLEX ARTEMIS,Hanwha Ocean,LNGC,173400,2020-08,1,0
+9851646,2019,2020,Hanwha,170234,1,capacity_differs,ig26,69,1,Flex Resolute,Hanwha Ocean,173400,347,FLEX RESOLUTE,Hanwha Ocean,LNGC,173400,2020-09,1,0
+9834301,2019,2020,Hudong,174000,1,strict,ig26,71,2,LNG Merak,Hudong- Zhonghua,174000,368,LNG MERAK,HZ,LNGC,174000,2020-01,1,1
+9834313,2019,2020,Hudong,174000,1,strict,ig26,71,2,LNG Phecda,Hudong- Zhonghua,174000,349,LNG PHECDA,HZ,LNGC,174000,2020-08,1,1
+9834325,2019,2020,Hudong,170000,1,capacity_differs,ig26,71,2,LNG Megrez,Hudong- Zhonghua,174000,339,LNG MEGREZ,HZ,LNGC,174000,2020-10,1,0
+9864746,2019,2020,Hyundai,174000,1,no_unique_name,ig26,70,2,Kool Firn (ex-SCF Barents),HD Hyundai,174000,,,,,,,,
+9862487,2019,2020,Hyundai,174000,1,strict,ig26,68,1,Diamond Gas Metropolis,HD Hyundai,174000,338,DIAMOND GAS METROPOLIS,HD HSHI,LNGC,174000,2020-11,1,1
+9852975,2019,2020,Hyundai,174000,1,strict,ig26,68,1,Elisa Larus,HD Hyundai,174000,357,ELISA LARUS,HD HSHI,LNGC,174000,2020-05,1,1
+9845764,2019,2020,Hyundai,170520,1,capacity_differs,ig26,70,2,La Seine,HD Hyundai,174000,365,LA SEINE,HD HHI,LNGC,174000,2020-02,1,0
+9845776,2019,2020,Hyundai,170520,1,capacity_differs,ig26,66,1,Amberjack LNG,HD Hyundai,174000,361,AMBERJACK LNG,HD HHI,LNGC,174000,2020-04,1,0
+9845788,2019,2020,Hyundai,170520,1,capacity_differs,ig26,66,2,Bonito LNG,HD Hyundai,174000,358,BONITO LNG,HD HHI,LNGC,174000,2020-05,1,0
+9864667,2019,2020,Hyundai,170520,1,capacity_differs,ig26,75,2,Vivit Americas LNG,HD Hyundai,170520,343,VIVIT AMERICAS LNG,HD HHI,LNGC,174000,2020-10,1,0
+9859820,2019,2020,Hyundai,170000,0,strict,ig26,68,2,Ertugrul Gazi,HD Hyundai,170000,317,ERTUGRUL GAZI,HD HHI,FSRU,170000,2021-03,0,1
+9861031,2019,2020,Hyundai,174000,1,strict,ig26,67,2,Cool Discoverer,HD Hyundai,174000,345,COOL DISCOVERER,HD HHI,LNGC,174000,2020-09,1,1
+9862891,2019,2020,Hyundai,174000,1,strict,ig26,66,1,Aristos I,HD Hyundai,174000,337,ARISTOS I,HD HHI,LNGC,174000,2020-11,1,1
+9862906,2019,2020,Hyundai,174000,0,strict,ig26,66,1,Aristidis I,HD Hyundai,174000,329,ARISTIDIS I,HD HHI,LNGC,174000,2021-01,0,1
+9855812,2019,2020,Samsung,152880,1,capacity_differs,ig26,69,2,Gaslog Westminster,Samsung,180000,352,GASLOG WESTMINSTER,SHI,LNGC,180000,2020-07,1,0
+9851787,2019,2020,Hanwha,152880,1,builder_conflict_or_missing,ig26,74,1,Qogir,Samsung,174000,,,,,,,,
+9853137,2019,2020,Samsung,180000,1,strict,ig26,69,2,Gaslog Wales,Samsung,180000,359,GASLOG WALES,SHI,LNGC,180000,2020-05,1,1
+9862346,2019,2020,Samsung,152880,1,before_edition,ig26,74,1,Pearl LNG,Samsung,174000,,,,,,,,
+9863182,2019,2020,Samsung,152880,1,capacity_differs,ig26,68,1,Dorado LNG,Samsung,174000,335,DORADO LNG,SHI,LNGC,174000,2020-12,1,0
+9864784,2019,2020,Samsung,180000,1,no_unique_name,ig26,67,1,Celsius Copenhagen,Samsung,180000,,,,,,,,
+9864796,2019,2020,Samsung,180000,0,no_unique_name,ig26,67,1,Celsius Canberra,Samsung,180000,,,,,,,,
+9864916,2019,2020,Samsung,174000,1,no_unique_name,ig26,69,1,Gaslog Georgetown,Samsung,174000,,,,,,,,
+9864928,2019,2020,Samsung,174000,0,no_unique_name,ig26,69,1,Gaslog Galveston,Samsung,174000,,,,,,,,
+9849887,2019,2020,Hyundai,174000,1,strict,ig24,69,2,SCF La Perouse,Hyundai,174000,367,SCF LA PEROUSE,HD HSHI,LNGC,174000,2020-01,1,1
+9854765,2019,2020,Hyundai,180000,1,strict,ig26,75,2,Traiano Knutsen,HD Hyundai,180000,353,TRAIANO KNUTSEN,HD HHI,LNGC,180000,2020-06,1,1
+9854363,2020,2021,Hanwha,173400,1,strict,ig26,73,1,Minerva Psara,Hanwha Ocean,173400,331,MINERVA PSARA,Hanwha Ocean,LNGC,173400,2021-01,1,1
+9854375,2020,2021,Hanwha,173400,1,strict,ig26,73,1,Minerva Limnos,Hanwha Ocean,173400,299,MINERVA LIMNOS,Hanwha Ocean,LNGC,173400,2021-06,1,1
+9859739,2020,2021,Hanwha,173400,1,strict,ig26,68,2,Energy Integrity,Hanwha Ocean,173400,306,ENERGY INTEGRITY,Hanwha Ocean,LNGC,173400,2021-05,1,1
+9859741,2020,2021,Hanwha,173400,1,strict,ig26,69,2,Global Star,Hanwha Ocean,173400,330,GLOBAL STAR,Hanwha Ocean,LNGC,173400,2021-01,1,1
+9873840,2020,2021,Hanwha,174000,1,strict,ig26,66,2,BW Lesmes,Hanwha Ocean,174000,315,BW LESMES,Hanwha Ocean,LNGC,174000,2021-03,1,1
+9873852,2020,2021,Hanwha,174000,1,strict,ig26,66,2,BW Helios,Hanwha Ocean,174000,305,BW HELIOS,Hanwha Ocean,LNGC,174000,2021-05,1,1
+9877145,2020,2021,Hanwha,176523,1,no_unique_name,ig26,69,1,Gail Bhuwan,Hanwha Ocean,176500,,,,,,,,
+9881201,2020,2021,Hanwha,173400,1,strict,ig26,68,2,Energy Intelligence,Hanwha Ocean,173400,298,ENERGY INTELLIGENCE,Hanwha Ocean,LNGC,173400,2021-06,1,1
+9861809,2020,2021,Hudong,174300,1,capacity_differs,ig22,62,2,Transgas Power,Hudong- Zhonghua,174000,297,TRANSGAS POWER,HZ,FSRU,174000,2021-07,1,0
+9861811,2020,2021,Hudong,174300,1,capacity_differs,ig22,62,1,Transgas Force,Hudong- Zhonghua,174000,275,TRANSGAS FORCE,HZ,FSRU,174000,2021-11,1,0
+9879698,2020,2021,Hyundai,174000,1,builder_conflict_or_missing,ig26,65,2,Adamastos,HD Hyundai,174000,,,,,,,,
+9862920,2020,2021,Hyundai,174000,1,builder_conflict_or_missing,ig26,66,2,Attalos,HD Hyundai,174000,,,,,,,,
+9884021,2020,2021,Hyundai,174000,1,strict,ig26,66,2,Asklipios,HD Hyundai,174000,285,ASKLIPIOS,HD HHI,LNGC,174000,2021-09,1,1
+9862918,2020,2021,Hyundai,174000,1,strict,ig26,66,1,Aristarchos,HD Hyundai,174000,300,ARISTARCHOS,HD HHI,LNGC,174000,2021-06,1,1
+9869306,2020,2021,Hyundai,174000,1,strict,ig26,67,2,Cobia LNG,HD Hyundai,174000,319,COBIA LNG,HD HHI,LNGC,174000,2021-02,1,1
+9869265,2020,2021,Hyundai,174000,1,strict,ig26,67,2,Cool Racer,HD Hyundai,174000,321,COOL RACER,HD HHI,LNGC,174000,2021-02,1,1
+9862475,2020,2021,Hyundai,174000,1,strict,ig26,69,1,Flex Vigilant,HD Hyundai,174000,303,FLEX VIGILANT,HD HSHI,LNGC,174000,2021-05,1,1
+9862463,2020,2021,Hyundai,174000,1,strict,ig26,69,1,Flex Volunteer,HD Hyundai,174000,324,FLEX VOLUNTEER,HD HSHI,LNGC,174000,2021-01,1,1
+9870525,2020,2021,Hyundai,174000,1,builder_conflict_or_missing,ig26,70,2,Kool Orca,HD Hyundai,174000,,,,,,,,
+9874454,2020,2021,Hyundai,174000,1,strict,ig26,67,2,Diamond Gas Crystal,HD Hyundai,174000,304,DIAMOND GAS CRYSTAL,HD HSHI,LNGC,174000,2021-05,1,1
+9874466,2020,2021,Hyundai,174000,1,strict,ig26,68,1,Diamond Gas Victoria,HD Hyundai,174000,294,DIAMOND GAS VICTORIA,HD HSHI,LNGC,174000,2021-07,1,1
+9872987,2020,2021,Hyundai,173400,1,capacity_differs,ig26,70,1,Hellas Diana,HD Hyundai,174000,310,HELLAS DIANA,HD HSHI,LNGC,174000,2021-03,1,0
+9872999,2020,2021,Hyundai,173400,1,no_unique_name,ig26,69,2,Hellas Athina,HD Hyundai,174000,,,,,,,,
+9872901,2020,2021,Hyundai,174000,1,strict,ig26,71,2,LNGships Manhattan,HD Hyundai,174000,307,LNGSHIPS MANHATTAN,HD HHI,LNGC,174000,2021-05,1,1
+9872949,2020,2021,Hyundai,174000,1,builder_conflict_or_missing,ig26,71,2,LNGships Athena,HD Hyundai,174000,,,,,,,,
+9870159,2020,2021,Samsung,180000,1,capacity_differs,ig26,71,1,LNG Adventure,Samsung,174000,311,LNG ADVENTURE,SHI,LNGC,174000,2021-03,1,0
+9869942,2020,2021,Samsung,174000,1,no_unique_name,ig26,73,1,Minerva Kalymnos,Samsung,174000,,,,,,,,
+9874480,2020,2021,Samsung,174000,1,strict,ig26,71,1,LNG Enterprise,Samsung,174000,283,LNG ENTERPRISE,SHI,LNGC,174000,2021-09,1,1
+9874492,2020,2021,Samsung,174000,1,strict,ig26,71,1,LNG Endurance,Samsung,174000,274,LNG ENDURANCE,SHI,LNGC,174000,2021-12,1,1
+9875800,2020,2021,Samsung,174000,1,strict,ig26,71,2,LNGships Empress,Samsung,174000,312,LNGSHIPS EMPRESS,SHI,LNGC,174000,2021-03,1,1
+9876660,2020,2021,Samsung,174000,1,no_unique_name,ig26,69,2,Gaslog Wellington,Samsung,180000,,,,,,,,
+9876737,2020,2021,Samsung,174000,1,no_unique_name,ig26,69,2,Gaslog Winchester,Samsung,180000,,,,,,,,
+9883742,2021,2022,Hanwha,173400,1,capacity_differs,ig26,72,1,Maran Gas Kalymnos,Hanwha Ocean,174000,286,MARAN GAS KALYMNOS,Hanwha Ocean,LNGC,174000,2021-09,1,0
+9887217,2021,2022,Hanwha,173400,1,capacity_differs,ig26,72,1,Maran Gas Amorgos,Hanwha Ocean,174000,276,MARAN GAS AMORGOS,Hanwha Ocean,LNGC,174000,2021-11,1,0
+9901350,2021,2022,Hanwha,173400,1,capacity_differs,ig26,70,1,John A Angelicoussis,Hanwha Ocean,174000,268,JOHN A. ANGELICOUSSIS,Hanwha Ocean,LNGC,174000,2022-03,1,0
+9896921,2021,2022,Hanwha,173400,1,no_unique_name,ig26,66,2,BW ENN Snow Lotus,Hanwha Ocean,174000,,,,,,,,
+9896933,2021,2022,Hanwha,173400,1,capacity_differs,ig26,66,2,BW Cassia,Hanwha Ocean,174000,248,BW CASSIA,Hanwha Ocean,LNGC,174000,2022-09,1,0
+9918004,2021,2022,Hanwha,172500,0,no_fleet_identity,,,,,,,,,,,,,,
+9878888,2021,2022,Hudong,174000,1,strict,ig26,69,2,Gui Ying,Hudong- Zhonghua,174000,282,GUI YING,HZ,LNGC,174000,2021-10,1,1
+9892121,2021,2022,Hudong,174000,0,strict,ig26,76,1,Wen Cheng,Hudong- Zhonghua,174000,214,WEN CHENG,HZ,LNGC,174000,2023-10,0,1
+9892133,2021,2022,Hudong,174000,0,strict,ig26,71,1,LNG Geneva,Hudong- Zhonghua,174000,209,LNG GENEVA,HZ,LNGC,174000,2023-11,0,1
+9902756,2021,2022,Hyundai,174000,1,strict,ig26,75,2,Vivit Arabia LNG,HD Hyundai,174000,259,VIVIT ARABIA LNG,HD HSHI,LNGC,174000,2022-06,1,1
+9904170,2021,2022,Hyundai,174000,1,strict,ig26,74,2,Santander Knutsen,HD Hyundai,174000,256,SANTANDER KNUTSEN,HD HSHI,LNGC,174000,2022-06,1,1
+9904194,2021,2022,Hyundai,174000,1,strict,ig26,66,1,Alicante Knutsen,HD Hyundai,174000,249,ALICANTE KNUTSEN,HD HSHI,LNGC,174000,2022-09,1,1
+9904209,2021,2022,Hyundai,174000,1,strict,ig26,70,1,Huelva Knutsen,HD Hyundai,174000,246,HUELVA KNUTSEN,HD HSHI,LNGC,174000,2022-10,1,1
+9884473,2021,2022,Hyundai,174000,1,strict,ig26,68,1,Elisa Aquila,HD Hyundai,174000,269,ELISA AQUILA,HD HSHI,LNGC,174000,2022-03,1,1
+9886732,2021,2022,Hyundai,200000,1,strict,ig26,67,2,Clean Cajun,HD Hyundai,200000,263,CLEAN CAJUN,HD HHI,LNGC,200000,2022-05,1,1
+9886744,2021,2022,Hyundai,200000,1,strict,ig26,67,2,Clean Copano,HD Hyundai,200000,252,CLEAN COPANO,HD HHI,LNGC,200000,2022-07,1,1
+9902902,2021,2022,Hyundai,174000,1,strict,ig26,75,1,SM Albatross,HD Hyundai,174000,250,SM ALBATROSS,HD HHI,LNGC,174000,2022-08,1,1
+9902914,2021,2022,Hyundai,174000,1,strict,ig26,75,1,SM Bluebird,HD Hyundai,174000,247,SM BLUEBIRD,HD HHI,LNGC,174000,2022-09,1,1
+9902926,2021,2022,Hyundai,174000,1,strict,ig26,73,2,Orion Bohemia,HD Hyundai,174000,243,ORION BOHEMIA,HD HHI,LNGC,174000,2022-11,1,1
+9902938,2021,2022,Hyundai,174000,0,strict,ig26,71,2,LNG Prosperity,HD Hyundai,174000,239,LNG PROSPERITY,HD HHI,LNGC,174000,2023-01,0,1
+9884174,2021,2022,Samsung,174000,1,no_unique_name,ig26,69,2,Grace Emelia,HD Hyundai,174000,,,,,,,,
+9903437,2021,2022,Samsung,174000,0,no_fleet_identity,,,,,,,,,,,,,,
+9903449,2021,2022,Samsung,174000,0,no_fleet_identity,,,,,,,,,,,,,,
+9903451,2021,2022,Samsung,174000,0,no_fleet_identity,,,,,,,,,,,,,,
+9888766,2021,2022,Samsung,174000,1,strict,ig22,62,1,Orion Star,Samsung,174000,267,ORION STAR,SHI,LNGC,174000,2022-04,1,1
+9885855,2021,2022,Samsung,174000,1,no_unique_name,ig26,73,1,Minerva Amorgos,Samsung,174000,,,,,,,,
+9889904,2021,2022,Samsung,174000,1,strict,ig26,73,2,Orion Sea,Samsung,174000,272,ORION SEA,SHI,LNGC,174000,2022-01,1,1
+9889916,2021,2022,Samsung,174000,1,strict,ig26,73,2,Orion Sun,Samsung,174000,254,ORION SUN,SHI,LNGC,174000,2022-06,1,1
+9896452,2021,2022,Samsung,174000,0,strict,ig26,75,1,Seri Daya,Samsung,174000,229,SERI DAYA,SHI,LNGC,174000,2023-03,0,1
+9948695,2022,2023,Hyundai,174000,0,strict,ig26,68,2,Energy Endurance,HD Hyundai,174000,201,ENERGY ENDURANCE,HD HSHI,LNGC,174000,2024-01,0,1
+9904546,2022,2023,Samsung,172600,0,no_unique_name,ig26,77,2,Alexey Kosygin,Samsung,172600,,,,,,,,
+9943841,2022,2023,Hyundai,174000,1,strict,ig26,66,1,Amore Mio I,HD Hyundai,174000,211,AMORE MIO I,HD HHI,LNGC,174000,2023-10,1,1
+9943853,2022,2023,Hyundai,174000,0,no_unique_name,ig26,66,2,Axios II,HD Hyundai,174000,,,,,,,,
+9918145,2022,2023,Hyundai,174000,1,strict,ig26,69,1,Ferrol Knutsen,HD Hyundai,174000,238,FERROL KNUTSEN,HD HSHI,LNGC,174000,2023-01,1,1
+9918157,2022,2023,Hyundai,174000,1,strict,ig26,68,2,Extremadura Knutsen,HD Hyundai,174000,235,EXTREMADURA KNUTSEN,HD HSHI,LNGC,174000,2023-02,1,1
+9922988,2022,2023,Hyundai,174000,1,strict,ig26,69,2,Grazyna Gesicka,HD Hyundai,174000,227,GRAZYNA GESICKA,HD HHI,LNGC,174000,2023-04,1,1
+9918028,2022,2023,Hanwha,172600,0,no_fleet_identity,,,,,,,,,,,,,,
+9918030,2022,2023,Hanwha,172600,0,no_fleet_identity,,,,,,,,,,,,,,
+9918042,2022,2023,Hanwha,172600,0,no_fleet_identity,,,,,,,,,,,,,,
+9918054,2022,2023,Hanwha,174000,0,no_fleet_identity,,,,,,,,,,,,,,
+9918016,2022,2023,Hanwha,172600,0,no_fleet_identity,,,,,,,,,,,,,,
+9941013,2022,2023,Hanwha,174000,0,strict,ig26,70,1,HLS Bilbao,Hanwha Ocean,174000,198,HLS BILBAO,Hanwha Ocean,LNGC,174000,2024-02,0,1
+9943475,2022,2023,Hyundai,200000,1,strict,ig26,67,2,Clean Resolution,HD Hyundai,200000,218,CLEAN RESOLUTION,HD HHI,LNGC,200000,2023-09,1,1
+9943487,2022,2023,Hyundai,200000,1,strict,ig26,67,2,Clean Destiny,HD Hyundai,200000,208,CLEAN DESTINY,HD HHI,LNGC,200000,2023-11,1,1
+9904675,2022,2023,Samsung,172600,0,no_fleet_identity,,,,,,,,,,,,,,
+9904687,2022,2023,Samsung,172600,0,no_fleet_identity,,,,,,,,,,,,,,
+9904699,2022,2023,Samsung,172600,0,no_fleet_identity,,,,,,,,,,,,,,
+9904704,2022,2023,Samsung,172600,0,no_fleet_identity,,,,,,,,,,,,,,
+9896440,2022,2023,Samsung,174000,1,strict,ig26,75,1,Seri Damai,Samsung,174000,236,SERI DAMAI,SHI,LNGC,174000,2023-01,1,1
+9924869,2022,2023,Samsung,174000,1,no_unique_name,ig26,72,1,Maran Gas Marseille,Samsung,174000,,,,,,,,
+9945435,2022,2023,Samsung,180000,1,no_unique_name,ig26,67,1,Celsius Geneva,Samsung,180000,,,,,,,,
+9917567,2022,2023,Hyundai,174000,1,strict,ig26,75,1,SM Golden Eagle,HD Hyundai,174000,219,SM GOLDEN EAGLE,HD HHI,LNGC,174000,2023-08,1,1
+9917579,2022,2023,Hyundai,174000,1,strict,ig26,75,1,SM Kestrel,HD Hyundai,174000,216,SM KESTREL,HD HHI,LNGC,174000,2023-09,1,1
+9946350,2023,2024,Hyundai,174000,1,strict,ig26,74,1,Paris Knutsen,HD Hyundai,174000,217,PARIS KNUTSEN,HD HSHI,LNGC,174000,2023-09,1,1
+9953523,2023,2024,Samsung,174000,1,no_unique_name,ig26,73,2,North Star,Samsung,174000,,,,,,,,
+9945447,2023,2024,Samsung,180000,1,strict,ig26,67,1,Celsius Giza,Samsung,180000,210,CELSIUS GIZA,SHI,LNGC,180000,2023-10,1,1
+9945459,2023,2024,Samsung,180000,1,strict,ig26,67,1,Celsius Glarus,Samsung,180000,202,CELSIUS GLARUS,SHI,LNGC,180000,2024-01,1,1
+9948700,2023,2024,Hyundai,174000,1,strict,ig26,68,2,Energy Fortitude (ex-Victor Hugo (8107)),HD Hyundai,174000,195,ENERGY FORTITUDE,HD HSHI,LNGC,174000,2024-03,1,1
+9948724,2023,2024,Samsung,180000,1,strict,ig26,67,1,Celsius Greenwich (ex-2584),Samsung,180000,174,CELSIUS GREENWICH,SHI,LNGC,180000,2024-08,1,1
+9958286,2023,2024,Hyundai,174000,1,strict,ig26,65,2,Aktoras,HD Hyundai,174000,184,AKTORAS,HD HSHI,LNGC,174000,2024-06,1,1
+9964182,2023,2024,Hyundai,174000,1,strict,ig26,72,2,Marvel Dove (Hull 8173),HD Hyundai,174000,179,MARVEL DOVE,HD HSHI,LNGC,174000,2024-07,1,1
+9937945,2023,2024,Hyundai,174000,1,strict,ig26,74,1,Puteri Saadong,HD Hyundai,174000,199,PUTERI SAADONG,HD HHI,LNGC,174000,2024-02,1,1
+9957737,2023,2024,Hyundai,174000,1,strict,ig26,66,1,Apostolos (ex- Hyundai 3342),HD Hyundai,174000,182,APOSTOLOS,HD HHI,LNGC,174000,2024-06,1,1
+9926714,2023,2024,Hyundai,174000,1,strict,ig26,73,1,Nantes Knutsen (Hull 8100),HD Hyundai,174000,170,NANTES KNUTSEN,HD HSHI,LNGC,174000,2024-09,1,1
+9926922,2023,2024,Hyundai,174000,1,strict,ig26,73,2,Orion Sinead,HD Hyundai,174000,154,ORION SINEAD,HD HHI,LNGC,174000,2024-11,1,1
+9926908,2023,2024,Hyundai,174000,1,strict,ig26,73,1,New Brave (ex- 3221),HD Hyundai,174000,177,NEW BRAVE,HD HHI,LNGC,174000,2024-08,1,1
+9926910,2023,2024,Hyundai,174000,1,strict,ig26,73,1,New Nature (ex- 3222),HD Hyundai,174000,173,NEW NATURE,HD HHI,LNGC,174000,2024-09,1,1
+9918793,2023,2024,Zvezda,172600,0,no_fleet_identity,,,,,,,,,,,,,,
+9918808,2023,2024,Zvezda,172600,0,no_fleet_identity,,,,,,,,,,,,,,
+9957725,2023,2024,Hyundai,174000,1,strict,ig26,66,2,Assos (ex-3341),HD Hyundai,174000,186,ASSOS,HD HHI,LNGC,174000,2024-05,1,1
+9941518,2023,2024,Samsung,174000,1,strict,ig26,72,1,Maran Gas Nice (2473),Samsung,174000,175,MARANGAS NICE,SHI,LNGC,174000,2024-08,1,1
+9941520,2023,2024,Samsung,174000,1,strict,ig26,72,1,Maran Gas Antibes (2474),Samsung,174000,168,MARAN GAS ANTIBES,SHI,LNGC,174000,2024-09,1,1
+9937957,2023,2024,Hyundai,174000,1,strict,ig26,74,1,Puteri Santubong (ex- Hull 3295),HD Hyundai,174000,185,PUTERI SANTUBONG,HD HHI,LNGC,174000,2024-06,1,1
+9958298,2023,2024,Hanwha,174000,1,strict,ig26,73,2,North Light (Hull 2523),Hanwha Ocean,174000,157,NORTH LIGHT,Hanwha Ocean,LNGC,174000,2024-11,1,1
+9958303,2023,2024,Hanwha,174000,1,strict,ig26,73,2,North Moon (Hull 2524),Hanwha Ocean,174000,155,NORTH MOON,Hanwha Ocean,LNGC,174000,2024-11,1,1
+9956953,2023,2024,Hanwha,174000,0,strict,ig26,76,1,MOL Azure (ex-Hull 2527),Hanwha Ocean,174000,139,MOL AZURE,Hanwha Ocean,LNGC,174000,2025-01,0,1
+9958315,2023,2024,Hanwha,174000,1,strict,ig26,73,2,North Ocean,Hanwha Ocean,174000,146,NORTH OCEAN,Hanwha Ocean,LNGC,174000,2024-12,1,1
+9953535,2023,2024,Samsung,174000,1,strict,ig26,73,2,North Way (Hull 2583),Samsung,174000,194,NORTH WAY,SHI,LNGC,174000,2024-03,1,1
+9963853,2023,2024,Samsung,174000,1,strict,ig26,74,1,Quest Kirishima (2604),Samsung,174000,151,QUEST KIRISHIMA,SHI,LNGC,174000,2024-12,1,1
+9937969,2023,2024,Hyundai,174000,1,strict,g25,39,1,Puteri Sejinjang,Hyundai HI (Ulsan),174000,180,PUTERI SEJINJANG,HD HHI,LNGC,174000,2024-07,1,1
+9962407,2023,2024,Hanwha,174000,1,no_unique_name,ig26,69,1,Gaslog Italy (2532),Hanwha Ocean,174000,,,,,,,,
+9962419,2023,2024,Hanwha,174000,1,strict,ig26,72,2,Marvel Phoenix,Hanwha Ocean,174000,162,MARVEL PHOENIX,Hanwha Ocean,LNGC,174000,2024-10,1,1
+9946829,2023,2024,Samsung,180000,1,strict,ig26,67,1,Celsius Gandhinagar (2579),Samsung,180000,191,CELSIUS GANDHINAGAR,SHI,LNGC,180000,2024-04,1,1
+9947691,2023,2024,Hanwha,174000,1,strict,ig26,70,1,HLS Cartagena (2522),Hanwha Ocean,174000,181,HLS CARTAGENA,Hanwha Ocean,LNGC,174000,2024-06,1,1
+9947598,2023,2024,Hyundai,174000,1,strict,ig26,74,1,Puteri Ledang (ex-Hull 3297),HD Hyundai,174000,190,PUTERI LEDANG,HD HHI,LNGC,174000,2024-04,1,1
+9953248,2023,2024,Hudong,174000,1,strict,ig26,74,2,Rex Tillerson (1790A),Hudong- Zhonghua,174000,171,REX TILLERSON,HZ,LNGC,174000,2024-09,1,1
+9976903,2023,2024,Hanwha,174000,1,strict,g25,39,1,Nuaijah,"DSME, Hanwha Ocean",174000,148,NUAÏJAH,Hanwha Ocean,LNGC,174000,2024-12,1,1
+9953250,2023,2024,Hudong,174000,1,strict,ig26,75,2,Umm Ghuwailina (1791A),Hudong- Zhonghua,174000,164,UMM GHUWAILINA,HZ,LNGC,174000,2024-09,1,1
+9947512,2023,2024,Hyundai,174000,0,strict,ig26,76,2,New Oasis (ex- Hyundai 3225),Hyundai Heavy Industries,174000,141,NEW OASIS,HD HHI,LNGC,174000,2025-01,0,1
+9977220,2023,2024,Samsung,174000,1,strict,ig26,70,1,Id'Asah (2596),Samsung,174000,156,ID’ASAH,SHI,LNGC,174000,2024-11,1,1
+9948736,2023,2024,Samsung,180000,1,strict,ig26,67,1,Celsius Granada (2585),Samsung,180000,165,CELSIUS GRANADA,SHI,LNGC,180000,2024-09,1,1
+9947603,2023,2024,Hyundai,174000,1,strict,ig26,74,1,Puteri Mahsuri (ex-Hull 3298),HD Hyundai,174000,161,PUTERI MAHSURI,HD HHI,LNGC,174000,2024-10,1,1
+9918779,2023,2024,Zvezda,172600,0,no_fleet_identity,,,,,,,,,,,,,,
+9918781,2023,2024,Zvezda,172600,0,no_fleet_identity,,,,,,,,,,,,,,
+9956599,2023,2024,Samsung,174000,1,no_unique_name,ig26,75,2,Venture Gator,Samsung,174000,,,,,,,,
+9958846,2023,2024,Samsung,174000,1,strict,ig26,75,2,Venture Bayou,Samsung,174000,178,VENTURE BAYOU,SHI,LNGC,174000,2024-07,1,1
+9956604,2023,2024,Samsung,174000,1,strict,ig26,73,2,Orion Iris (2594),Samsung,174000,169,ORION IRIS,SHI,LNGC,174000,2024-09,1,1
+9958640,2023,2024,Hudong,174199,1,capacity_differs,ig26,68,1,Emei,Hudong- Zhonghua,174000,206,EMEI,HZ,LNGC,174000,2023-12,1,0
+9958652,2023,2024,Hudong,174199,1,capacity_differs,ig26,70,1,Huashan (1835A),Hudong- Zhonghua,174000,187,HUASHAN,HZ,LNGC,174000,2024-05,1,0
+9977232,2023,2024,Samsung,174000,1,strict,ig26,75,2,Umm Graybah (2597),Samsung,174000,150,UMM GRAYBAH,SHI,LNGC,174000,2024-12,1,1
+9956587,2023,2024,Samsung,174000,1,strict,ig26,73,2,Orion Spirit (ex- 2592),Samsung,174000,192,ORION SPIRIT,SHI,LNGC,174000,2024-04,1,1
+9963449,2023,2024,Hanwha,174000,1,strict,ig26,72,2,Marvel Swallow (2536),Hanwha Ocean,174000,159,MARVEL SWALLOW,Hanwha Ocean,LNGC,174000,2024-10,1,1
+9946362,2023,2024,Hyundai,174000,0,strict,ig26,77,1,Zoe Knutsen (8102),Hyundai Samho Heavy Industries,174000,92,ZOE KNUTSEN,HD HSHI,LNGC,174000,2025-09,0,1
+9976915,2023,2024,Hanwha,174000,0,strict,ig26,76,1,Umm Swayyah (Hull 2547),Hanwha Ocean,174000,142,UMM SWAYYAH,Hanwha Ocean,LNGC,174000,2025-01,0,1

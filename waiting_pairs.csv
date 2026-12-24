@@ -1,0 +1,153 @@
+target,builder,owner,vessel_i,vessel_j,count_duration
+2018,Hanwha,teekay,9770933,9770945,0
+2018,Samsung,flex lng,9709025,9709037,0
+2018,Samsung,mitsui & co,9760768,9760770,0
+2019,Hanwha,frontline management,9825427,9825439,0
+2019,Hyundai,knutsen oas,9831220,9825568,0
+2019,Hyundai,sk shipping,9810549,9810551,0
+2019,Samsung,gaslog,9816763,9819650,0
+2020,Hudong,mol,9834301,9834313,0
+2020,Hyundai,capital ship management,9862891,9862906,0
+2020,Hyundai,nyk,9862487,9852975,0
+2021,Hanwha,alpha gas,9859739,9881201,0
+2021,Hanwha,bw,9873840,9873852,0
+2021,Hanwha,minerva marine,9854363,9854375,0
+2021,Hyundai,capital gas,9884021,9862918,0
+2021,Hyundai,flex lng,9862475,9862463,0
+2021,Hyundai,n.y.k. line,9874454,9874466,0
+2021,Hyundai,tms cardiff gas,9869306,9872901,0
+2021,Samsung,n.y.k. line,9874480,9874492,0
+2022,Hudong,"cosco shanghai, cosco oil shipping, jiafu shipping",9892121,9892133,10
+2022,Hyundai,dynacom,9886732,9886744,0
+2022,Hyundai,knutsen,9904170,9904194,0
+2022,Hyundai,knutsen,9904170,9904209,0
+2022,Hyundai,knutsen,9904194,9904209,0
+2022,Hyundai,korea line corp.,9902902,9902914,0
+2022,Hyundai,korea line corp.,9902902,9902926,0
+2022,Hyundai,korea line corp.,9902902,9902938,0
+2022,Hyundai,korea line corp.,9902914,9902926,0
+2022,Hyundai,korea line corp.,9902914,9902938,0
+2022,Hyundai,korea line corp.,9902926,9902938,0
+2022,Samsung,j.p.morgan,9889904,9889916,0
+2023,Hyundai,dynagas ltd,9943475,9943487,0
+2023,Hyundai,knutsen oas shipping,9918145,9918157,0
+2023,Hyundai,knutsen oas shipping,9918145,9922988,0
+2023,Hyundai,knutsen oas shipping,9918157,9922988,0
+2023,Hyundai,korea line lng,9917567,9917579,0
+2024,Hanwha,h-line/pan ocean/sk,9976903,9976915,0
+2024,Hanwha,mol,9958298,9958303,0
+2024,Hanwha,mol,9958298,9956953,0
+2024,Hanwha,mol,9958298,9958315,0
+2024,Hanwha,mol,9958298,9963449,0
+2024,Hanwha,mol,9958303,9956953,0
+2024,Hanwha,mol,9958303,9958315,0
+2024,Hanwha,mol,9958303,9963449,0
+2024,Hanwha,mol,9956953,9958315,0
+2024,Hanwha,mol,9956953,9963449,0
+2024,Hanwha,mol,9958315,9963449,0
+2024,Hudong,mol & cslng jv,9953248,9953250,0
+2024,Hyundai,capital gas,9958286,9957737,0
+2024,Hyundai,capital gas,9958286,9957725,0
+2024,Hyundai,capital gas,9957737,9957725,0
+2024,Hyundai,hyundai lng shipping,9937945,9937957,0
+2024,Hyundai,hyundai lng shipping,9937945,9947598,0
+2024,Hyundai,hyundai lng shipping,9937945,9947603,0
+2024,Hyundai,hyundai lng shipping,9937957,9947598,0
+2024,Hyundai,hyundai lng shipping,9937957,9947603,0
+2024,Hyundai,hyundai lng shipping,9947598,9947603,0
+2024,Hyundai,knutsen oas,9946350,9926714,0
+2024,Hyundai,knutsen oas,9946350,9946362,0
+2024,Hyundai,knutsen oas,9926714,9946362,0
+2024,Hyundai,pan ocean,9926908,9926910,0
+2024,Hyundai,pan ocean,9926908,9947512,0
+2024,Hyundai,pan ocean,9926910,9947512,0
+2024,Samsung,celsius shipping,9945447,9945459,0
+2024,Samsung,celsius shipping,9945447,9948724,0
+2024,Samsung,celsius shipping,9945447,9946829,0
+2024,Samsung,celsius shipping,9945447,9948736,0
+2024,Samsung,celsius shipping,9945459,9948724,0
+2024,Samsung,celsius shipping,9945459,9946829,0
+2024,Samsung,celsius shipping,9945459,9948736,0
+2024,Samsung,celsius shipping,9948724,9946829,0
+2024,Samsung,celsius shipping,9948724,9948736,0
+2024,Samsung,celsius shipping,9946829,9948736,0
+2024,Samsung,global meridian,9958846,9956604,0
+2024,Samsung,global meridian,9958846,9956587,0
+2024,Samsung,global meridian,9956604,9956587,0
+2024,Samsung,maran gas maritime,9941518,9941520,0
+2024,Samsung,nyk line,9953535,9963853,0
+2024,Samsung,oceonix services ltd,9977220,9977232,0
+2025,Hanwha,bw,9960588,9960590,0
+2025,Hanwha,bw,9960588,9968932,0
+2025,Hanwha,bw,9960588,9968944,0
+2025,Hanwha,bw,9960590,9968932,0
+2025,Hanwha,bw,9960590,9968944,0
+2025,Hanwha,bw,9968932,9968944,2
+2025,Hanwha,gaslog,9962421,9962433,0
+2025,Hanwha,maran gas maritime,9961403,9963815,4
+2025,Hanwha,maran gas maritime,9961403,9963827,2
+2025,Hanwha,maran gas maritime,9963815,9963827,2
+2025,Hudong,"k line, china merchants energy shipping, cmc",9997701,9997672,5
+2025,Hudong,"k line, china merchants energy shipping, cmc",9997701,9997684,5
+2025,Hudong,"k line, china merchants energy shipping, cmc",9997672,9997684,6
+2025,Hudong,"misc, nyk line, k line, china lng",9986609,9986611,0
+2025,Hudong,"mol, cosco shipping energy transportation",9953262,9953274,0
+2025,Hudong,united liquefied gas,9958664,1023865,0
+2025,Hyundai,coolco,9976147,9976135,0
+2025,Hyundai,dynagas,9967330,9967328,0
+2025,Hyundai,dynagas,9967330,9967342,0
+2025,Hyundai,dynagas,9967328,9967342,0
+2025,Hyundai,jp morgan,9947639,9947627,0
+2025,Hyundai,knutsen oas,9975507,9975519,0
+2025,Hyundai,knutsen oas,9975507,9981374,0
+2025,Hyundai,knutsen oas,9975507,9981386,0
+2025,Hyundai,knutsen oas,9975507,9981398,0
+2025,Hyundai,knutsen oas,9975507,9969388,0
+2025,Hyundai,knutsen oas,9975507,9972218,0
+2025,Hyundai,knutsen oas,9975519,9981374,0
+2025,Hyundai,knutsen oas,9975519,9981386,0
+2025,Hyundai,knutsen oas,9975519,9981398,0
+2025,Hyundai,knutsen oas,9975519,9969388,0
+2025,Hyundai,knutsen oas,9975519,9972218,0
+2025,Hyundai,knutsen oas,9981374,9981386,0
+2025,Hyundai,knutsen oas,9981374,9981398,0
+2025,Hyundai,knutsen oas,9981374,9969388,0
+2025,Hyundai,knutsen oas,9981374,9972218,0
+2025,Hyundai,knutsen oas,9981386,9981398,0
+2025,Hyundai,knutsen oas,9981386,9969388,0
+2025,Hyundai,knutsen oas,9981386,9972218,0
+2025,Hyundai,knutsen oas,9981398,9969388,0
+2025,Hyundai,knutsen oas,9981398,9972218,0
+2025,Hyundai,knutsen oas,9969388,9972218,0
+2025,Samsung,h-line shipping,9972359,9972361,0
+2025,Samsung,h-line shipping,9972359,9972373,0
+2025,Samsung,h-line shipping,9972359,9982689,0
+2025,Samsung,h-line shipping,9972359,9974149,0
+2025,Samsung,h-line shipping,9972361,9972373,0
+2025,Samsung,h-line shipping,9972361,9982689,0
+2025,Samsung,h-line shipping,9972361,9974149,0
+2025,Samsung,h-line shipping,9972373,9982689,0
+2025,Samsung,h-line shipping,9972373,9974149,0
+2025,Samsung,h-line shipping,9982689,9974149,0
+2025,Samsung,jp morgan,9958858,9977244,0
+2025,Samsung,jp morgan,9958858,9977256,0
+2025,Samsung,jp morgan,9958858,9977268,0
+2025,Samsung,jp morgan,9958858,9977282,0
+2025,Samsung,jp morgan,9958858,9977309,0
+2025,Samsung,jp morgan,9958858,9977311,0
+2025,Samsung,jp morgan,9977244,9977256,0
+2025,Samsung,jp morgan,9977244,9977268,0
+2025,Samsung,jp morgan,9977244,9977282,0
+2025,Samsung,jp morgan,9977244,9977309,0
+2025,Samsung,jp morgan,9977244,9977311,0
+2025,Samsung,jp morgan,9977256,9977268,0
+2025,Samsung,jp morgan,9977256,9977282,0
+2025,Samsung,jp morgan,9977256,9977309,0
+2025,Samsung,jp morgan,9977256,9977311,0
+2025,Samsung,jp morgan,9977268,9977282,0
+2025,Samsung,jp morgan,9977268,9977309,0
+2025,Samsung,jp morgan,9977268,9977311,0
+2025,Samsung,jp morgan,9977282,9977309,0
+2025,Samsung,jp morgan,9977282,9977311,0
+2025,Samsung,jp morgan,9977309,9977311,4
+2025,Samsung,k3 consortium,9976812,9976824,0

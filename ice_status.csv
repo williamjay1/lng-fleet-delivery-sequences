@@ -1,0 +1,13 @@
+imo,target,hull,delivery_month,delivered_by_year_end,status,as_of,inference,source_keys,schedule_key,schedule_page,order_and_table_row,listed_contract_term_end,listed_contract_usd,term_after_schedule_year
+9904675,2023,042,,0,preparing for trials in September,2026-11,named ship and project count,I01 I02 I03 I04 I05 I06 I07,ig22,65,2,2024-03-28,330000000,1
+9904687,2023,043,,0,in remaining construction group in September,2026-11,project count and remaining two of five,I01 I02 I03 I04 I05 I06 I07 I09,ig22,65,3,2024-04-27,330000000,1
+9904699,2023,044,,0,in remaining construction group in September,2026-11,project count and remaining two of five,I01 I02 I03 I04 I05 I06 I07 I09,ig22,65,4,2024-05-28,330000000,1
+9904704,2023,045,2026-06,0,handover confirmed,2026-11,named handover and IMO match,I01 I02 I03 I04 I05 I06 I07 I08,ig22,65,5,2024-06-27,330000000,1
+9918779,2024,046,,0,outside reduced series after suspension of Korean work,2026-11,"project count and affected hull block, downstream cancellation unresolved",I01 I02 I03 I04 I05 I06 I07,ig23,73,6,2025-02-26,330000000,1
+9918781,2024,047,,0,outside reduced series after suspension of Korean work,2026-11,"project count and affected hull block, downstream cancellation unresolved",I01 I02 I03 I04 I05 I06 I07,ig23,73,7,2025-03-29,330000000,1
+9918793,2024,048,,0,outside reduced series after suspension of Korean work,2026-11,"project count and affected hull block, downstream cancellation unresolved",I01 I02 I03 I04 I05 I06 I07,ig23,72,8,2025-04-28,330000000,1
+9918808,2024,049,,0,outside reduced series after suspension of Korean work,2026-11,"project count and affected hull block, downstream cancellation unresolved",I01 I02 I03 I04 I05 I06 I07,ig23,72,9,2025-05-29,330000000,1
+9918810,2025,050,,0,outside reduced series after suspension of Korean work,2026-11,"project count and affected hull block, downstream cancellation unresolved",I01 I02 I03 I04 I05 I06 I07,ig24,73,10,2025-06-28,330000000,0
+9918846,2025,053,,0,outside reduced series after suspension of Korean work,2026-11,"project count and affected hull block, downstream cancellation unresolved",I01 I02 I03 I04 I05 I06 I07,ig24,73,13,2026-04-28,330000000,1
+9918858,2025,054,,0,outside reduced series after suspension of Korean work,2026-11,"project count and affected hull block, downstream cancellation unresolved",I01 I02 I03 I04 I05 I06 I07,ig24,73,14,2026-05-29,330000000,1
+9918860,2025,055,,0,outside reduced series after suspension of Korean work,2026-11,"project count and affected hull block, downstream cancellation unresolved",I01 I02 I03 I04 I05 I06 I07,ig24,73,15,2026-06-28,330000000,1

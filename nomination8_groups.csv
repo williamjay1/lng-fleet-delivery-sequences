@@ -1,0 +1,6 @@
+target,builder,owner,source,n,customers_named,first_hull,earliest_hull,uniform_pool,uniform_same,listed_pool,listed_same,quarter_pool,quarter_ties,date_span
+2019,Samsung,gaslog,g18,3,0,2131,2131,5.666666666666667,0.0,0,0,0.0,1,13
+2020,Samsung,gaslog,g19,4,1,2262,2274,4.0,0.5,2,0,0.0,1,8
+2021,Samsung,gaslog lng services,g19,2,1,2311,2311,1.0,1.0,0,0,0.0,1,2
+2024,Hanwha,gaslog,g23,2,0,2532,2532,1.0,0.0,0,0,1.0,2,2
+2025,Hanwha,gaslog,g23,2,1,2534,2534,1.0,1.0,0,0,0.0,1,2

@@ -1,0 +1,40 @@
+site,line,hull,imo,target,builder,owner,charterer,y,owner_status,charter_status,source,printed_page
+Ulsan,5,2566,9655444,2015,Hyundai,Dynagas,,1,printed,not_named,arcplan,29
+Ulsan,6,2567,9655456,2015,Hyundai,Dynagas,,0,printed,not_named,arcplan,29
+Ulsan,8,2572,9640645,2015,Hyundai,BW Gas,,1,printed,not_named,arcplan,29
+Ulsan,10,2612,9659725,2015,Hyundai,Tsakos Energy,,0,printed,not_named,arcplan,29
+Ulsan,12,2607,9682552,2015,Hyundai,Brunei LNG,Brunei LNG,1,printed,printed,arcplan,29
+Ulsan,13,2636,9692002,2015,Hyundai,Bonny Gas Transport,Nigeria LNG,1,printed,printed,arcplan,29
+Ulsan,14,2637,9692014,2016,Hyundai,Bonny Gas Transport,Nigeria LNG,1,printed,printed,arcplan,29
+Ulsan,15,2724,,2016,Hyundai,Petronas,Petronas,,printed,printed,arcplan,29
+Ulsan,16,2730,9714288,2016,Hyundai,Petronas,Petronas,0,printed,printed,arcplan,29
+Ulsan,17,2731,9714290,2016,Hyundai,Petronas,Petronas,0,printed,printed,arcplan,29
+Ulsan,18,2732,9714305,2016,Hyundai,Petronas,Petronas,0,printed,printed,arcplan,29
+Ulsan,19,2733,9721724,2016,Hyundai,Knutsen,Stream,1,printed,printed,arcplan,29
+Ulsan,20,2734,9721736,2016,Hyundai,Knutsen,Stream,1,printed,printed,arcplan,29
+Ulsan,21,2633,9723801,2016,Hyundai,India LNG Transport,Petronet,1,printed,printed,arcplan,29
+Samho,4,S627,9650054,2015,Hyundai,Maran Gas,BG Group,1,printed,printed,arcplan,29
+Samho,7,S688,9682576,2015,Hyundai,Maran Gas,,0,printed,not_named,arcplan,29
+Samho,8,S689,9682588,2015,Hyundai,Maran Gas,,0,printed,not_named,arcplan,29
+Samho,9,S690,9682590,2016,Hyundai,Maran Gas,,1,printed,not_named,arcplan,29
+Samho,10,S691,9682605,2016,Hyundai,Maran Gas,,1,printed,not_named,arcplan,29
+Samho,11,S734,9709489,2016,Hyundai,Maran Gas,BG Group,1,printed,printed,arcplan,29
+Samho,12,S735,9709491,2016,Hyundai,Maran Gas,BG Group,0,printed,printed,arcplan,29
+Samsung,9,2056,9655808,2015,Samsung,Golar LNG,,1,printed,not_named,arcplan,29
+Samsung,12,2044,9638915,2015,Samsung,GasLog,,1,printed,not_named,arcplan,29
+Samsung,13,2072,9687019,2016,Samsung,GasLog,BG Group,1,printed,printed,arcplan,29
+Samsung,14,2073,9687021,2016,Samsung,GasLog,BG Group,1,printed,printed,arcplan,29
+Samsung,15,2102,9707508,2016,Samsung,GasLog,BG Group,1,printed,printed,arcplan,29
+Samsung,16,2103,9707510,2016,Samsung,GasLog,BG Group,1,printed,printed,arcplan,29
+Samsung,19,1941,9610767,2015,Samsung,Chevron,Chevron,1,printed,printed,arcplan,29
+Samsung,20,1942,9610779,2015,Samsung,Chevron,Chevron,1,printed,printed,arcplan,29
+Samsung,21,2069,9680188,2015,Samsung,Chevron,Chevron,0,printed,printed,arcplan,29
+Samsung,22,2070,9680190,2016,Samsung,Chevron,Chevron,0,printed,printed,arcplan,29
+Samsung,24,2049,9640023,2015,Samsung,Thenamaris,,1,printed,not_named,arcplan,29
+Samsung,25,2074,9684495,2015,Samsung,BW Gas,GNL del Este,1,printed,printed,arcplan,29
+Samsung,27,2076,9690145,2015,Samsung,Bonny Gas Transport,Nigeria LNG,1,printed,printed,arcplan,29
+Samsung,28,2077,9690157,2015,Samsung,Bonny Gas Transport,Nigeria LNG,1,printed,printed,arcplan,29
+Samsung,29,2078,9690169,2015,Samsung,Bonny Gas Transport,Nigeria LNG,0,printed,printed,arcplan,29
+Samsung,30,2079,9690171,2015,Samsung,Bonny Gas Transport,Nigeria LNG,0,printed,printed,arcplan,29
+STX,3,1913,9654880,2015,STX,,Shell,1,uncertain_alignment,printed,arcplan,29
+STX,4,1670,9649328,2015,STX,,,1,uncertain_alignment,not_named,arcplan,29

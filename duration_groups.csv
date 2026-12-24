@@ -1,0 +1,583 @@
+subset,target,builder,owner,n,pairs,first,listed,fixed,gain,q_last,gain_last,pair_sum,profile
+all,2018,Hanwha,bp,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+all,2018,Hanwha,bw,2,1,0,0,1.5,1.5,0,1.5,0,0 3
+all,2018,Hanwha,chandris group,2,1,0,0,0,0,0,0,0,0 0
+all,2018,Hanwha,dynagas,3,3,0,0,2,2,0,4,0,0 0 6
+all,2018,Hanwha,sovcomflot,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+all,2018,Hanwha,teekay,3,3,0,0,0,0,0,0,0,0 0 0
+all,2018,Hudong,teekay,2,1,0,0,0,0,0,0,0,0 0
+all,2018,Hyundai,hoegh,2,1,0,0,0,0,0,0,0,0 0
+all,2018,Mitsubishi,mol,2,1,0,0,1,1,0,1,0,0 2
+all,2018,Mitsubishi,nyk,4,6,0,3,2.25,2.25,3,3.75,3,3 0 0 6
+all,2018,Samsung,flex lng,2,1,0,0,0,0,0,0,0,0 0
+all,2018,Samsung,mitsui & co,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+all,2019,Hanwha,bp,2,1,0,0,0,0,0,0,0,0 0
+all,2019,Hanwha,frontline management,2,1,0,0,0,0,0,0,0,0 0
+all,2019,Hanwha,maran gas maritime,3,3,0,0,0,0,0,0,0,0 0 0
+all,2019,Hyundai,knutsen oas,2,1,0,0,0,0,0,0,0,0 0
+all,2019,Hyundai,sk shipping,2,1,0,0,0,0,0,0,0,0 0
+all,2019,Samsung,gaslog,3,3,0,0,1.33333333333,1.33333333333,0,2.66666666667,0,0 0 4
+all,2020,Hanwha,alpha tankers,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+all,2020,Hanwha,flex lng,2,1,0,0,0,0,0,0,0,0 0
+all,2020,Hanwha,maran gas maritime,4,6,0,0,0,0,0,0,0,0 0 0 0
+all,2020,Hudong,mol,3,3,0,0,0,0,0,0,0,0 0 0
+all,2020,Hyundai,capital ship management,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+all,2020,Hyundai,flex lng,2,1,0,0,0,0,0,0,0,0 0
+all,2020,Hyundai,nyk,2,1,0,0,0,0,0,0,0,0 0
+all,2020,Hyundai,sovcomflot,2,1,0,0,0,0,0,0,0,0 0
+all,2020,Hyundai,tms cardiff gas,4,6,0,0,0,0,0,0,0,0 0 0 0
+all,2020,Samsung,celsius shipping,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+all,2020,Samsung,gaslog,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+all,2020,Samsung,tms cardiff gas,2,1,0,0,0,0,0,0,0,0 0
+all,2021,Hanwha,alpha gas,2,1,0,0,0,0,0,0,0,0 0
+all,2021,Hanwha,bw,2,1,0,0,0,0,0,0,0,0 0
+all,2021,Hanwha,minerva marine,2,1,0,0,0,0,0,0,0,0 0
+all,2021,Hudong,dynagas,2,1,0,0,0,0,0,0,0,0 0
+all,2021,Hyundai,capital gas,4,6,0,0,0,0,0,0,0,0 0 0 0
+all,2021,Hyundai,consolidated marine,2,1,0,0,0,0,0,0,0,0 0
+all,2021,Hyundai,flex lng,2,1,0,0,0,0,0,0,0,0 0
+all,2021,Hyundai,n.y.k. line,2,1,0,0,0,0,0,0,0,0 0
+all,2021,Hyundai,tms cardiff gas,3,3,0,0,0,0,0,0,0,0 0 0
+all,2021,Samsung,gaslog lng services,2,1,0,0,0,0,0,0,0,0 0
+all,2021,Samsung,n.y.k. line,3,3,0,0,0,0,0,0,0,0 0 0
+all,2022,Hanwha,bw,2,1,0,0,0,0,0,0,0,0 0
+all,2022,Hanwha,maran gas maritime inc.,3,3,0,0,0,0,0,0,0,0 0 0
+all,2022,Hudong,"cosco shanghai, cosco oil shipping, jiafu shipping",2,1,6,6,6,0,6,0,6,6 6
+all,2022,Hyundai,dynacom,2,1,0,0,0,0,0,0,0,0 0
+all,2022,Hyundai,knutsen,3,3,0,0,0,0,0,0,0,0 0 0
+all,2022,Hyundai,korea line corp.,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+all,2022,Samsung,j.p.morgan,2,1,0,0,0,0,0,0,0,0 0
+all,2022,Samsung,sinokor,3,3,6,6,6,0,12,0,18,6 6 6
+all,2023,Hanwha,mitsui osk lines,4,6,6,6,6,0,18,0,36,6 6 6 6
+all,2023,Hyundai,capital gas,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+all,2023,Hyundai,dynagas ltd,2,1,0,0,0,0,0,0,0,0 0
+all,2023,Hyundai,knutsen oas shipping,3,3,0,0,0,0,0,0,0,0 0 0
+all,2023,Hyundai,korea line lng,2,1,0,0,0,0,0,0,0,0 0
+all,2023,Samsung,smart lng,4,6,6,6,6,0,18,0,36,6 6 6 6
+all,2024,Hanwha,gaslog,2,1,0,0,0,0,0,0,0,0 0
+all,2024,Hanwha,h-line/pan ocean/sk,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+all,2024,Hanwha,mol,5,10,0,0,0.2,0.2,0,0.8,0,0 0 1 0 0
+all,2024,Hudong,mol & cslng jv,2,1,0,0,0,0,0,0,0,0 0
+all,2024,Hudong,united liquefied gas,2,1,0,0,0,0,0,0,0,0 0
+all,2024,Hyundai,capital gas,3,3,0,0,0,0,0,0,0,0 0 0
+all,2024,Hyundai,hyundai lng shipping,5,10,0,0,0,0,0,0,0,0 0 0 0 0
+all,2024,Hyundai,knutsen oas,3,3,0,0,2,2,0,4,0,0 0 6
+all,2024,Hyundai,pan ocean,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+all,2024,Samsung,celsius shipping,5,10,0,0,0,0,0,0,0,0 0 0 0 0
+all,2024,Samsung,global meridian,4,6,0,0,0,0,0,0,0,0 0 0 0
+all,2024,Samsung,maran gas maritime,2,1,0,0,0,0,0,0,0,0 0
+all,2024,Samsung,nyk line,3,3,0,0,0,0,0,0,0,0 0 0
+all,2024,Samsung,oceonix services ltd,2,1,0,0,0,0,0,0,0,0 0
+all,2024,Zvezda,smart lng,4,6,6,6,6,0,18,0,36,6 6 6 6
+all,2025,Dalian,china merchants energy shipping,3,3,0,0,2.33333333333,2.33333333333,1,3.66666666667,1,0 1 6
+all,2025,Hanwha,bw,4,6,0,0,1.25,1.25,2,1.75,2,0 0 2 3
+all,2025,Hanwha,gaslog,2,1,0,0,0,0,0,0,0,0 0
+all,2025,Hanwha,maran gas maritime,4,6,0,0,2.25,2.25,5,1.75,6,0 4 4 1
+all,2025,Hudong,"k line, china merchants energy shipping, cmc",3,3,5,5,5.66666666667,0.666666666667,11,0.333333333333,16,5 6 6
+all,2025,Hudong,"misc, nyk line, k line, china lng",2,1,0,0,0,0,0,0,0,0 0
+all,2025,Hudong,mol,2,1,0,0,0,0,0,0,0,0 0
+all,2025,Hudong,"mol, cosco shipping energy transportation",2,1,0,0,0,0,0,0,0,0 0
+all,2025,Hudong,united liquefied gas,2,1,0,0,0,0,0,0,0,0 0
+all,2025,Hyundai,coolco,2,1,0,0,0,0,0,0,0,0 0
+all,2025,Hyundai,dynagas,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+all,2025,Hyundai,jp morgan,2,1,0,0,0,0,0,0,0,0 0
+all,2025,Hyundai,knutsen oas,7,21,0,0,0.285714285714,0.285714285714,0,1.71428571429,0,0 0 0 0 2 0 0
+all,2025,Hyundai,nyk line,3,3,0,0,4,4,6,2,6,0 6 6
+all,2025,Hyundai,sk shipping,2,1,0,0,0,0,0,0,0,0 0
+all,2025,Jiangnan,adnoc l&s,3,3,0,0,0,0,0,0,0,0 0 0
+all,2025,Samsung,celsius shipping,3,3,0,0,0,0,0,0,0,0 0 0
+all,2025,Samsung,h-line shipping,6,15,0,0,0,0,0,0,0,0 0 0 0 0 0
+all,2025,Samsung,jp morgan,9,36,0,0,1.11111111111,1.11111111111,5,3.88888888889,6,0 0 0 0 0 0 1 4 5
+all,2025,Samsung,k3 consortium,2,1,0,0,0,0,0,0,0,0 0
+all,2025,Zvezda,smart lng,4,6,6,6,6,0,18,0,36,6 6 6 6
+outside,2018,Hanwha,bp,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+outside,2018,Hanwha,bw,2,1,0,0,1.5,1.5,0,1.5,0,0 3
+outside,2018,Hanwha,chandris group,2,1,0,0,0,0,0,0,0,0 0
+outside,2018,Hanwha,dynagas,3,3,0,0,2,2,0,4,0,0 0 6
+outside,2018,Hanwha,sovcomflot,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+outside,2018,Hanwha,teekay,3,3,0,0,0,0,0,0,0,0 0 0
+outside,2018,Hudong,teekay,2,1,0,0,0,0,0,0,0,0 0
+outside,2018,Hyundai,hoegh,2,1,0,0,0,0,0,0,0,0 0
+outside,2018,Mitsubishi,mol,2,1,0,0,1,1,0,1,0,0 2
+outside,2018,Mitsubishi,nyk,4,6,0,3,2.25,2.25,3,3.75,3,3 0 0 6
+outside,2018,Samsung,flex lng,2,1,0,0,0,0,0,0,0,0 0
+outside,2018,Samsung,mitsui & co,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+outside,2019,Hanwha,bp,2,1,0,0,0,0,0,0,0,0 0
+outside,2019,Hanwha,frontline management,2,1,0,0,0,0,0,0,0,0 0
+outside,2019,Hanwha,maran gas maritime,3,3,0,0,0,0,0,0,0,0 0 0
+outside,2019,Hyundai,knutsen oas,2,1,0,0,0,0,0,0,0,0 0
+outside,2019,Hyundai,sk shipping,2,1,0,0,0,0,0,0,0,0 0
+outside,2019,Samsung,gaslog,3,3,0,0,1.33333333333,1.33333333333,0,2.66666666667,0,0 0 4
+outside,2020,Hanwha,alpha tankers,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+outside,2020,Hanwha,flex lng,2,1,0,0,0,0,0,0,0,0 0
+outside,2020,Hanwha,maran gas maritime,4,6,0,0,0,0,0,0,0,0 0 0 0
+outside,2020,Hudong,mol,3,3,0,0,0,0,0,0,0,0 0 0
+outside,2020,Hyundai,capital ship management,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+outside,2020,Hyundai,flex lng,2,1,0,0,0,0,0,0,0,0 0
+outside,2020,Hyundai,nyk,2,1,0,0,0,0,0,0,0,0 0
+outside,2020,Hyundai,sovcomflot,2,1,0,0,0,0,0,0,0,0 0
+outside,2020,Hyundai,tms cardiff gas,4,6,0,0,0,0,0,0,0,0 0 0 0
+outside,2020,Samsung,celsius shipping,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+outside,2020,Samsung,gaslog,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+outside,2020,Samsung,tms cardiff gas,2,1,0,0,0,0,0,0,0,0 0
+outside,2021,Hanwha,alpha gas,2,1,0,0,0,0,0,0,0,0 0
+outside,2021,Hanwha,bw,2,1,0,0,0,0,0,0,0,0 0
+outside,2021,Hanwha,minerva marine,2,1,0,0,0,0,0,0,0,0 0
+outside,2021,Hudong,dynagas,2,1,0,0,0,0,0,0,0,0 0
+outside,2021,Hyundai,capital gas,4,6,0,0,0,0,0,0,0,0 0 0 0
+outside,2021,Hyundai,consolidated marine,2,1,0,0,0,0,0,0,0,0 0
+outside,2021,Hyundai,flex lng,2,1,0,0,0,0,0,0,0,0 0
+outside,2021,Hyundai,n.y.k. line,2,1,0,0,0,0,0,0,0,0 0
+outside,2021,Hyundai,tms cardiff gas,3,3,0,0,0,0,0,0,0,0 0 0
+outside,2021,Samsung,gaslog lng services,2,1,0,0,0,0,0,0,0,0 0
+outside,2021,Samsung,n.y.k. line,3,3,0,0,0,0,0,0,0,0 0 0
+outside,2022,Hanwha,bw,2,1,0,0,0,0,0,0,0,0 0
+outside,2022,Hanwha,maran gas maritime inc.,3,3,0,0,0,0,0,0,0,0 0 0
+outside,2022,Hudong,"cosco shanghai, cosco oil shipping, jiafu shipping",2,1,6,6,6,0,6,0,6,6 6
+outside,2022,Hyundai,dynacom,2,1,0,0,0,0,0,0,0,0 0
+outside,2022,Hyundai,knutsen,3,3,0,0,0,0,0,0,0,0 0 0
+outside,2022,Hyundai,korea line corp.,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+outside,2022,Samsung,j.p.morgan,2,1,0,0,0,0,0,0,0,0 0
+outside,2022,Samsung,sinokor,3,3,6,6,6,0,12,0,18,6 6 6
+outside,2023,Hyundai,capital gas,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+outside,2023,Hyundai,dynagas ltd,2,1,0,0,0,0,0,0,0,0 0
+outside,2023,Hyundai,knutsen oas shipping,3,3,0,0,0,0,0,0,0,0 0 0
+outside,2023,Hyundai,korea line lng,2,1,0,0,0,0,0,0,0,0 0
+outside,2024,Hanwha,gaslog,2,1,0,0,0,0,0,0,0,0 0
+outside,2024,Hanwha,h-line/pan ocean/sk,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+outside,2024,Hanwha,mol,5,10,0,0,0.2,0.2,0,0.8,0,0 0 1 0 0
+outside,2024,Hudong,mol & cslng jv,2,1,0,0,0,0,0,0,0,0 0
+outside,2024,Hudong,united liquefied gas,2,1,0,0,0,0,0,0,0,0 0
+outside,2024,Hyundai,capital gas,3,3,0,0,0,0,0,0,0,0 0 0
+outside,2024,Hyundai,hyundai lng shipping,5,10,0,0,0,0,0,0,0,0 0 0 0 0
+outside,2024,Hyundai,knutsen oas,3,3,0,0,2,2,0,4,0,0 0 6
+outside,2024,Hyundai,pan ocean,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+outside,2024,Samsung,celsius shipping,5,10,0,0,0,0,0,0,0,0 0 0 0 0
+outside,2024,Samsung,global meridian,4,6,0,0,0,0,0,0,0,0 0 0 0
+outside,2024,Samsung,maran gas maritime,2,1,0,0,0,0,0,0,0,0 0
+outside,2024,Samsung,nyk line,3,3,0,0,0,0,0,0,0,0 0 0
+outside,2024,Samsung,oceonix services ltd,2,1,0,0,0,0,0,0,0,0 0
+outside,2025,Dalian,china merchants energy shipping,3,3,0,0,2.33333333333,2.33333333333,1,3.66666666667,1,0 1 6
+outside,2025,Hanwha,bw,4,6,0,0,1.25,1.25,2,1.75,2,0 0 2 3
+outside,2025,Hanwha,gaslog,2,1,0,0,0,0,0,0,0,0 0
+outside,2025,Hanwha,maran gas maritime,4,6,0,0,2.25,2.25,5,1.75,6,0 4 4 1
+outside,2025,Hudong,"k line, china merchants energy shipping, cmc",3,3,5,5,5.66666666667,0.666666666667,11,0.333333333333,16,5 6 6
+outside,2025,Hudong,"misc, nyk line, k line, china lng",2,1,0,0,0,0,0,0,0,0 0
+outside,2025,Hudong,mol,2,1,0,0,0,0,0,0,0,0 0
+outside,2025,Hudong,"mol, cosco shipping energy transportation",2,1,0,0,0,0,0,0,0,0 0
+outside,2025,Hudong,united liquefied gas,2,1,0,0,0,0,0,0,0,0 0
+outside,2025,Hyundai,coolco,2,1,0,0,0,0,0,0,0,0 0
+outside,2025,Hyundai,dynagas,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+outside,2025,Hyundai,jp morgan,2,1,0,0,0,0,0,0,0,0 0
+outside,2025,Hyundai,knutsen oas,7,21,0,0,0.285714285714,0.285714285714,0,1.71428571429,0,0 0 0 0 2 0 0
+outside,2025,Hyundai,nyk line,3,3,0,0,4,4,6,2,6,0 6 6
+outside,2025,Hyundai,sk shipping,2,1,0,0,0,0,0,0,0,0 0
+outside,2025,Jiangnan,adnoc l&s,3,3,0,0,0,0,0,0,0,0 0 0
+outside,2025,Samsung,celsius shipping,3,3,0,0,0,0,0,0,0,0 0 0
+outside,2025,Samsung,h-line shipping,6,15,0,0,0,0,0,0,0,0 0 0 0 0 0
+outside,2025,Samsung,jp morgan,9,36,0,0,1.11111111111,1.11111111111,5,3.88888888889,6,0 0 0 0 0 0 1 4 5
+outside,2025,Samsung,k3 consortium,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2018,Hanwha,bp,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+no_samsung,2018,Hanwha,bw,2,1,0,0,1.5,1.5,0,1.5,0,0 3
+no_samsung,2018,Hanwha,chandris group,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2018,Hanwha,dynagas,3,3,0,0,2,2,0,4,0,0 0 6
+no_samsung,2018,Hanwha,sovcomflot,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+no_samsung,2018,Hanwha,teekay,3,3,0,0,0,0,0,0,0,0 0 0
+no_samsung,2018,Hudong,teekay,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2018,Hyundai,hoegh,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2018,Mitsubishi,mol,2,1,0,0,1,1,0,1,0,0 2
+no_samsung,2018,Mitsubishi,nyk,4,6,0,3,2.25,2.25,3,3.75,3,3 0 0 6
+no_samsung,2019,Hanwha,bp,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2019,Hanwha,frontline management,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2019,Hanwha,maran gas maritime,3,3,0,0,0,0,0,0,0,0 0 0
+no_samsung,2019,Hyundai,knutsen oas,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2019,Hyundai,sk shipping,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2020,Hanwha,alpha tankers,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+no_samsung,2020,Hanwha,flex lng,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2020,Hanwha,maran gas maritime,4,6,0,0,0,0,0,0,0,0 0 0 0
+no_samsung,2020,Hudong,mol,3,3,0,0,0,0,0,0,0,0 0 0
+no_samsung,2020,Hyundai,capital ship management,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+no_samsung,2020,Hyundai,flex lng,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2020,Hyundai,nyk,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2020,Hyundai,sovcomflot,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2020,Hyundai,tms cardiff gas,4,6,0,0,0,0,0,0,0,0 0 0 0
+no_samsung,2021,Hanwha,alpha gas,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2021,Hanwha,bw,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2021,Hanwha,minerva marine,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2021,Hudong,dynagas,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2021,Hyundai,capital gas,4,6,0,0,0,0,0,0,0,0 0 0 0
+no_samsung,2021,Hyundai,consolidated marine,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2021,Hyundai,flex lng,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2021,Hyundai,n.y.k. line,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2021,Hyundai,tms cardiff gas,3,3,0,0,0,0,0,0,0,0 0 0
+no_samsung,2022,Hanwha,bw,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2022,Hanwha,maran gas maritime inc.,3,3,0,0,0,0,0,0,0,0 0 0
+no_samsung,2022,Hudong,"cosco shanghai, cosco oil shipping, jiafu shipping",2,1,6,6,6,0,6,0,6,6 6
+no_samsung,2022,Hyundai,dynacom,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2022,Hyundai,knutsen,3,3,0,0,0,0,0,0,0,0 0 0
+no_samsung,2022,Hyundai,korea line corp.,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+no_samsung,2023,Hanwha,mitsui osk lines,4,6,6,6,6,0,18,0,36,6 6 6 6
+no_samsung,2023,Hyundai,capital gas,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+no_samsung,2023,Hyundai,dynagas ltd,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2023,Hyundai,knutsen oas shipping,3,3,0,0,0,0,0,0,0,0 0 0
+no_samsung,2023,Hyundai,korea line lng,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2024,Hanwha,gaslog,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2024,Hanwha,h-line/pan ocean/sk,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+no_samsung,2024,Hanwha,mol,5,10,0,0,0.2,0.2,0,0.8,0,0 0 1 0 0
+no_samsung,2024,Hudong,mol & cslng jv,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2024,Hudong,united liquefied gas,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2024,Hyundai,capital gas,3,3,0,0,0,0,0,0,0,0 0 0
+no_samsung,2024,Hyundai,hyundai lng shipping,5,10,0,0,0,0,0,0,0,0 0 0 0 0
+no_samsung,2024,Hyundai,knutsen oas,3,3,0,0,2,2,0,4,0,0 0 6
+no_samsung,2024,Hyundai,pan ocean,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+no_samsung,2024,Zvezda,smart lng,4,6,6,6,6,0,18,0,36,6 6 6 6
+no_samsung,2025,Dalian,china merchants energy shipping,3,3,0,0,2.33333333333,2.33333333333,1,3.66666666667,1,0 1 6
+no_samsung,2025,Hanwha,bw,4,6,0,0,1.25,1.25,2,1.75,2,0 0 2 3
+no_samsung,2025,Hanwha,gaslog,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2025,Hanwha,maran gas maritime,4,6,0,0,2.25,2.25,5,1.75,6,0 4 4 1
+no_samsung,2025,Hudong,"k line, china merchants energy shipping, cmc",3,3,5,5,5.66666666667,0.666666666667,11,0.333333333333,16,5 6 6
+no_samsung,2025,Hudong,"misc, nyk line, k line, china lng",2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2025,Hudong,mol,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2025,Hudong,"mol, cosco shipping energy transportation",2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2025,Hudong,united liquefied gas,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2025,Hyundai,coolco,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2025,Hyundai,dynagas,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+no_samsung,2025,Hyundai,jp morgan,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2025,Hyundai,knutsen oas,7,21,0,0,0.285714285714,0.285714285714,0,1.71428571429,0,0 0 0 0 2 0 0
+no_samsung,2025,Hyundai,nyk line,3,3,0,0,4,4,6,2,6,0 6 6
+no_samsung,2025,Hyundai,sk shipping,2,1,0,0,0,0,0,0,0,0 0
+no_samsung,2025,Jiangnan,adnoc l&s,3,3,0,0,0,0,0,0,0,0 0 0
+no_samsung,2025,Zvezda,smart lng,4,6,6,6,6,0,18,0,36,6 6 6 6
+no_both,2018,Hanwha,bp,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+no_both,2018,Hanwha,bw,2,1,0,0,1.5,1.5,0,1.5,0,0 3
+no_both,2018,Hanwha,chandris group,2,1,0,0,0,0,0,0,0,0 0
+no_both,2018,Hanwha,dynagas,3,3,0,0,2,2,0,4,0,0 0 6
+no_both,2018,Hanwha,sovcomflot,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+no_both,2018,Hanwha,teekay,3,3,0,0,0,0,0,0,0,0 0 0
+no_both,2018,Hudong,teekay,2,1,0,0,0,0,0,0,0,0 0
+no_both,2018,Hyundai,hoegh,2,1,0,0,0,0,0,0,0,0 0
+no_both,2018,Mitsubishi,mol,2,1,0,0,1,1,0,1,0,0 2
+no_both,2018,Mitsubishi,nyk,4,6,0,3,2.25,2.25,3,3.75,3,3 0 0 6
+no_both,2019,Hanwha,bp,2,1,0,0,0,0,0,0,0,0 0
+no_both,2019,Hanwha,frontline management,2,1,0,0,0,0,0,0,0,0 0
+no_both,2019,Hanwha,maran gas maritime,3,3,0,0,0,0,0,0,0,0 0 0
+no_both,2019,Hyundai,knutsen oas,2,1,0,0,0,0,0,0,0,0 0
+no_both,2019,Hyundai,sk shipping,2,1,0,0,0,0,0,0,0,0 0
+no_both,2020,Hanwha,alpha tankers,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+no_both,2020,Hanwha,flex lng,2,1,0,0,0,0,0,0,0,0 0
+no_both,2020,Hanwha,maran gas maritime,4,6,0,0,0,0,0,0,0,0 0 0 0
+no_both,2020,Hudong,mol,3,3,0,0,0,0,0,0,0,0 0 0
+no_both,2020,Hyundai,capital ship management,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+no_both,2020,Hyundai,flex lng,2,1,0,0,0,0,0,0,0,0 0
+no_both,2020,Hyundai,nyk,2,1,0,0,0,0,0,0,0,0 0
+no_both,2020,Hyundai,sovcomflot,2,1,0,0,0,0,0,0,0,0 0
+no_both,2020,Hyundai,tms cardiff gas,4,6,0,0,0,0,0,0,0,0 0 0 0
+no_both,2021,Hanwha,alpha gas,2,1,0,0,0,0,0,0,0,0 0
+no_both,2021,Hanwha,bw,2,1,0,0,0,0,0,0,0,0 0
+no_both,2021,Hanwha,minerva marine,2,1,0,0,0,0,0,0,0,0 0
+no_both,2021,Hudong,dynagas,2,1,0,0,0,0,0,0,0,0 0
+no_both,2021,Hyundai,capital gas,4,6,0,0,0,0,0,0,0,0 0 0 0
+no_both,2021,Hyundai,consolidated marine,2,1,0,0,0,0,0,0,0,0 0
+no_both,2021,Hyundai,flex lng,2,1,0,0,0,0,0,0,0,0 0
+no_both,2021,Hyundai,n.y.k. line,2,1,0,0,0,0,0,0,0,0 0
+no_both,2021,Hyundai,tms cardiff gas,3,3,0,0,0,0,0,0,0,0 0 0
+no_both,2022,Hanwha,bw,2,1,0,0,0,0,0,0,0,0 0
+no_both,2022,Hanwha,maran gas maritime inc.,3,3,0,0,0,0,0,0,0,0 0 0
+no_both,2022,Hudong,"cosco shanghai, cosco oil shipping, jiafu shipping",2,1,6,6,6,0,6,0,6,6 6
+no_both,2022,Hyundai,dynacom,2,1,0,0,0,0,0,0,0,0 0
+no_both,2022,Hyundai,knutsen,3,3,0,0,0,0,0,0,0,0 0 0
+no_both,2022,Hyundai,korea line corp.,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+no_both,2023,Hyundai,capital gas,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+no_both,2023,Hyundai,dynagas ltd,2,1,0,0,0,0,0,0,0,0 0
+no_both,2023,Hyundai,knutsen oas shipping,3,3,0,0,0,0,0,0,0,0 0 0
+no_both,2023,Hyundai,korea line lng,2,1,0,0,0,0,0,0,0,0 0
+no_both,2024,Hanwha,gaslog,2,1,0,0,0,0,0,0,0,0 0
+no_both,2024,Hanwha,h-line/pan ocean/sk,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+no_both,2024,Hanwha,mol,5,10,0,0,0.2,0.2,0,0.8,0,0 0 1 0 0
+no_both,2024,Hudong,mol & cslng jv,2,1,0,0,0,0,0,0,0,0 0
+no_both,2024,Hudong,united liquefied gas,2,1,0,0,0,0,0,0,0,0 0
+no_both,2024,Hyundai,capital gas,3,3,0,0,0,0,0,0,0,0 0 0
+no_both,2024,Hyundai,hyundai lng shipping,5,10,0,0,0,0,0,0,0,0 0 0 0 0
+no_both,2024,Hyundai,knutsen oas,3,3,0,0,2,2,0,4,0,0 0 6
+no_both,2024,Hyundai,pan ocean,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+no_both,2025,Dalian,china merchants energy shipping,3,3,0,0,2.33333333333,2.33333333333,1,3.66666666667,1,0 1 6
+no_both,2025,Hanwha,bw,4,6,0,0,1.25,1.25,2,1.75,2,0 0 2 3
+no_both,2025,Hanwha,gaslog,2,1,0,0,0,0,0,0,0,0 0
+no_both,2025,Hanwha,maran gas maritime,4,6,0,0,2.25,2.25,5,1.75,6,0 4 4 1
+no_both,2025,Hudong,"k line, china merchants energy shipping, cmc",3,3,5,5,5.66666666667,0.666666666667,11,0.333333333333,16,5 6 6
+no_both,2025,Hudong,"misc, nyk line, k line, china lng",2,1,0,0,0,0,0,0,0,0 0
+no_both,2025,Hudong,mol,2,1,0,0,0,0,0,0,0,0 0
+no_both,2025,Hudong,"mol, cosco shipping energy transportation",2,1,0,0,0,0,0,0,0,0 0
+no_both,2025,Hudong,united liquefied gas,2,1,0,0,0,0,0,0,0,0 0
+no_both,2025,Hyundai,coolco,2,1,0,0,0,0,0,0,0,0 0
+no_both,2025,Hyundai,dynagas,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+no_both,2025,Hyundai,jp morgan,2,1,0,0,0,0,0,0,0,0 0
+no_both,2025,Hyundai,knutsen oas,7,21,0,0,0.285714285714,0.285714285714,0,1.71428571429,0,0 0 0 0 2 0 0
+no_both,2025,Hyundai,nyk line,3,3,0,0,4,4,6,2,6,0 6 6
+no_both,2025,Hyundai,sk shipping,2,1,0,0,0,0,0,0,0,0 0
+no_both,2025,Jiangnan,adnoc l&s,3,3,0,0,0,0,0,0,0,0 0 0
+supplier,2018,Hanwha,bp,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+supplier,2018,Hanwha,bw,2,1,0,0,1.5,1.5,0,1.5,0,0 3
+supplier,2018,Hanwha,chandris group,2,1,0,0,0,0,0,0,0,0 0
+supplier,2018,Hanwha,dynagas,3,3,0,0,2,2,0,4,0,0 0 6
+supplier,2018,Hanwha,sovcomflot,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+supplier,2018,Hanwha,teekay,3,3,0,0,0,0,0,0,0,0 0 0
+supplier,2018,Hudong,teekay,2,1,0,0,0,0,0,0,0,0 0
+supplier,2018,Hyundai,hoegh,2,1,0,0,0,0,0,0,0,0 0
+supplier,2018,Mitsubishi,mol,2,1,0,0,1,1,0,1,0,0 2
+supplier,2018,Mitsubishi,nyk,4,6,0,3,2.25,2.25,3,3.75,3,3 0 0 6
+supplier,2018,Samsung,flex lng,2,1,0,0,0,0,0,0,0,0 0
+supplier,2018,Samsung,mitsui & co,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+supplier,2019,Hanwha,bp,2,1,0,0,0,0,0,0,0,0 0
+supplier,2019,Hanwha,frontline management,2,1,0,0,0,0,0,0,0,0 0
+supplier,2019,Hanwha,maran gas maritime,3,3,0,0,0,0,0,0,0,0 0 0
+supplier,2019,Hyundai,knutsen oas,2,1,0,0,0,0,0,0,0,0 0
+supplier,2019,Hyundai,sk shipping,2,1,0,0,0,0,0,0,0,0 0
+supplier,2019,Samsung,gaslog,3,3,0,0,1.33333333333,1.33333333333,0,2.66666666667,0,0 0 4
+supplier,2020,Hanwha,alpha tankers,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+supplier,2020,Hanwha,flex lng,2,1,0,0,0,0,0,0,0,0 0
+supplier,2020,Hanwha,maran gas maritime,4,6,0,0,0,0,0,0,0,0 0 0 0
+supplier,2020,Hudong,mol,3,3,0,0,0,0,0,0,0,0 0 0
+supplier,2020,Hyundai,capital ship management,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+supplier,2020,Hyundai,flex lng,2,1,0,0,0,0,0,0,0,0 0
+supplier,2020,Hyundai,nyk,2,1,0,0,0,0,0,0,0,0 0
+supplier,2020,Hyundai,sovcomflot,2,1,0,0,0,0,0,0,0,0 0
+supplier,2020,Hyundai,tms cardiff gas,4,6,0,0,0,0,0,0,0,0 0 0 0
+supplier,2020,Samsung,celsius shipping,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+supplier,2020,Samsung,gaslog,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+supplier,2020,Samsung,tms cardiff gas,2,1,0,0,0,0,0,0,0,0 0
+supplier,2021,Hanwha,alpha gas,2,1,0,0,0,0,0,0,0,0 0
+supplier,2021,Hanwha,bw,2,1,0,0,0,0,0,0,0,0 0
+supplier,2021,Hanwha,minerva marine,2,1,0,0,0,0,0,0,0,0 0
+supplier,2021,Hudong,dynagas,2,1,0,0,0,0,0,0,0,0 0
+supplier,2021,Hyundai,capital gas,4,6,0,0,0,0,0,0,0,0 0 0 0
+supplier,2021,Hyundai,consolidated marine,2,1,0,0,0,0,0,0,0,0 0
+supplier,2021,Hyundai,flex lng,2,1,0,0,0,0,0,0,0,0 0
+supplier,2021,Hyundai,n.y.k. line,2,1,0,0,0,0,0,0,0,0 0
+supplier,2021,Hyundai,tms cardiff gas,3,3,0,0,0,0,0,0,0,0 0 0
+supplier,2021,Samsung,gaslog lng services,2,1,0,0,0,0,0,0,0,0 0
+supplier,2021,Samsung,n.y.k. line,3,3,0,0,0,0,0,0,0,0 0 0
+supplier,2022,Hanwha,bw,2,1,0,0,0,0,0,0,0,0 0
+supplier,2022,Hanwha,maran gas maritime inc.,3,3,0,0,0,0,0,0,0,0 0 0
+supplier,2022,Hudong,"cosco shanghai, cosco oil shipping, jiafu shipping",2,1,6,6,6,0,6,0,6,6 6
+supplier,2022,Hyundai,dynacom,2,1,0,0,0,0,0,0,0,0 0
+supplier,2022,Hyundai,knutsen,3,3,0,0,0,0,0,0,0,0 0 0
+supplier,2022,Hyundai,korea line corp.,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+supplier,2022,Samsung,j.p.morgan,2,1,0,0,0,0,0,0,0,0 0
+supplier,2022,Samsung,sinokor,3,3,6,6,6,0,12,0,18,6 6 6
+supplier,2023,Hanwha,mitsui osk lines,4,6,6,6,6,0,18,0,36,6 6 6 6
+supplier,2023,Hyundai,capital gas,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+supplier,2023,Hyundai,dynagas ltd,2,1,0,0,0,0,0,0,0,0 0
+supplier,2023,Hyundai,knutsen oas shipping,3,3,0,0,0,0,0,0,0,0 0 0
+supplier,2023,Hyundai,korea line lng,2,1,0,0,0,0,0,0,0,0 0
+supplier,2023,Samsung,smart lng,4,6,6,6,6,0,18,0,36,6 6 6 6
+supplier,2024,Hanwha,gaslog,2,1,0,0,0,0,0,0,0,0 0
+supplier,2024,Hanwha,h-line/pan ocean/sk,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+supplier,2024,Hanwha,mol,5,10,0,0,0.2,0.2,0,0.8,0,0 0 1 0 0
+supplier,2024,Hudong,mol & cslng jv,2,1,0,0,0,0,0,0,0,0 0
+supplier,2024,Hudong,united liquefied gas,2,1,0,0,0,0,0,0,0,0 0
+supplier,2024,Hyundai,capital gas,3,3,0,0,0,0,0,0,0,0 0 0
+supplier,2024,Hyundai,hyundai lng shipping,5,10,0,0,0,0,0,0,0,0 0 0 0 0
+supplier,2024,Hyundai,knutsen oas,3,3,0,0,2,2,0,4,0,0 0 6
+supplier,2024,Hyundai,pan ocean,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+supplier,2024,Samsung,celsius shipping,5,10,0,0,0,0,0,0,0,0 0 0 0 0
+supplier,2024,Samsung,global meridian,4,6,0,0,0,0,0,0,0,0 0 0 0
+supplier,2024,Samsung,maran gas maritime,2,1,0,0,0,0,0,0,0,0 0
+supplier,2024,Samsung,nyk line,3,3,0,0,0,0,0,0,0,0 0 0
+supplier,2024,Samsung,oceonix services ltd,2,1,0,0,0,0,0,0,0,0 0
+supplier,2024,Zvezda,smart lng,4,6,6,6,6,0,18,0,36,6 6 6 6
+supplier,2025,Dalian,china merchants energy shipping,3,3,0,0,2.33333333333,2.33333333333,1,3.66666666667,1,0 1 6
+supplier,2025,Hanwha,bw,4,6,0,0,1.25,1.25,2,1.75,2,0 0 2 3
+supplier,2025,Hanwha,gaslog,2,1,0,0,0,0,0,0,0,0 0
+supplier,2025,Hanwha,maran gas maritime,4,6,0,0,2.5,2.5,6,1.5,8,0 4 4 2
+supplier,2025,Hudong,"k line, china merchants energy shipping, cmc",3,3,5,5,5.66666666667,0.666666666667,11,0.333333333333,16,5 6 6
+supplier,2025,Hudong,"misc, nyk line, k line, china lng",2,1,0,0,0,0,0,0,0,0 0
+supplier,2025,Hudong,mol,2,1,0,0,0,0,0,0,0,0 0
+supplier,2025,Hudong,"mol, cosco shipping energy transportation",2,1,0,0,0,0,0,0,0,0 0
+supplier,2025,Hudong,united liquefied gas,2,1,0,0,0,0,0,0,0,0 0
+supplier,2025,Hyundai,coolco,2,1,0,0,0,0,0,0,0,0 0
+supplier,2025,Hyundai,dynagas,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+supplier,2025,Hyundai,jp morgan,2,1,0,0,0,0,0,0,0,0 0
+supplier,2025,Hyundai,knutsen oas,7,21,0,0,0.285714285714,0.285714285714,0,1.71428571429,0,0 0 0 0 2 0 0
+supplier,2025,Hyundai,nyk line,3,3,0,0,4,4,6,2,6,0 6 6
+supplier,2025,Hyundai,sk shipping,2,1,0,0,0,0,0,0,0,0 0
+supplier,2025,Jiangnan,adnoc l&s,3,3,0,0,0,0,0,0,0,0 0 0
+supplier,2025,Samsung,celsius shipping,3,3,0,0,0,0,0,0,0,0 0 0
+supplier,2025,Samsung,h-line shipping,6,15,0,0,0,0,0,0,0,0 0 0 0 0 0
+supplier,2025,Samsung,jp morgan,9,36,0,0,1.11111111111,1.11111111111,5,3.88888888889,6,0 0 0 0 0 0 1 4 5
+supplier,2025,Samsung,k3 consortium,2,1,0,0,0,0,0,0,0,0 0
+supplier,2025,Zvezda,smart lng,4,6,6,6,6,0,18,0,36,6 6 6 6
+omit_status,2018,Hanwha,bp,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+omit_status,2018,Hanwha,bw,2,1,0,0,1.5,1.5,0,1.5,0,0 3
+omit_status,2018,Hanwha,chandris group,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2018,Hanwha,dynagas,3,3,0,0,2,2,0,4,0,0 0 6
+omit_status,2018,Hanwha,sovcomflot,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+omit_status,2018,Hanwha,teekay,3,3,0,0,0,0,0,0,0,0 0 0
+omit_status,2018,Hudong,teekay,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2018,Hyundai,hoegh,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2018,Mitsubishi,mol,2,1,0,0,1,1,0,1,0,0 2
+omit_status,2018,Mitsubishi,nyk,4,6,0,3,2.25,2.25,3,3.75,3,3 0 0 6
+omit_status,2018,Samsung,flex lng,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2018,Samsung,mitsui & co,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+omit_status,2019,Hanwha,bp,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2019,Hanwha,frontline management,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2019,Hanwha,maran gas maritime,3,3,0,0,0,0,0,0,0,0 0 0
+omit_status,2019,Hyundai,knutsen oas,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2019,Hyundai,sk shipping,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2019,Samsung,gaslog,3,3,0,0,1.33333333333,1.33333333333,0,2.66666666667,0,0 0 4
+omit_status,2020,Hanwha,alpha tankers,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+omit_status,2020,Hanwha,flex lng,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2020,Hanwha,maran gas maritime,4,6,0,0,0,0,0,0,0,0 0 0 0
+omit_status,2020,Hudong,mol,3,3,0,0,0,0,0,0,0,0 0 0
+omit_status,2020,Hyundai,capital ship management,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+omit_status,2020,Hyundai,flex lng,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2020,Hyundai,nyk,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2020,Hyundai,sovcomflot,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2020,Hyundai,tms cardiff gas,4,6,0,0,0,0,0,0,0,0 0 0 0
+omit_status,2020,Samsung,celsius shipping,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+omit_status,2020,Samsung,gaslog,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+omit_status,2020,Samsung,tms cardiff gas,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2021,Hanwha,alpha gas,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2021,Hanwha,bw,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2021,Hanwha,minerva marine,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2021,Hudong,dynagas,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2021,Hyundai,capital gas,4,6,0,0,0,0,0,0,0,0 0 0 0
+omit_status,2021,Hyundai,consolidated marine,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2021,Hyundai,flex lng,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2021,Hyundai,n.y.k. line,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2021,Hyundai,tms cardiff gas,3,3,0,0,0,0,0,0,0,0 0 0
+omit_status,2021,Samsung,gaslog lng services,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2021,Samsung,n.y.k. line,3,3,0,0,0,0,0,0,0,0 0 0
+omit_status,2022,Hanwha,bw,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2022,Hanwha,maran gas maritime inc.,3,3,0,0,0,0,0,0,0,0 0 0
+omit_status,2022,Hudong,"cosco shanghai, cosco oil shipping, jiafu shipping",2,1,6,6,6,0,6,0,6,6 6
+omit_status,2022,Hyundai,dynacom,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2022,Hyundai,knutsen,3,3,0,0,0,0,0,0,0,0 0 0
+omit_status,2022,Hyundai,korea line corp.,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+omit_status,2022,Samsung,j.p.morgan,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2023,Hyundai,capital gas,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+omit_status,2023,Hyundai,dynagas ltd,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2023,Hyundai,knutsen oas shipping,3,3,0,0,0,0,0,0,0,0 0 0
+omit_status,2023,Hyundai,korea line lng,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2024,Hanwha,gaslog,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2024,Hanwha,h-line/pan ocean/sk,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+omit_status,2024,Hanwha,mol,5,10,0,0,0.2,0.2,0,0.8,0,0 0 1 0 0
+omit_status,2024,Hudong,mol & cslng jv,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2024,Hudong,united liquefied gas,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2024,Hyundai,capital gas,3,3,0,0,0,0,0,0,0,0 0 0
+omit_status,2024,Hyundai,hyundai lng shipping,5,10,0,0,0,0,0,0,0,0 0 0 0 0
+omit_status,2024,Hyundai,knutsen oas,3,3,0,0,2,2,0,4,0,0 0 6
+omit_status,2024,Hyundai,pan ocean,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+omit_status,2024,Samsung,celsius shipping,5,10,0,0,0,0,0,0,0,0 0 0 0 0
+omit_status,2024,Samsung,global meridian,4,6,0,0,0,0,0,0,0,0 0 0 0
+omit_status,2024,Samsung,maran gas maritime,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2024,Samsung,nyk line,3,3,0,0,0,0,0,0,0,0 0 0
+omit_status,2024,Samsung,oceonix services ltd,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2025,Dalian,china merchants energy shipping,3,3,0,0,2.33333333333,2.33333333333,1,3.66666666667,1,0 1 6
+omit_status,2025,Hanwha,bw,4,6,0,0,1.25,1.25,2,1.75,2,0 0 2 3
+omit_status,2025,Hanwha,gaslog,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2025,Hanwha,maran gas maritime,4,6,0,0,2.25,2.25,5,1.75,6,0 4 4 1
+omit_status,2025,Hudong,"k line, china merchants energy shipping, cmc",3,3,5,5,5.66666666667,0.666666666667,11,0.333333333333,16,5 6 6
+omit_status,2025,Hudong,"misc, nyk line, k line, china lng",2,1,0,0,0,0,0,0,0,0 0
+omit_status,2025,Hudong,mol,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2025,Hudong,"mol, cosco shipping energy transportation",2,1,0,0,0,0,0,0,0,0 0
+omit_status,2025,Hudong,united liquefied gas,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2025,Hyundai,coolco,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2025,Hyundai,dynagas,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+omit_status,2025,Hyundai,jp morgan,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2025,Hyundai,knutsen oas,7,21,0,0,0.285714285714,0.285714285714,0,1.71428571429,0,0 0 0 0 2 0 0
+omit_status,2025,Hyundai,sk shipping,2,1,0,0,0,0,0,0,0,0 0
+omit_status,2025,Jiangnan,adnoc l&s,3,3,0,0,0,0,0,0,0,0 0 0
+omit_status,2025,Samsung,celsius shipping,3,3,0,0,0,0,0,0,0,0 0 0
+omit_status,2025,Samsung,h-line shipping,6,15,0,0,0,0,0,0,0,0 0 0 0 0 0
+omit_status,2025,Samsung,jp morgan,9,36,0,0,1.11111111111,1.11111111111,5,3.88888888889,6,0 0 0 0 0 0 1 4 5
+omit_status,2025,Samsung,k3 consortium,2,1,0,0,0,0,0,0,0,0 0
+no_five,2018,Hanwha,bp,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+no_five,2018,Hanwha,bw,2,1,0,0,1.5,1.5,0,1.5,0,0 3
+no_five,2018,Hanwha,chandris group,2,1,0,0,0,0,0,0,0,0 0
+no_five,2018,Hanwha,dynagas,3,3,0,0,2,2,0,4,0,0 0 6
+no_five,2018,Hanwha,sovcomflot,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+no_five,2018,Hanwha,teekay,3,3,0,0,0,0,0,0,0,0 0 0
+no_five,2018,Hudong,teekay,2,1,0,0,0,0,0,0,0,0 0
+no_five,2018,Hyundai,hoegh,2,1,0,0,0,0,0,0,0,0 0
+no_five,2018,Mitsubishi,mol,2,1,0,0,1,1,0,1,0,0 2
+no_five,2018,Mitsubishi,nyk,4,6,0,3,2.25,2.25,3,3.75,3,3 0 0 6
+no_five,2018,Samsung,flex lng,2,1,0,0,0,0,0,0,0,0 0
+no_five,2018,Samsung,mitsui & co,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+no_five,2019,Hanwha,bp,2,1,0,0,0,0,0,0,0,0 0
+no_five,2019,Hanwha,frontline management,2,1,0,0,0,0,0,0,0,0 0
+no_five,2019,Hanwha,maran gas maritime,3,3,0,0,0,0,0,0,0,0 0 0
+no_five,2019,Hyundai,knutsen oas,2,1,0,0,0,0,0,0,0,0 0
+no_five,2019,Hyundai,sk shipping,2,1,0,0,0,0,0,0,0,0 0
+no_five,2019,Samsung,gaslog,3,3,0,0,1.33333333333,1.33333333333,0,2.66666666667,0,0 0 4
+no_five,2020,Hanwha,alpha tankers,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+no_five,2020,Hanwha,flex lng,2,1,0,0,0,0,0,0,0,0 0
+no_five,2020,Hanwha,maran gas maritime,4,6,0,0,0,0,0,0,0,0 0 0 0
+no_five,2020,Hudong,mol,3,3,0,0,0,0,0,0,0,0 0 0
+no_five,2020,Hyundai,capital ship management,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+no_five,2020,Hyundai,flex lng,2,1,0,0,0,0,0,0,0,0 0
+no_five,2020,Hyundai,nyk,2,1,0,0,0,0,0,0,0,0 0
+no_five,2020,Hyundai,sovcomflot,2,1,0,0,0,0,0,0,0,0 0
+no_five,2020,Hyundai,tms cardiff gas,4,6,0,0,0,0,0,0,0,0 0 0 0
+no_five,2020,Samsung,celsius shipping,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+no_five,2020,Samsung,gaslog,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+no_five,2020,Samsung,tms cardiff gas,2,1,0,0,0,0,0,0,0,0 0
+no_five,2021,Hanwha,alpha gas,2,1,0,0,0,0,0,0,0,0 0
+no_five,2021,Hanwha,bw,2,1,0,0,0,0,0,0,0,0 0
+no_five,2021,Hanwha,minerva marine,2,1,0,0,0,0,0,0,0,0 0
+no_five,2021,Hudong,dynagas,2,1,0,0,0,0,0,0,0,0 0
+no_five,2021,Hyundai,capital gas,4,6,0,0,0,0,0,0,0,0 0 0 0
+no_five,2021,Hyundai,consolidated marine,2,1,0,0,0,0,0,0,0,0 0
+no_five,2021,Hyundai,flex lng,2,1,0,0,0,0,0,0,0,0 0
+no_five,2021,Hyundai,n.y.k. line,2,1,0,0,0,0,0,0,0,0 0
+no_five,2021,Hyundai,tms cardiff gas,3,3,0,0,0,0,0,0,0,0 0 0
+no_five,2021,Samsung,gaslog lng services,2,1,0,0,0,0,0,0,0,0 0
+no_five,2021,Samsung,n.y.k. line,3,3,0,0,0,0,0,0,0,0 0 0
+no_five,2022,Hanwha,bw,2,1,0,0,0,0,0,0,0,0 0
+no_five,2022,Hanwha,maran gas maritime inc.,3,3,0,0,0,0,0,0,0,0 0 0
+no_five,2022,Hudong,"cosco shanghai, cosco oil shipping, jiafu shipping",2,1,6,6,6,0,6,0,6,6 6
+no_five,2022,Hyundai,dynacom,2,1,0,0,0,0,0,0,0,0 0
+no_five,2022,Hyundai,knutsen,3,3,0,0,0,0,0,0,0,0 0 0
+no_five,2022,Hyundai,korea line corp.,4,6,0,0,0.25,0.25,0,0.75,0,0 0 0 1
+no_five,2022,Samsung,j.p.morgan,2,1,0,0,0,0,0,0,0,0 0
+no_five,2023,Hanwha,mitsui osk lines,4,6,6,6,6,0,18,0,36,6 6 6 6
+no_five,2023,Hyundai,capital gas,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+no_five,2023,Hyundai,dynagas ltd,2,1,0,0,0,0,0,0,0,0 0
+no_five,2023,Hyundai,knutsen oas shipping,3,3,0,0,0,0,0,0,0,0 0 0
+no_five,2023,Hyundai,korea line lng,2,1,0,0,0,0,0,0,0,0 0
+no_five,2023,Samsung,smart lng,4,6,6,6,6,0,18,0,36,6 6 6 6
+no_five,2024,Hanwha,gaslog,2,1,0,0,0,0,0,0,0,0 0
+no_five,2024,Hanwha,h-line/pan ocean/sk,2,1,0,0,0.5,0.5,0,0.5,0,0 1
+no_five,2024,Hanwha,mol,5,10,0,0,0.2,0.2,0,0.8,0,0 0 1 0 0
+no_five,2024,Hudong,mol & cslng jv,2,1,0,0,0,0,0,0,0,0 0
+no_five,2024,Hudong,united liquefied gas,2,1,0,0,0,0,0,0,0,0 0
+no_five,2024,Hyundai,capital gas,3,3,0,0,0,0,0,0,0,0 0 0
+no_five,2024,Hyundai,hyundai lng shipping,5,10,0,0,0,0,0,0,0,0 0 0 0 0
+no_five,2024,Hyundai,knutsen oas,3,3,0,0,2,2,0,4,0,0 0 6
+no_five,2024,Hyundai,pan ocean,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+no_five,2024,Samsung,celsius shipping,5,10,0,0,0,0,0,0,0,0 0 0 0 0
+no_five,2024,Samsung,global meridian,4,6,0,0,0,0,0,0,0,0 0 0 0
+no_five,2024,Samsung,maran gas maritime,2,1,0,0,0,0,0,0,0,0 0
+no_five,2024,Samsung,nyk line,3,3,0,0,0,0,0,0,0,0 0 0
+no_five,2024,Samsung,oceonix services ltd,2,1,0,0,0,0,0,0,0,0 0
+no_five,2024,Zvezda,smart lng,4,6,6,6,6,0,18,0,36,6 6 6 6
+no_five,2025,Dalian,china merchants energy shipping,3,3,0,0,2.33333333333,2.33333333333,1,3.66666666667,1,0 1 6
+no_five,2025,Hanwha,bw,4,6,0,0,1.25,1.25,2,1.75,2,0 0 2 3
+no_five,2025,Hanwha,gaslog,2,1,0,0,0,0,0,0,0,0 0
+no_five,2025,Hanwha,maran gas maritime,4,6,0,0,2.25,2.25,5,1.75,6,0 4 4 1
+no_five,2025,Hudong,"k line, china merchants energy shipping, cmc",3,3,5,5,5.66666666667,0.666666666667,11,0.333333333333,16,5 6 6
+no_five,2025,Hudong,"misc, nyk line, k line, china lng",2,1,0,0,0,0,0,0,0,0 0
+no_five,2025,Hudong,mol,2,1,0,0,0,0,0,0,0,0 0
+no_five,2025,Hudong,"mol, cosco shipping energy transportation",2,1,0,0,0,0,0,0,0,0 0
+no_five,2025,Hudong,united liquefied gas,2,1,0,0,0,0,0,0,0,0 0
+no_five,2025,Hyundai,coolco,2,1,0,0,0,0,0,0,0,0 0
+no_five,2025,Hyundai,dynagas,3,3,0,0,0.333333333333,0.333333333333,0,0.666666666667,0,0 0 1
+no_five,2025,Hyundai,jp morgan,2,1,0,0,0,0,0,0,0,0 0
+no_five,2025,Hyundai,knutsen oas,7,21,0,0,0.285714285714,0.285714285714,0,1.71428571429,0,0 0 0 0 2 0 0
+no_five,2025,Hyundai,sk shipping,2,1,0,0,0,0,0,0,0,0 0
+no_five,2025,Jiangnan,adnoc l&s,3,3,0,0,0,0,0,0,0,0 0 0
+no_five,2025,Samsung,celsius shipping,3,3,0,0,0,0,0,0,0,0 0 0
+no_five,2025,Samsung,h-line shipping,6,15,0,0,0,0,0,0,0,0 0 0 0 0 0
+no_five,2025,Samsung,jp morgan,9,36,0,0,1.11111111111,1.11111111111,5,3.88888888889,6,0 0 0 0 0 0 1 4 5
+no_five,2025,Samsung,k3 consortium,2,1,0,0,0,0,0,0,0,0 0
+no_five,2025,Zvezda,smart lng,4,6,6,6,6,0,18,0,36,6 6 6 6

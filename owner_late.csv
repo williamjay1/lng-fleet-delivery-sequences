@@ -1,0 +1,47 @@
+imo,target,reported_vessel,reported_owner,schedule_key,schedule_pdf_page,relisted_key,relisted_year,delivery_key,delivery_pdf_page,delivery_name,delivery_year,active_key,active_pdf_page,active_year,annual_years_differ,receipt_date,receipt_source_key_or_url,receipt_locator,receipt_sha256,registry_facts_order,registry_name,registry_url,registry_build_year,evidence,verified_later_delivery
+9918004,2022,Daewoo 2514,Sovcomflot,ig21,65,ig23,2023,,,,,,,,,,,,,,,,,no_dated_match,0
+9892121,2022,Hudong- Zhonghua H1829A,"Cosco Shanghai, Cosco Oil Shipping, Jiafu Shipping",ig21,66,ig23,2023,g24,26,Wen Cheng,2023,ig26,76,2023,0,,,,,,,,,annual_delivery_and_active_lists,1
+9892133,2022,Hudong- Zhonghua H1830A,"Cosco Shanghai, Cosco Oil Shipping, Jiafu Shipping",ig21,66,ig23,2024,g24,26,LNG Geneva,2023,ig26,71,2024,1,,,,,,,,,annual_delivery_and_active_lists,1
+9903437,2022,Samsung 2316,Sinokor,ig21,67,ig23,2024,,,,,,,,,,,,,,,,,no_dated_match,0
+9903449,2022,Samsung 2317,Sinokor,ig21,67,ig23,2023,,,,,,,,,,,,,,,,,no_dated_match,0
+9903451,2022,Samsung 2318,Sinokor,ig21,67,ig23,2024,,,,,,,,,,,,,,,,,no_dated_match,0
+9904546,2023,Alexey Kosygin,Sovcomflot,ig22,63,ig24,2024,g26,20,Aleksey Kosygin,2025,ig26,77,2025,0,,,,,,,,,annual_delivery_and_active_lists,1
+9918028,2023,N/B Daewoo (DSME),Mitsui OSK Lines,ig22,63,ig24,2024,,,,,,,,,,,,,,,,,no_dated_match,0
+9918030,2023,N/B Daewoo (DSME),Mitsui OSK Lines,ig22,63,ig24,2024,,,,,,,,,,,,,,,,,no_dated_match,0
+9918042,2023,N/B Daewoo (DSME),Mitsui OSK Lines,ig22,63,ig24,2024,,,,,,,,,,,,,,,,,no_dated_match,0
+9918054,2023,N/B Daewoo (DSME),Mitsui OSK Lines,ig22,63,ig24,2024,,,,,,,,,,,,,,,,,no_dated_match,0
+9918016,2023,N/B Daewoo (DSME) Geoje 2515,Sovcomflot,ig22,63,ig24,2024,,,,,,,,,,,,,,,,,no_dated_match,0
+9904675,2023,N/B Samsung HI / Zvezda Shipbuilding 042,Smart LNG,ig22,65,ig24,2024,,,,,,,,,,,,,,,,,no_dated_match,0
+9904687,2023,N/B Samsung HI / Zvezda Shipbuilding 043,Smart LNG,ig22,65,ig24,2025,,,,,,,,,,,,,87,SERGEI WITTE,https://www.vesselfinder.com/vessels/details/9904687,2026,build_year_only,0
+9904699,2023,N/B Samsung HI / Zvezda Shipbuilding 044,Smart LNG,ig22,65,ig24,2024,,,,,,,,,,,,,,,,,no_dated_match,0
+9904704,2023,N/B Samsung HI / Zvezda Shipbuilding 045,Smart LNG,ig22,65,ig24,2025,,,,,,,,,,,,,81,KONSTANTIN POSIET,https://www.vesselfinder.com/vessels/details/9904704,2026,build_year_only,0
+9918793,2024,Hull 048,Smart LNG,ig23,72,ig25,2025,,,,,,,,,,,,,,,,,no_dated_match,0
+9918808,2024,Hull 049,Smart LNG,ig23,72,ig25,2025,,,,,,,,,,,,,,,,,no_dated_match,0
+9956953,2024,Hull 2527,MOL,ig23,72,ig25,2025,g26,20,MOL Azure,2025,ig26,76,2025,0,,,,,,,,,annual_delivery_and_active_lists,1
+9947512,2024,Hull 3225,Pan Ocean,ig23,72,ig25,2025,g26,21,New Oasis,2025,ig26,76,2025,0,,,,,,,,,annual_delivery_and_active_lists,1
+9918779,2024,Hull 046,Smart LNG,ig23,73,ig25,2025,,,,,,,,,,,,,82,,,,no_dated_match,0
+9918781,2024,Hull 047,Smart LNG,ig23,73,ig25,2025,,,,,,,,,,,,,,,,,no_dated_match,0
+9946362,2024,Hull 8102,Knutsen OAS,ig23,73,ig25,2025,g26,21,Zoe Knutsen,2025,ig26,77,2025,0,,,,,61,ZOE KNUTSEN,https://www.vesselfinder.com/vessels/details/9946362,2025,annual_delivery_and_active_lists,1
+9976915,2024,Hull 2547,H-Line/Pan Ocean/SK,ig23,73,ig25,2025,g26,20,Umm Swayyah,2025,ig26,76,2025,0,,,,,50,UMM SWAYYAH,https://www.vesselfinder.com/vessels/details/9976915,2025,annual_delivery_and_active_lists,1
+9968932,2025,Hull 2544,BW,ig24,72,ig26,2026,,,,,,,,,,,,,6,BW NIVALIS,https://www.vesselfinder.com/vessels/details/9968932,2026,build_year_only,0
+9968944,2025,Hull 2545,BW,ig24,72,ig26,2026,,,,,,,,,,,,,7,BW BOREALIS,https://www.vesselfinder.com/vessels/details/9968944,2026,build_year_only,0
+9970662,2025,Dalian No 1 G175K-2,China Merchants Energy Shipping,ig24,72,ig26,2026,,,,,,,,,2026-01-28,https://static.cninfo.com.cn/finalpage/2026-01-30/1224955451.PDF,CMES 2026[008] p. 1 opening two paragraphs,ed68e50a5c9db3b129c081e936607947038360fc8fb1466c2a36c7ebfb7b31da,12,SEA NAVIGATOR,https://www.vesselfinder.com/vessels/details/9970662,2026,issuer_receipt,1
+9989118,2025,Dalian No 1 G175K-3,China Merchants Energy Shipping,ig24,72,ig26,2026,,,,,,,,,2026-06-30,cmrec,CMES 2026[042] opening two paragraphs,e72150807d8b65208c85208897b273fcdaa3c64588cc075bd156807419731064,13,SEA CREATION,https://www.vesselfinder.com/vessels/details/9989118,2026,issuer_receipt,1
+9967342,2025,Clean Srocco,Dynagas,ig24,72,ig26,2026,,,,,,,,,,,,,19,CLEAN SIROCCO,https://www.vesselfinder.com/vessels/details/9967342,2026,build_year_only,0
+9977294,2025,Hull 2643,JP Morgan,ig24,73,ig26,2026,,,,,,,,,,,,,41,DANA,https://www.vesselfinder.com/vessels/details/9977294,2026,build_year_only,0
+9977309,2025,Hull 2644,JP Morgan,ig24,73,ig26,2026,,,,,,,,,,,,,42,AL NA'AMAH,https://www.vesselfinder.com/vessels/details/9977309,2026,build_year_only,0
+9977311,2025,Hull 2645,JP Morgan,ig24,73,ig26,2026,,,,,,,,,,,,,43,UMM AL ZUBAR,https://www.vesselfinder.com/vessels/details/9977311,2026,build_year_only,0
+9997701,2025,Hull H1894A,"K Line, China Merchants Energy Shipping, CMC",ig24,73,ig26,2026,,,,,,,,,,,,,46,PUTERI JOHOR,https://www.vesselfinder.com/vessels/details/9997701,2026,build_year_only,0
+9997672,2025,Hull H1895A,"K Line, China Merchants Energy Shipping, CMC",ig24,73,ig26,2026,,,,,,,,,,,,,47,PUTERI KEDAH,https://www.vesselfinder.com/vessels/details/9997672,2026,build_year_only,0
+9997684,2025,Hull H1896A,"K Line, China Merchants Energy Shipping, CMC",ig24,73,ig26,2027,,,,,,,,,,,,,48,PUTERI KELANTAN,https://www.vesselfinder.com/vessels/details/9997684,2026,build_year_only,0
+9981398,2025,Hull 3384,Knutsen OAS,ig24,73,ig26,2026,,,,,,,,,,,,,60,AL FATH,https://www.vesselfinder.com/vessels/details/9981398,2026,build_year_only,0
+9961403,2025,Hull 2538,Maran Gas Maritime,ig24,73,ig26,2026,,,,,,,,,,,,,65,DANUTA SIEDZIKOWNA-INKA,https://www.vesselfinder.com/vessels/details/9961403,2026,build_year_only,0
+9963815,2025,Hull 2539,Maran Gas Maritime,ig24,73,ig26,2026,,,,,,,,,,,,,66,ROTMISTRZ WITOLD PILECKI,https://www.vesselfinder.com/vessels/details/9963815,2026,build_year_only,0
+9963827,2025,Hull 2540,Maran Gas Maritime,ig24,73,ig26,2026,,,,,,,,,,,,,67,MARAN GAS ANTIPAROS,https://www.vesselfinder.com/vessels/details/9963827,2026,build_year_only,0
+9970686,2025,Hull 2551,MOL,ig24,73,ig26,2026,,,,,,,,,,,,,71,HARMONIC BREEZE,https://www.vesselfinder.com/vessels/details/9970686,2026,build_year_only,0
+1023906,2025,Hull 8238,NYK Line,ig24,73,ig26,2027,,,,,,,,,,,,,77,GRACE GERBERA,,,no_dated_match,0
+1023918,2025,Hull 8239,NYK Line,ig24,73,ig26,2027,,,,,,,,,,,,,78,FERDY VANGUARD,,,no_dated_match,0
+9918810,2025,Hull 050,Smart LNG,ig24,73,ig26,2026,,,,,,,,,,,,,83,,,,no_dated_match,0
+9918846,2025,Hull 053,Smart LNG,ig24,73,ig26,2027,,,,,,,,,,,,,84,,,,no_dated_match,0
+9918858,2025,Hull 054,Smart LNG,ig24,73,ig26,2027,,,,,,,,,,,,,85,ZVEZDA 054,,,no_dated_match,0
+9918860,2025,Hull 055,Smart LNG,ig24,73,ig26,2027,,,,,,,,,,,,,86,ZVEZDA 055,,,no_dated_match,0
