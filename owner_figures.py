@@ -122,7 +122,7 @@ def fig2():
         f.text(.872,.073+.177*(y+.5)/2,f'{s[key]:.3f} mo',va='center',weight='bold',size=7.5)
     export(f,2)
 
-def fig3():
+def fig4():
     f=canvas(93)
     z=R('robust8_events')
     for i,(cohort,scope,desc) in enumerate([('panel','all','Main sample'),('panel','exclusions','Joint exclusion'),('earlier','all','Earlier IGU'),('trade','all','Trade register')]):
@@ -144,5 +144,32 @@ def fig3():
         f.text(x+.033,.068,lab,va='center',size=7.3)
     f.add_artist(Rectangle((.613,.05),.038,.036,transform=f.transFigure,color=sky,lw=0))
     f.text(.664,.068,'Central 95% reference range',va='center',size=7.3)
+    export(f,4)
+def fig3():
+    f=canvas(94)
+    label(f,.015,.944,'a','Cover saved on two commitments')
+    label(f,.535,.944,'b','Gap between the first two arrivals')
+    a=f.add_axes([.092,.235,.355,.60])
+    b=f.add_axes([.61,.235,.357,.60])
+    v=R('exercise9_summary').query("sample=='panel3' and q==2").sort_values('h')
+    u=R('exercise9_groups').query("cohort=='panel' and n>=3 and q==2 and cost==0")
+    assert len(u)==37 and len(v)==7
+    a.fill_between(v.h,v.joint,v.standalone,color='#DFEBEF',zorder=1)
+    for k,color,marker,ls in [('standalone',rust,'s','--'),('joint',blue,'o','-')]:
+        a.plot(v.h,v[k],marker=marker,ms=4.8,mec='white',mew=.55,color=color,lw=1.35,ls=ls,zorder=3)
+    a.set_xlim(-.18,6.18);a.set_ylim(0,8.35);a.set_xticks(range(7));a.set_yticks(range(0,9,2))
+    a.set_xlabel('Cost per change (months of cover)',labelpad=5)
+    a.set_ylabel('Mean net saving (ship months)',labelpad=6)
+    b.set_xlabel('Months between handovers',labelpad=5);b.set_ylabel('Programmes',labelpad=6)
+    b.set_xticks(range(0,13,2));b.set_yticks(range(0,13,3))
+    b.set_xlim(-.7,12.7);b.set_ylim(0,12.4)
+    freq=u.excess.round().astype(int).value_counts().sort_index()
+    b.bar(freq.index,freq,width=.73,color=blue,zorder=3)
+    for ax in (a,b):
+        ax.set_axisbelow(True);ax.grid(axis='y',color=light,lw=.48,linestyle='-')
+    for x,col,mark,ls,lab in [(.082,rust,'s','--','Separate'),(.267,blue,'o','-','Joint')]:
+        f.add_artist(plt.Line2D([x-.02,x,x+.02],[.046]*3,transform=f.transFigure,marker=mark,markevery=[1],ms=4.2,ls=ls,color=col))
+        f.text(x+.032,.046,lab,va='center',size=7.4)
+    f.text(.606,.046,'37 programmes   ·   140 vessels',va='center',size=7.4,color=grey)
     export(f,3)
-if __name__=='__main__':fig1();fig2();fig3()
+if __name__=='__main__':fig1();fig2();fig3();fig4()
