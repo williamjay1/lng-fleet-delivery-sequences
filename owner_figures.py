@@ -144,7 +144,7 @@ def fig4():
         f.text(x+.033,.068,lab,va='center',size=7.3)
     f.add_artist(Rectangle((.613,.05),.038,.036,transform=f.transFigure,color=sky,lw=0))
     f.text(.664,.068,'Central 95% reference range',va='center',size=7.3)
-    export(f,4)
+    export(f,5)
 def fig3():
     f=canvas(94)
     label(f,.015,.944,'a','Cover saved on two commitments')
@@ -172,4 +172,49 @@ def fig3():
         f.text(x+.032,.046,lab,va='center',size=7.4)
     f.text(.606,.046,'37 programmes   ·   140 vessels',va='center',size=7.4,color=grey)
     export(f,3)
-if __name__=='__main__':fig1();fig2();fig3();fig4()
+def fig_access():
+    f=canvas(102)
+    label(f,.018,.944,'a','Gain from opening the customer pool')
+    label(f,.536,.944,'b','Two Cheniere commitments')
+    ax=f.add_axes([.174,.236,.290,.570])
+    data=R('access10_summary').query("source=='issuer'")
+    names=[('NYK',2018),('GasLog',2020),('Knutsen',2023),('Capital',2021),('Capital',2024)]
+    ls=[]
+    for i,(name,year) in enumerate(names):
+        y=len(names)-1-i
+        z=data[(data.issuer==name)&(data.target==year)].set_index('rule')
+        a=z.loc['all','gain'];b=z.loc['at_least','gain'];c=z.loc['equal','gain']
+        ax.plot([c,a],[y]*2,c=light,lw=2.2,zorder=1)
+        for t,off,col,m in [(a,.17,grey,'s'),(b,0,blue,'o'),(c,-.17,rust,'^')]:
+            ax.plot(t,y+off,marker=m,linestyle='None',color=col,ms=4.0)
+        ls.append(name+' '+str(year))
+    ax.set_xticks(range(0,11,2));ax.set_xlim(-.48,10.48);ax.set_ylim(-.48,4.48)
+    ax.set_yticks(range(5),ls[::-1]);ax.tick_params(axis='y',length=0,pad=5)
+    ax.set_axisbelow(True);ax.grid(axis='x',lw=.48,color=light)
+    ax.set_xlabel('Mean gain (ship months)',labelpad=5)
+    ax.spines.left.set_visible(False)
+    for x,col,mark,lab in [(.031,grey,'s','Any size'),(.166,blue,'o','At least as large'),(.367,rust,'^','Equal size')]:
+        f.add_artist(plt.Line2D([x],[.055],transform=f.transFigure,marker=mark,ms=4.2,ls='None',color=col))
+        f.text(x+.016,.055,lab,va='center',size=7.1)
+    d=R('day_checks')
+    rec=d.query('year==2021 and joint_only==1').iloc[0]
+    assert rec.first==9884021 and rec.second==9862918
+    q=d.query('year==2021 and first==9862920').iloc[0]
+    assert (pd.Timestamp(rec.first_date)-pd.Timestamp(q.first_date)).days==rec.joint_days
+    f.text(.548,.820,'Capital Gas, 2021',size=8.1,weight='bold')
+    f.text(.548,.751,'All four vessels had 174,000 m³ of capacity.',size=7.4)
+    for y,imo,name,client in [(.624,9862918,'Aristarchos','Cheniere'),(.518,9862920,'Attalos','BP'),(.412,9879698,'Adamastos','Engie'),(.306,9884021,'Asklipios','Cheniere')]:
+        times=d[(d['first']==imo)|(d['second']==imo)]
+        x=times.iloc[0];date=pd.Timestamp(x.first_date if x['first']==imo else x.second_date)
+        c=blue if client=='Cheniere' else rust if client=='BP' else grey
+        f.add_artist(plt.Line2D([.552,.965],[y+.051]*2,transform=f.transFigure,color=light,lw=.6))
+        f.text(.554,y,date.strftime('%d %b'),va='center',size=7.6,weight='bold',color=c)
+        f.text(.674,y,name,va='center',size=7.6)
+        f.text(.958,y,client,va='center',ha='right',size=7.6,color=c)
+    f.add_artist(plt.Line2D([.552,.965],[.250]*2,transform=f.transFigure,color=light,lw=.6))
+    for x,num,txt in [(.555,rec.separate_days,'Separate'),(.773,rec.joint_days,'Joint')]:
+        f.text(x,.144,str(num)+' days',va='center',weight='bold',color=ink,size=10.4)
+        f.text(x,.061,txt,va='center',size=7.4,color=grey)
+    export(f,4)
+if __name__=='__main__':fig1();fig2();fig3();fig_access();fig4()
+

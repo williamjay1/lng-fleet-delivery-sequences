@@ -34,12 +34,12 @@ if __name__=='__main__':
         h,k=s.split('  ',1)
         assert sha(here/k)==h,k
     audit()
-    outputs='owner_tests owner_checks owner_groups owner_fixed owner_folds owner_predictions owner_scores owner_bounds owner_late receipt_check receipt_bounds gtt_tests gtt_bounds gtt_scores horizon waiting_pairs completions_2025 score_bounds_groups score_bounds followup project_tests duration_groups duration_tests duration_curve history_flow historical history_tests history_predictions history_duration history_groups sensitivity influence sequence_groups sequence_tests robust8_groups robust8_summary robust8_uncertainty robust8_events nomination8_order nomination8_checks nomination8_groups transfer8_forecasts transfer8_source exercise9_groups exercise9_summary exercise9_sensitivity exercise9_dates customers9_draws customers9_starts customers9_schedule customers9_groups customers9_summary'.split()
+    outputs='owner_tests owner_checks owner_groups owner_fixed owner_folds owner_predictions owner_scores owner_bounds owner_late receipt_check receipt_bounds gtt_tests gtt_bounds gtt_scores horizon waiting_pairs completions_2025 score_bounds_groups score_bounds followup project_tests duration_groups duration_tests duration_curve history_flow historical history_tests history_predictions history_duration history_groups sensitivity influence sequence_groups sequence_tests robust8_groups robust8_summary robust8_uncertainty robust8_events nomination8_order nomination8_checks nomination8_groups transfer8_forecasts transfer8_source exercise9_groups exercise9_summary exercise9_sensitivity exercise9_dates customers9_draws customers9_starts customers9_schedule customers9_groups customers9_summary access10_draws access10_summary day_checks account_checks date_conflict'.split()
     with tempfile.TemporaryDirectory() as work:
         root=Path(work)
         for f in here.iterdir():
             if f.suffix in ('.csv','.py') and f.name not in [s+'.csv' for s in outputs]:shutil.copyfile(f,root/f.name)
-        for name in 'owner_archive vintage_test owner_late owner_tests owner_fixed owner_bounds receipt_check gtt gtt_early gtt_results ice_check success_check exposure history checks sequence robust8 nomination8 transfer8 exercise9 customers9 owner_figures'.split():
+        for name in 'owner_archive vintage_test owner_late owner_tests owner_fixed owner_bounds receipt_check gtt gtt_early gtt_results ice_check success_check exposure history checks sequence robust8 nomination8 transfer8 exercise9 customers9 access10 transactions10 dates10 owner_figures'.split():
             if name=='gtt_results':
                 subprocess.run([sys.executable,'-B','owner_predict.py'],cwd=root,check=True)
             print('Running',name,flush=True)
@@ -51,7 +51,7 @@ if __name__=='__main__':
                 pd.testing.assert_frame_equal(pd.read_csv(a),pd.read_csv(b),check_exact=False,atol=2e-8,rtol=2e-8)
             print('Output OK',a.name,sha(a)==sha(b))
         import pymupdf as fitz
-        for i in [1,2,3,4]:
+        for i in [1,2,3,4,5]:
             name='Figure_'+str(i)+'.pdf'
             with fitz.open(root/name) as a,fitz.open(here/name) as b:
                 print(name,'same rendering',a[0].get_pixmap().samples==b[0].get_pixmap().samples)

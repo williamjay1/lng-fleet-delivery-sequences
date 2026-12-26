@@ -99,6 +99,7 @@ def run():
              'issuer_only':early[early.trade_press==0],
              'strict':early[(early.bareboat+early.storage+early.trade_press)==0],
              'strict_other':early[(early.bareboat+early.storage+early.trade_press==0)&(early.issuer!='GasLog')],
+             'issuer_direct':early[(early.bareboat+early.storage+early.trade_press==0)&~((early.issuer=='NYK')&(early.target==2018))&~((early.issuer=='Knutsen')&(early.target==2023))],
              'late_trim':panel[(panel.prior==0)&~((panel.issuer=='Knutsen')&(panel.target==2024))],
              'late':panel[panel.prior==0],'combined':panel[panel.complete==1],
              'archive':f[f.cohort=='trade'],'later':f[f.cohort=='plan']}
