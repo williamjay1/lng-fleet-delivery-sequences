@@ -1,0 +1,803 @@
+sample,target,builder,site,m3,prefix,suffix,imo1,imo2,same,number_gap,number_band,roster_gap,known,month1,month2,spacing
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9750701,9750713,1,1,1,1,1,1,8,7
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9750701,9750658,0,2,2,2,1,1,10,9
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9750701,9768382,0,3,4,3,1,1,11,10
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9750701,9768394,0,4,4,4,1,1,12,11
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9750701,9768526,0,5,8,5,1,1,13,12
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9750701,9750660,1,8,8,6,1,1,18,17
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9750713,9750658,0,1,1,1,1,8,10,2
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9750713,9768382,0,2,2,2,1,8,11,3
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9750713,9768394,0,3,4,3,1,8,12,4
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9750713,9768526,0,4,4,4,1,8,13,5
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9750713,9750660,1,7,8,5,1,8,18,10
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9750658,9768382,0,1,1,1,1,10,11,1
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9750658,9768394,0,2,2,2,1,10,12,2
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9750658,9768526,0,3,4,3,1,10,13,3
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9750658,9750660,0,6,8,4,1,10,18,8
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9768382,9768394,1,1,1,1,1,11,12,1
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9768382,9768526,1,2,2,2,1,11,13,2
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9768382,9750660,0,5,8,3,1,11,18,7
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9768394,9768526,1,1,1,1,1,12,13,1
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9768394,9750660,0,4,4,2,1,12,18,6
+panel,2018,Hanwha,pooled,172000,DAEWOO ,,9768526,9750660,0,3,4,1,1,13,18,5
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9770933,9770945,1,1,1,1,1,5,7,2
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9770933,9767950,0,4,4,2,1,5,7,2
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9770933,9767962,0,5,8,3,1,5,14,9
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9770933,9771080,1,7,8,5,1,5,8,3
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9770933,9785158,0,10,16,7,1,5,10,5
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9770933,9792591,0,34,64,8,1,5,15,10
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9770945,9767950,0,3,4,1,1,7,7,0
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9770945,9767962,0,4,4,2,1,7,14,7
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9770945,9771080,1,6,8,4,1,7,8,1
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9770945,9785158,0,9,16,6,1,7,10,3
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9770945,9792591,0,33,64,7,1,7,15,8
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9767950,9767962,0,1,1,1,1,7,14,7
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9767950,9771080,0,3,4,3,1,7,8,1
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9767950,9785158,0,6,8,5,1,7,10,3
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9767950,9792591,0,30,32,6,1,7,15,8
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9767962,9771080,0,2,2,2,1,14,8,6
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9767962,9785158,0,5,8,4,1,14,10,4
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9767962,9792591,0,29,32,5,1,14,15,1
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9771080,9785158,0,3,4,2,1,8,10,2
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9771080,9792591,0,27,32,3,1,8,15,7
+panel,2018,Hanwha,pooled,173400,DAEWOO ,,9785158,9792591,0,24,32,1,1,10,15,5
+panel,2018,Hanwha,pooled,174000,DAEWOO ,,9766530,9766542,1,1,1,1,1,5,10,5
+panel,2018,Hanwha,pooled,174000,DAEWOO ,,9766530,9766554,1,2,2,2,1,5,12,7
+panel,2018,Hanwha,pooled,174000,DAEWOO ,,9766530,9766566,1,3,4,3,1,5,13,8
+panel,2018,Hanwha,pooled,174000,DAEWOO ,,9766530,9766889,0,19,32,8,1,5,1,4
+panel,2018,Hanwha,pooled,174000,DAEWOO ,,9766542,9766554,1,1,1,1,1,10,12,2
+panel,2018,Hanwha,pooled,174000,DAEWOO ,,9766542,9766566,1,2,2,2,1,10,13,3
+panel,2018,Hanwha,pooled,174000,DAEWOO ,,9766542,9766889,0,18,32,7,1,10,1,9
+panel,2018,Hanwha,pooled,174000,DAEWOO ,,9766554,9766566,1,1,1,1,1,12,13,1
+panel,2018,Hanwha,pooled,174000,DAEWOO ,,9766554,9766889,0,17,32,6,1,12,1,11
+panel,2018,Hanwha,pooled,174000,DAEWOO ,,9766566,9766889,0,16,16,5,1,13,1,12
+panel,2018,Hudong,pooled,174000,HUDONG- ZHONGHUA H,A,9750232,9750244,1,1,1,1,1,1,7,6
+panel,2018,Mitsubishi,pooled,165000,MITSUBISHI NAGASAKI ,,9779226,9779238,1,1,1,1,1,6,8,2
+panel,2018,Mitsubishi,pooled,177000,MITSUBISHI NAGASAKI ,,9770438,9770440,0,1,1,1,1,15,18,3
+panel,2018,Mitsubishi,pooled,180000,MITSUBISHI NAGASAKI ,,9774628,9796781,1,3,4,3,1,11,14,3
+panel,2018,Mitsubishi,pooled,180000,MITSUBISHI NAGASAKI ,,9774628,9796793,0,4,4,4,1,11,18,7
+panel,2018,Mitsubishi,pooled,180000,MITSUBISHI NAGASAKI ,,9796781,9796793,0,1,1,1,1,14,18,4
+panel,2018,Samsung,pooled,174000,SAMSUNG ,,9709025,9709037,1,1,1,1,1,6,7,1
+panel,2018,Samsung,pooled,174000,SAMSUNG ,,9709025,9744013,0,23,32,2,1,6,3,3
+panel,2018,Samsung,pooled,174000,SAMSUNG ,,9709025,9760768,0,41,64,3,1,6,4,2
+panel,2018,Samsung,pooled,174000,SAMSUNG ,,9709025,9760770,0,42,64,4,1,6,11,5
+panel,2018,Samsung,pooled,174000,SAMSUNG ,,9709025,9760782,0,43,64,5,1,6,13,7
+panel,2018,Samsung,pooled,174000,SAMSUNG ,,9709037,9744013,0,22,32,1,1,7,3,4
+panel,2018,Samsung,pooled,174000,SAMSUNG ,,9709037,9760768,0,40,64,2,1,7,4,3
+panel,2018,Samsung,pooled,174000,SAMSUNG ,,9709037,9760770,0,41,64,3,1,7,11,4
+panel,2018,Samsung,pooled,174000,SAMSUNG ,,9709037,9760782,0,42,64,4,1,7,13,6
+panel,2018,Samsung,pooled,174000,SAMSUNG ,,9744013,9760768,0,18,32,1,1,3,4,1
+panel,2018,Samsung,pooled,174000,SAMSUNG ,,9744013,9760770,0,19,32,2,1,3,11,8
+panel,2018,Samsung,pooled,174000,SAMSUNG ,,9744013,9760782,0,20,32,3,1,3,13,10
+panel,2018,Samsung,pooled,174000,SAMSUNG ,,9760768,9760770,1,1,1,1,1,4,11,7
+panel,2018,Samsung,pooled,174000,SAMSUNG ,,9760768,9760782,1,2,2,2,1,4,13,9
+panel,2018,Samsung,pooled,174000,SAMSUNG ,,9760770,9760782,1,1,1,1,1,11,13,2
+panel,2019,Hanwha,pooled,170000,DAEWOO ,,9810367,9810379,0,1,1,1,1,9,11,2
+panel,2019,Hanwha,pooled,174000,DAEWOO ,,9766578,9766580,1,1,1,1,1,3,4,1
+panel,2019,Hyundai,pooled,180000,HYUNDAI ULSAN ,,9831220,9825568,1,1,1,1,1,7,9,2
+panel,2019,Hyundai,pooled,180000,HYUNDAI ULSAN ,,9831220,9837066,0,30,32,2,1,7,18,11
+panel,2019,Hyundai,pooled,180000,HYUNDAI ULSAN ,,9825568,9837066,0,29,32,1,1,9,18,9
+panel,2020,Hanwha,pooled,169540,DAEWOO ,,9844863,9845013,1,9,16,2,1,5,5,0
+panel,2020,Hanwha,pooled,169540,DAEWOO ,,9844863,9859753,1,17,32,5,1,5,10,5
+panel,2020,Hanwha,pooled,169540,DAEWOO ,,9845013,9859753,1,8,8,3,1,5,10,5
+panel,2020,Hanwha,pooled,170000,DAEWOO ,,9854612,9854624,1,1,1,1,1,9,13,4
+panel,2020,Hudong,pooled,174000,HUDONG- ZHONGHUA H,A,9834301,9834313,1,1,1,1,1,1,7,6
+panel,2020,Hyundai,pooled,170520,HYUNDAI ULSAN ,,9845764,9845776,1,1,1,1,1,2,4,2
+panel,2020,Hyundai,pooled,170520,HYUNDAI ULSAN ,,9845764,9845788,1,2,2,2,1,2,5,3
+panel,2020,Hyundai,pooled,170520,HYUNDAI ULSAN ,,9845764,9864667,1,17,32,3,1,2,10,8
+panel,2020,Hyundai,pooled,170520,HYUNDAI ULSAN ,,9845776,9845788,1,1,1,1,1,4,5,1
+panel,2020,Hyundai,pooled,170520,HYUNDAI ULSAN ,,9845776,9864667,1,16,16,2,1,4,10,6
+panel,2020,Hyundai,pooled,170520,HYUNDAI ULSAN ,,9845788,9864667,1,15,16,1,1,5,10,5
+panel,2020,Hyundai,pooled,174000,HYUNDAI SAMHO ,,9864746,9862487,0,22,32,1,1,9,11,2
+panel,2020,Hyundai,pooled,174000,HYUNDAI ULSAN ,,9861031,9862891,0,9,16,1,1,9,11,2
+panel,2020,Hyundai,pooled,174000,HYUNDAI ULSAN ,,9861031,9862906,0,10,16,2,1,9,13,4
+panel,2020,Hyundai,pooled,174000,HYUNDAI ULSAN ,,9862891,9862906,1,1,1,1,1,11,13,2
+panel,2020,Samsung,pooled,152880,SAMSUNG ,,9855812,9862346,0,13,16,2,1,7,7,0
+panel,2020,Samsung,pooled,152880,SAMSUNG ,,9855812,9863182,0,14,16,3,1,7,12,5
+panel,2020,Samsung,pooled,152880,SAMSUNG ,,9862346,9863182,1,1,1,1,1,7,12,5
+panel,2020,Samsung,pooled,174000,SAMSUNG ,,9864916,9864928,1,1,1,1,1,11,13,2
+panel,2020,Samsung,pooled,180000,SAMSUNG ,,9853137,9864784,0,23,32,3,1,5,10,5
+panel,2020,Samsung,pooled,180000,SAMSUNG ,,9853137,9864796,0,24,32,4,1,5,13,8
+panel,2020,Samsung,pooled,180000,SAMSUNG ,,9864784,9864796,1,1,1,1,1,10,13,3
+panel,2021,Hanwha,pooled,173400,Daewoo ,,9854363,9854375,1,1,1,1,1,1,6,5
+panel,2021,Hanwha,pooled,173400,Daewoo ,,9854363,9859739,0,4,4,2,1,1,5,4
+panel,2021,Hanwha,pooled,173400,Daewoo ,,9854363,9859741,0,6,8,3,1,1,1,0
+panel,2021,Hanwha,pooled,173400,Daewoo ,,9854363,9881201,0,19,32,7,1,1,6,5
+panel,2021,Hanwha,pooled,173400,Daewoo ,,9854375,9859739,0,3,4,1,1,6,5,1
+panel,2021,Hanwha,pooled,173400,Daewoo ,,9854375,9859741,0,5,8,2,1,6,1,5
+panel,2021,Hanwha,pooled,173400,Daewoo ,,9854375,9881201,0,18,32,6,1,6,6,0
+panel,2021,Hanwha,pooled,173400,Daewoo ,,9859739,9859741,0,2,2,1,1,5,1,4
+panel,2021,Hanwha,pooled,173400,Daewoo ,,9859739,9881201,1,15,16,5,1,5,6,1
+panel,2021,Hanwha,pooled,173400,Daewoo ,,9859741,9881201,0,13,16,4,1,1,6,5
+panel,2021,Hanwha,pooled,174000,Daewoo ,,9873840,9873852,1,1,1,1,1,3,5,2
+panel,2021,Hudong,pooled,174300,Hudong Zhonghua H,A,9861809,9861811,1,1,1,1,1,7,11,4
+panel,2021,Hyundai,pooled,173400,Hyundai Samho ,,9872987,9872999,1,1,1,1,1,3,9,6
+panel,2021,Hyundai,pooled,174000,Hyundai Samho ,,9870525,9874454,0,22,32,1,1,1,7,6
+panel,2021,Hyundai,pooled,174000,Hyundai Samho ,,9870525,9874466,0,23,32,2,1,1,7,6
+panel,2021,Hyundai,pooled,174000,Hyundai Samho ,,9874454,9874466,1,1,1,1,1,7,7,0
+panel,2021,Hyundai,pooled,174000,Hyundai Ulsan ,,9872901,9872949,1,73,128,1,1,5,3,2
+panel,2021,Samsung,pooled,174000,Samsung ,,9869942,9874480,0,2,2,1,1,2,10,8
+panel,2021,Samsung,pooled,174000,Samsung ,,9869942,9874492,0,3,4,2,1,2,12,10
+panel,2021,Samsung,pooled,174000,Samsung ,,9869942,9875800,0,4,4,3,1,2,3,1
+panel,2021,Samsung,pooled,174000,Samsung ,,9869942,9876660,0,7,8,4,1,2,6,4
+panel,2021,Samsung,pooled,174000,Samsung ,,9869942,9876737,0,8,8,5,1,2,8,6
+panel,2021,Samsung,pooled,174000,Samsung ,,9874480,9874492,1,1,1,1,1,10,12,2
+panel,2021,Samsung,pooled,174000,Samsung ,,9874480,9875800,0,2,2,2,1,10,3,7
+panel,2021,Samsung,pooled,174000,Samsung ,,9874480,9876660,0,5,8,3,1,10,6,4
+panel,2021,Samsung,pooled,174000,Samsung ,,9874480,9876737,0,6,8,4,1,10,8,2
+panel,2021,Samsung,pooled,174000,Samsung ,,9874492,9875800,0,1,1,1,1,12,3,9
+panel,2021,Samsung,pooled,174000,Samsung ,,9874492,9876660,0,4,4,2,1,12,6,6
+panel,2021,Samsung,pooled,174000,Samsung ,,9874492,9876737,0,5,8,3,1,12,8,4
+panel,2021,Samsung,pooled,174000,Samsung ,,9875800,9876660,0,3,4,1,1,3,6,3
+panel,2021,Samsung,pooled,174000,Samsung ,,9875800,9876737,0,4,4,2,1,3,8,5
+panel,2021,Samsung,pooled,174000,Samsung ,,9876660,9876737,1,1,1,1,1,6,8,2
+panel,2022,Hanwha,pooled,173400,Daewoo ,,9883742,9887217,1,2,2,1,1,0,0,0
+panel,2022,Hanwha,pooled,173400,Daewoo ,,9883742,9901350,1,4,4,2,1,0,3,3
+panel,2022,Hanwha,pooled,173400,Daewoo ,,9883742,9896921,0,5,8,3,1,0,8,8
+panel,2022,Hanwha,pooled,173400,Daewoo ,,9883742,9896933,0,6,8,4,1,0,9,9
+panel,2022,Hanwha,pooled,173400,Daewoo ,,9887217,9901350,1,2,2,1,1,0,3,3
+panel,2022,Hanwha,pooled,173400,Daewoo ,,9887217,9896921,0,3,4,2,1,0,8,8
+panel,2022,Hanwha,pooled,173400,Daewoo ,,9887217,9896933,0,4,4,3,1,0,9,9
+panel,2022,Hanwha,pooled,173400,Daewoo ,,9901350,9896921,0,1,1,1,1,3,8,5
+panel,2022,Hanwha,pooled,173400,Daewoo ,,9901350,9896933,0,2,2,2,1,3,9,6
+panel,2022,Hanwha,pooled,173400,Daewoo ,,9896921,9896933,1,1,1,1,1,8,9,1
+panel,2022,Hudong,pooled,174000,Hudong- Zhonghua H,A,9878888,9892121,0,1,1,1,1,0,18,18
+panel,2022,Hudong,pooled,174000,Hudong- Zhonghua H,A,9878888,9892133,0,2,2,2,1,0,18,18
+panel,2022,Hudong,pooled,174000,Hudong- Zhonghua H,A,9892121,9892133,1,1,1,1,1,18,18,0
+panel,2022,Hyundai,pooled,174000,Hyundai Samho ,,9902756,9904170,0,65,128,1,1,6,6,0
+panel,2022,Hyundai,pooled,174000,Hyundai Samho ,,9902756,9904194,0,67,128,2,1,6,9,3
+panel,2022,Hyundai,pooled,174000,Hyundai Samho ,,9902756,9904209,0,68,128,3,1,6,10,4
+panel,2022,Hyundai,pooled,174000,Hyundai Samho ,,9904170,9904194,1,2,2,1,1,6,9,3
+panel,2022,Hyundai,pooled,174000,Hyundai Samho ,,9904170,9904209,1,3,4,2,1,6,10,4
+panel,2022,Hyundai,pooled,174000,Hyundai Samho ,,9904194,9904209,1,1,1,1,1,9,10,1
+panel,2022,Hyundai,pooled,174000,Hyundai Ulsan ,,9902902,9902914,1,1,1,1,1,8,9,1
+panel,2022,Hyundai,pooled,174000,Hyundai Ulsan ,,9902902,9902926,1,2,2,2,1,8,11,3
+panel,2022,Hyundai,pooled,174000,Hyundai Ulsan ,,9902902,9902938,1,3,4,3,1,8,13,5
+panel,2022,Hyundai,pooled,174000,Hyundai Ulsan ,,9902914,9902926,1,1,1,1,1,9,11,2
+panel,2022,Hyundai,pooled,174000,Hyundai Ulsan ,,9902914,9902938,1,2,2,2,1,9,13,4
+panel,2022,Hyundai,pooled,174000,Hyundai Ulsan ,,9902926,9902938,1,1,1,1,1,11,13,2
+panel,2022,Hyundai,pooled,200000,Hyundai Ulsan ,,9886732,9886744,1,1,1,1,1,5,7,2
+panel,2022,Samsung,pooled,174000,Samsung ,,9903437,9903449,1,1,1,1,0,18,18,0
+panel,2022,Samsung,pooled,174000,Samsung ,,9903437,9903451,1,2,2,2,0,18,18,0
+panel,2022,Samsung,pooled,174000,Samsung ,,9903437,9888766,0,3,4,3,0,18,4,14
+panel,2022,Samsung,pooled,174000,Samsung ,,9903437,9885855,0,16,16,4,0,18,10,8
+panel,2022,Samsung,pooled,174000,Samsung ,,9903437,9889904,0,20,32,5,0,18,1,17
+panel,2022,Samsung,pooled,174000,Samsung ,,9903437,9889916,0,21,32,6,0,18,6,12
+panel,2022,Samsung,pooled,174000,Samsung ,,9903437,9896452,0,49,64,7,0,18,13,5
+panel,2022,Samsung,pooled,174000,Samsung ,,9903449,9903451,1,1,1,1,0,18,18,0
+panel,2022,Samsung,pooled,174000,Samsung ,,9903449,9888766,0,2,2,2,0,18,4,14
+panel,2022,Samsung,pooled,174000,Samsung ,,9903449,9885855,0,15,16,3,0,18,10,8
+panel,2022,Samsung,pooled,174000,Samsung ,,9903449,9889904,0,19,32,4,0,18,1,17
+panel,2022,Samsung,pooled,174000,Samsung ,,9903449,9889916,0,20,32,5,0,18,6,12
+panel,2022,Samsung,pooled,174000,Samsung ,,9903449,9896452,0,48,64,6,0,18,13,5
+panel,2022,Samsung,pooled,174000,Samsung ,,9903451,9888766,0,1,1,1,0,18,4,14
+panel,2022,Samsung,pooled,174000,Samsung ,,9903451,9885855,0,14,16,2,0,18,10,8
+panel,2022,Samsung,pooled,174000,Samsung ,,9903451,9889904,0,18,32,3,0,18,1,17
+panel,2022,Samsung,pooled,174000,Samsung ,,9903451,9889916,0,19,32,4,0,18,6,12
+panel,2022,Samsung,pooled,174000,Samsung ,,9903451,9896452,0,47,64,5,0,18,13,5
+panel,2022,Samsung,pooled,174000,Samsung ,,9888766,9885855,0,13,16,1,1,4,10,6
+panel,2022,Samsung,pooled,174000,Samsung ,,9888766,9889904,0,17,32,2,1,4,1,3
+panel,2022,Samsung,pooled,174000,Samsung ,,9888766,9889916,0,18,32,3,1,4,6,2
+panel,2022,Samsung,pooled,174000,Samsung ,,9888766,9896452,0,46,64,4,1,4,13,9
+panel,2022,Samsung,pooled,174000,Samsung ,,9885855,9889904,0,4,4,1,1,10,1,9
+panel,2022,Samsung,pooled,174000,Samsung ,,9885855,9889916,0,5,8,2,1,10,6,4
+panel,2022,Samsung,pooled,174000,Samsung ,,9885855,9896452,0,33,64,3,1,10,13,3
+panel,2022,Samsung,pooled,174000,Samsung ,,9889904,9889916,1,1,1,1,1,1,6,5
+panel,2022,Samsung,pooled,174000,Samsung ,,9889904,9896452,0,29,32,2,1,1,13,12
+panel,2022,Samsung,pooled,174000,Samsung ,,9889916,9896452,0,28,32,1,1,6,13,7
+panel,2023,Hyundai,pooled,200000,N/B Hyundai HI (Ulsan) Ulsan ,,9943475,9943487,1,1,1,1,1,9,11,2
+panel,2023,Samsung,pooled,172600,N/B Samsung HI / Zvezda Shipbuilding ,,9904675,9904687,1,1,1,1,0,18,18,0
+panel,2023,Samsung,pooled,172600,N/B Samsung HI / Zvezda Shipbuilding ,,9904675,9904699,1,2,2,2,0,18,18,0
+panel,2023,Samsung,pooled,172600,N/B Samsung HI / Zvezda Shipbuilding ,,9904675,9904704,1,3,4,3,0,18,18,0
+panel,2023,Samsung,pooled,172600,N/B Samsung HI / Zvezda Shipbuilding ,,9904687,9904699,1,1,1,1,0,18,18,0
+panel,2023,Samsung,pooled,172600,N/B Samsung HI / Zvezda Shipbuilding ,,9904687,9904704,1,2,2,2,0,18,18,0
+panel,2023,Samsung,pooled,172600,N/B Samsung HI / Zvezda Shipbuilding ,,9904699,9904704,1,1,1,1,0,18,18,0
+panel,2023,Samsung,pooled,174000,N/B Samsung HI Geoje ,,9896440,9924869,0,61,64,1,1,1,8,7
+panel,2024,Hanwha,pooled,174000,Hull ,,9958298,9958303,1,1,1,1,1,11,11,0
+panel,2024,Hanwha,pooled,174000,Hull ,,9958298,9956953,1,4,4,2,1,11,13,2
+panel,2024,Hanwha,pooled,174000,Hull ,,9958298,9958315,1,2,2,3,1,11,12,1
+panel,2024,Hanwha,pooled,174000,Hull ,,9958298,9962407,0,9,16,4,1,11,8,3
+panel,2024,Hanwha,pooled,174000,Hull ,,9958298,9962419,0,10,16,5,1,11,10,1
+panel,2024,Hanwha,pooled,174000,Hull ,,9958298,9947691,0,1,1,6,1,11,6,5
+panel,2024,Hanwha,pooled,174000,Hull ,,9958298,9976903,0,23,32,7,1,11,12,1
+panel,2024,Hanwha,pooled,174000,Hull ,,9958298,9963449,1,13,16,8,1,11,10,1
+panel,2024,Hanwha,pooled,174000,Hull ,,9958298,9976915,0,24,32,9,1,11,13,2
+panel,2024,Hanwha,pooled,174000,Hull ,,9958303,9956953,1,3,4,1,1,11,13,2
+panel,2024,Hanwha,pooled,174000,Hull ,,9958303,9958315,1,1,1,2,1,11,12,1
+panel,2024,Hanwha,pooled,174000,Hull ,,9958303,9962407,0,8,8,3,1,11,8,3
+panel,2024,Hanwha,pooled,174000,Hull ,,9958303,9962419,0,9,16,4,1,11,10,1
+panel,2024,Hanwha,pooled,174000,Hull ,,9958303,9947691,0,2,2,5,1,11,6,5
+panel,2024,Hanwha,pooled,174000,Hull ,,9958303,9976903,0,22,32,6,1,11,12,1
+panel,2024,Hanwha,pooled,174000,Hull ,,9958303,9963449,1,12,16,7,1,11,10,1
+panel,2024,Hanwha,pooled,174000,Hull ,,9958303,9976915,0,23,32,8,1,11,13,2
+panel,2024,Hanwha,pooled,174000,Hull ,,9956953,9958315,1,2,2,1,1,13,12,1
+panel,2024,Hanwha,pooled,174000,Hull ,,9956953,9962407,0,5,8,2,1,13,8,5
+panel,2024,Hanwha,pooled,174000,Hull ,,9956953,9962419,0,6,8,3,1,13,10,3
+panel,2024,Hanwha,pooled,174000,Hull ,,9956953,9947691,0,5,8,4,1,13,6,7
+panel,2024,Hanwha,pooled,174000,Hull ,,9956953,9976903,0,19,32,5,1,13,12,1
+panel,2024,Hanwha,pooled,174000,Hull ,,9956953,9963449,1,9,16,6,1,13,10,3
+panel,2024,Hanwha,pooled,174000,Hull ,,9956953,9976915,0,20,32,7,1,13,13,0
+panel,2024,Hanwha,pooled,174000,Hull ,,9958315,9962407,0,7,8,1,1,12,8,4
+panel,2024,Hanwha,pooled,174000,Hull ,,9958315,9962419,0,8,8,2,1,12,10,2
+panel,2024,Hanwha,pooled,174000,Hull ,,9958315,9947691,0,3,4,3,1,12,6,6
+panel,2024,Hanwha,pooled,174000,Hull ,,9958315,9976903,0,21,32,4,1,12,12,0
+panel,2024,Hanwha,pooled,174000,Hull ,,9958315,9963449,1,11,16,5,1,12,10,2
+panel,2024,Hanwha,pooled,174000,Hull ,,9958315,9976915,0,22,32,6,1,12,13,1
+panel,2024,Hanwha,pooled,174000,Hull ,,9962407,9962419,1,1,1,1,1,8,10,2
+panel,2024,Hanwha,pooled,174000,Hull ,,9962407,9947691,0,10,16,2,1,8,6,2
+panel,2024,Hanwha,pooled,174000,Hull ,,9962407,9976903,0,14,16,3,1,8,12,4
+panel,2024,Hanwha,pooled,174000,Hull ,,9962407,9963449,0,4,4,4,1,8,10,2
+panel,2024,Hanwha,pooled,174000,Hull ,,9962407,9976915,0,15,16,5,1,8,13,5
+panel,2024,Hanwha,pooled,174000,Hull ,,9962419,9947691,0,11,16,1,1,10,6,4
+panel,2024,Hanwha,pooled,174000,Hull ,,9962419,9976903,0,13,16,2,1,10,12,2
+panel,2024,Hanwha,pooled,174000,Hull ,,9962419,9963449,0,3,4,3,1,10,10,0
+panel,2024,Hanwha,pooled,174000,Hull ,,9962419,9976915,0,14,16,4,1,10,13,3
+panel,2024,Hanwha,pooled,174000,Hull ,,9947691,9976903,0,24,32,1,1,6,12,6
+panel,2024,Hanwha,pooled,174000,Hull ,,9947691,9963449,0,14,16,2,1,6,10,4
+panel,2024,Hanwha,pooled,174000,Hull ,,9947691,9976915,0,25,32,3,1,6,13,7
+panel,2024,Hanwha,pooled,174000,Hull ,,9976903,9963449,0,10,16,1,1,12,10,2
+panel,2024,Hanwha,pooled,174000,Hull ,,9976903,9976915,1,1,1,2,1,12,13,1
+panel,2024,Hanwha,pooled,174000,Hull ,,9963449,9976915,0,11,16,1,1,10,13,3
+panel,2024,Hudong,pooled,174000,Hull H,A,9953248,9953250,1,1,1,1,1,9,9,0
+panel,2024,Hudong,pooled,174199,Hull H,A,9958640,9958652,1,1,1,1,1,0,5,5
+panel,2024,Hyundai,pooled,174000,Hull ,,9946350,9948700,0,6,8,1,1,0,3,3
+panel,2024,Hyundai,pooled,174000,Hull ,,9946350,9964182,0,72,128,3,1,0,7,7
+panel,2024,Hyundai,pooled,174000,Hull ,,9946350,9937945,0,4807,8192,4,1,0,2,2
+panel,2024,Hyundai,pooled,174000,Hull ,,9946350,9926714,1,1,1,6,1,0,9,9
+panel,2024,Hyundai,pooled,174000,Hull ,,9946350,9926922,0,4878,8192,7,1,0,11,11
+panel,2024,Hyundai,pooled,174000,Hull ,,9946350,9926908,0,4880,8192,8,1,0,8,8
+panel,2024,Hyundai,pooled,174000,Hull ,,9946350,9926910,0,4879,8192,9,1,0,9,9
+panel,2024,Hyundai,pooled,174000,Hull ,,9946350,9937957,0,4806,8192,11,1,0,6,6
+panel,2024,Hyundai,pooled,174000,Hull ,,9946350,9937969,0,4805,8192,12,1,0,7,7
+panel,2024,Hyundai,pooled,174000,Hull ,,9946350,9947598,0,4804,8192,13,1,0,4,4
+panel,2024,Hyundai,pooled,174000,Hull ,,9946350,9947512,0,4876,8192,14,1,0,13,13
+panel,2024,Hyundai,pooled,174000,Hull ,,9946350,9947603,0,4803,8192,15,1,0,10,10
+panel,2024,Hyundai,pooled,174000,Hull ,,9946350,9946362,1,1,1,16,1,0,18,18
+panel,2024,Hyundai,pooled,174000,Hull ,,9948700,9964182,0,66,128,2,1,3,7,4
+panel,2024,Hyundai,pooled,174000,Hull ,,9948700,9937945,0,4813,8192,3,1,3,2,1
+panel,2024,Hyundai,pooled,174000,Hull ,,9948700,9926714,0,7,8,5,1,3,9,6
+panel,2024,Hyundai,pooled,174000,Hull ,,9948700,9926922,0,4884,8192,6,1,3,11,8
+panel,2024,Hyundai,pooled,174000,Hull ,,9948700,9926908,0,4886,8192,7,1,3,8,5
+panel,2024,Hyundai,pooled,174000,Hull ,,9948700,9926910,0,4885,8192,8,1,3,9,6
+panel,2024,Hyundai,pooled,174000,Hull ,,9948700,9937957,0,4812,8192,10,1,3,6,3
+panel,2024,Hyundai,pooled,174000,Hull ,,9948700,9937969,0,4811,8192,11,1,3,7,4
+panel,2024,Hyundai,pooled,174000,Hull ,,9948700,9947598,0,4810,8192,12,1,3,4,1
+panel,2024,Hyundai,pooled,174000,Hull ,,9948700,9947512,0,4882,8192,13,1,3,13,10
+panel,2024,Hyundai,pooled,174000,Hull ,,9948700,9947603,0,4809,8192,14,1,3,10,7
+panel,2024,Hyundai,pooled,174000,Hull ,,9948700,9946362,0,5,8,15,1,3,18,15
+panel,2024,Hyundai,pooled,174000,Hull ,,9964182,9937945,0,4879,8192,1,1,7,2,5
+panel,2024,Hyundai,pooled,174000,Hull ,,9964182,9926714,0,73,128,3,1,7,9,2
+panel,2024,Hyundai,pooled,174000,Hull ,,9964182,9926922,0,4950,8192,4,1,7,11,4
+panel,2024,Hyundai,pooled,174000,Hull ,,9964182,9926908,0,4952,8192,5,1,7,8,1
+panel,2024,Hyundai,pooled,174000,Hull ,,9964182,9926910,0,4951,8192,6,1,7,9,2
+panel,2024,Hyundai,pooled,174000,Hull ,,9964182,9937957,0,4878,8192,8,1,7,6,1
+panel,2024,Hyundai,pooled,174000,Hull ,,9964182,9937969,0,4877,8192,9,1,7,7,0
+panel,2024,Hyundai,pooled,174000,Hull ,,9964182,9947598,0,4876,8192,10,1,7,4,3
+panel,2024,Hyundai,pooled,174000,Hull ,,9964182,9947512,0,4948,8192,11,1,7,13,6
+panel,2024,Hyundai,pooled,174000,Hull ,,9964182,9947603,0,4875,8192,12,1,7,10,3
+panel,2024,Hyundai,pooled,174000,Hull ,,9964182,9946362,0,71,128,13,1,7,18,11
+panel,2024,Hyundai,pooled,174000,Hull ,,9937945,9926714,0,4806,8192,2,1,2,9,7
+panel,2024,Hyundai,pooled,174000,Hull ,,9937945,9926922,0,71,128,3,1,2,11,9
+panel,2024,Hyundai,pooled,174000,Hull ,,9937945,9926908,0,73,128,4,1,2,8,6
+panel,2024,Hyundai,pooled,174000,Hull ,,9937945,9926910,0,72,128,5,1,2,9,7
+panel,2024,Hyundai,pooled,174000,Hull ,,9937945,9937957,1,1,1,7,1,2,6,4
+panel,2024,Hyundai,pooled,174000,Hull ,,9937945,9937969,1,2,2,8,1,2,7,5
+panel,2024,Hyundai,pooled,174000,Hull ,,9937945,9947598,1,3,4,9,1,2,4,2
+panel,2024,Hyundai,pooled,174000,Hull ,,9937945,9947512,0,69,128,10,1,2,13,11
+panel,2024,Hyundai,pooled,174000,Hull ,,9937945,9947603,1,4,4,11,1,2,10,8
+panel,2024,Hyundai,pooled,174000,Hull ,,9937945,9946362,0,4808,8192,12,1,2,18,16
+panel,2024,Hyundai,pooled,174000,Hull ,,9926714,9926922,0,4877,8192,1,1,9,11,2
+panel,2024,Hyundai,pooled,174000,Hull ,,9926714,9926908,0,4879,8192,2,1,9,8,1
+panel,2024,Hyundai,pooled,174000,Hull ,,9926714,9926910,0,4878,8192,3,1,9,9,0
+panel,2024,Hyundai,pooled,174000,Hull ,,9926714,9937957,0,4805,8192,5,1,9,6,3
+panel,2024,Hyundai,pooled,174000,Hull ,,9926714,9937969,0,4804,8192,6,1,9,7,2
+panel,2024,Hyundai,pooled,174000,Hull ,,9926714,9947598,0,4803,8192,7,1,9,4,5
+panel,2024,Hyundai,pooled,174000,Hull ,,9926714,9947512,0,4875,8192,8,1,9,13,4
+panel,2024,Hyundai,pooled,174000,Hull ,,9926714,9947603,0,4802,8192,9,1,9,10,1
+panel,2024,Hyundai,pooled,174000,Hull ,,9926714,9946362,1,2,2,10,1,9,18,9
+panel,2024,Hyundai,pooled,174000,Hull ,,9926922,9926908,0,2,2,1,1,11,8,3
+panel,2024,Hyundai,pooled,174000,Hull ,,9926922,9926910,0,1,1,2,1,11,9,2
+panel,2024,Hyundai,pooled,174000,Hull ,,9926922,9937957,0,72,128,4,1,11,6,5
+panel,2024,Hyundai,pooled,174000,Hull ,,9926922,9937969,0,73,128,5,1,11,7,4
+panel,2024,Hyundai,pooled,174000,Hull ,,9926922,9947598,0,74,128,6,1,11,4,7
+panel,2024,Hyundai,pooled,174000,Hull ,,9926922,9947512,0,2,2,7,1,11,13,2
+panel,2024,Hyundai,pooled,174000,Hull ,,9926922,9947603,0,75,128,8,1,11,10,1
+panel,2024,Hyundai,pooled,174000,Hull ,,9926922,9946362,0,4879,8192,9,1,11,18,7
+panel,2024,Hyundai,pooled,174000,Hull ,,9926908,9926910,1,1,1,1,1,8,9,1
+panel,2024,Hyundai,pooled,174000,Hull ,,9926908,9937957,0,74,128,3,1,8,6,2
+panel,2024,Hyundai,pooled,174000,Hull ,,9926908,9937969,0,75,128,4,1,8,7,1
+panel,2024,Hyundai,pooled,174000,Hull ,,9926908,9947598,0,76,128,5,1,8,4,4
+panel,2024,Hyundai,pooled,174000,Hull ,,9926908,9947512,1,4,4,6,1,8,13,5
+panel,2024,Hyundai,pooled,174000,Hull ,,9926908,9947603,0,77,128,7,1,8,10,2
+panel,2024,Hyundai,pooled,174000,Hull ,,9926908,9946362,0,4881,8192,8,1,8,18,10
+panel,2024,Hyundai,pooled,174000,Hull ,,9926910,9937957,0,73,128,2,1,9,6,3
+panel,2024,Hyundai,pooled,174000,Hull ,,9926910,9937969,0,74,128,3,1,9,7,2
+panel,2024,Hyundai,pooled,174000,Hull ,,9926910,9947598,0,75,128,4,1,9,4,5
+panel,2024,Hyundai,pooled,174000,Hull ,,9926910,9947512,1,3,4,5,1,9,13,4
+panel,2024,Hyundai,pooled,174000,Hull ,,9926910,9947603,0,76,128,6,1,9,10,1
+panel,2024,Hyundai,pooled,174000,Hull ,,9926910,9946362,0,4880,8192,7,1,9,18,9
+panel,2024,Hyundai,pooled,174000,Hull ,,9937957,9937969,1,1,1,1,1,6,7,1
+panel,2024,Hyundai,pooled,174000,Hull ,,9937957,9947598,1,2,2,2,1,6,4,2
+panel,2024,Hyundai,pooled,174000,Hull ,,9937957,9947512,0,70,128,3,1,6,13,7
+panel,2024,Hyundai,pooled,174000,Hull ,,9937957,9947603,1,3,4,4,1,6,10,4
+panel,2024,Hyundai,pooled,174000,Hull ,,9937957,9946362,0,4807,8192,5,1,6,18,12
+panel,2024,Hyundai,pooled,174000,Hull ,,9937969,9947598,1,1,1,1,1,7,4,3
+panel,2024,Hyundai,pooled,174000,Hull ,,9937969,9947512,0,71,128,2,1,7,13,6
+panel,2024,Hyundai,pooled,174000,Hull ,,9937969,9947603,1,2,2,3,1,7,10,3
+panel,2024,Hyundai,pooled,174000,Hull ,,9937969,9946362,0,4806,8192,4,1,7,18,11
+panel,2024,Hyundai,pooled,174000,Hull ,,9947598,9947512,0,72,128,1,1,4,13,9
+panel,2024,Hyundai,pooled,174000,Hull ,,9947598,9947603,1,1,1,2,1,4,10,6
+panel,2024,Hyundai,pooled,174000,Hull ,,9947598,9946362,0,4805,8192,3,1,4,18,14
+panel,2024,Hyundai,pooled,174000,Hull ,,9947512,9947603,0,73,128,1,1,13,10,3
+panel,2024,Hyundai,pooled,174000,Hull ,,9947512,9946362,0,4877,8192,2,1,13,18,5
+panel,2024,Hyundai,pooled,174000,Hull ,,9947603,9946362,0,4804,8192,1,1,10,18,8
+panel,2024,Samsung,pooled,174000,Hull ,,9953523,9941518,0,109,128,4,1,2,8,6
+panel,2024,Samsung,pooled,174000,Hull ,,9953523,9941520,0,108,128,5,1,2,9,7
+panel,2024,Samsung,pooled,174000,Hull ,,9953523,9953535,1,1,1,6,1,2,3,1
+panel,2024,Samsung,pooled,174000,Hull ,,9953523,9963853,1,22,32,7,1,2,12,10
+panel,2024,Samsung,pooled,174000,Hull ,,9953523,9977220,0,14,16,9,1,2,11,9
+panel,2024,Samsung,pooled,174000,Hull ,,9953523,9956599,0,11,16,11,1,2,7,5
+panel,2024,Samsung,pooled,174000,Hull ,,9953523,9958846,0,18,32,12,1,2,7,5
+panel,2024,Samsung,pooled,174000,Hull ,,9953523,9956604,0,12,16,13,1,2,9,7
+panel,2024,Samsung,pooled,174000,Hull ,,9953523,9977232,0,15,16,14,1,2,12,10
+panel,2024,Samsung,pooled,174000,Hull ,,9953523,9956587,0,10,16,15,1,2,4,2
+panel,2024,Samsung,pooled,174000,Hull ,,9941518,9941520,1,1,1,1,1,8,9,1
+panel,2024,Samsung,pooled,174000,Hull ,,9941518,9953535,0,110,128,2,1,8,3,5
+panel,2024,Samsung,pooled,174000,Hull ,,9941518,9963853,0,131,256,3,1,8,12,4
+panel,2024,Samsung,pooled,174000,Hull ,,9941518,9977220,0,123,128,5,1,8,11,3
+panel,2024,Samsung,pooled,174000,Hull ,,9941518,9956599,0,120,128,7,1,8,7,1
+panel,2024,Samsung,pooled,174000,Hull ,,9941518,9958846,0,127,128,8,1,8,7,1
+panel,2024,Samsung,pooled,174000,Hull ,,9941518,9956604,0,121,128,9,1,8,9,1
+panel,2024,Samsung,pooled,174000,Hull ,,9941518,9977232,0,124,128,10,1,8,12,4
+panel,2024,Samsung,pooled,174000,Hull ,,9941518,9956587,0,119,128,11,1,8,4,4
+panel,2024,Samsung,pooled,174000,Hull ,,9941520,9953535,0,109,128,1,1,9,3,6
+panel,2024,Samsung,pooled,174000,Hull ,,9941520,9963853,0,130,256,2,1,9,12,3
+panel,2024,Samsung,pooled,174000,Hull ,,9941520,9977220,0,122,128,4,1,9,11,2
+panel,2024,Samsung,pooled,174000,Hull ,,9941520,9956599,0,119,128,6,1,9,7,2
+panel,2024,Samsung,pooled,174000,Hull ,,9941520,9958846,0,126,128,7,1,9,7,2
+panel,2024,Samsung,pooled,174000,Hull ,,9941520,9956604,0,120,128,8,1,9,9,0
+panel,2024,Samsung,pooled,174000,Hull ,,9941520,9977232,0,123,128,9,1,9,12,3
+panel,2024,Samsung,pooled,174000,Hull ,,9941520,9956587,0,118,128,10,1,9,4,5
+panel,2024,Samsung,pooled,174000,Hull ,,9953535,9963853,1,21,32,1,1,3,12,9
+panel,2024,Samsung,pooled,174000,Hull ,,9953535,9977220,0,13,16,3,1,3,11,8
+panel,2024,Samsung,pooled,174000,Hull ,,9953535,9956599,0,10,16,5,1,3,7,4
+panel,2024,Samsung,pooled,174000,Hull ,,9953535,9958846,0,17,32,6,1,3,7,4
+panel,2024,Samsung,pooled,174000,Hull ,,9953535,9956604,0,11,16,7,1,3,9,6
+panel,2024,Samsung,pooled,174000,Hull ,,9953535,9977232,0,14,16,8,1,3,12,9
+panel,2024,Samsung,pooled,174000,Hull ,,9953535,9956587,0,9,16,9,1,3,4,1
+panel,2024,Samsung,pooled,174000,Hull ,,9963853,9977220,0,8,8,2,1,12,11,1
+panel,2024,Samsung,pooled,174000,Hull ,,9963853,9956599,0,11,16,4,1,12,7,5
+panel,2024,Samsung,pooled,174000,Hull ,,9963853,9958846,0,4,4,5,1,12,7,5
+panel,2024,Samsung,pooled,174000,Hull ,,9963853,9956604,0,10,16,6,1,12,9,3
+panel,2024,Samsung,pooled,174000,Hull ,,9963853,9977232,0,7,8,7,1,12,12,0
+panel,2024,Samsung,pooled,174000,Hull ,,9963853,9956587,0,12,16,8,1,12,4,8
+panel,2024,Samsung,pooled,174000,Hull ,,9977220,9956599,0,3,4,2,1,11,7,4
+panel,2024,Samsung,pooled,174000,Hull ,,9977220,9958846,0,4,4,3,1,11,7,4
+panel,2024,Samsung,pooled,174000,Hull ,,9977220,9956604,0,2,2,4,1,11,9,2
+panel,2024,Samsung,pooled,174000,Hull ,,9977220,9977232,1,1,1,5,1,11,12,1
+panel,2024,Samsung,pooled,174000,Hull ,,9977220,9956587,0,4,4,6,1,11,4,7
+panel,2024,Samsung,pooled,174000,Hull ,,9956599,9958846,1,7,8,1,1,7,7,0
+panel,2024,Samsung,pooled,174000,Hull ,,9956599,9956604,1,1,1,2,1,7,9,2
+panel,2024,Samsung,pooled,174000,Hull ,,9956599,9977232,0,4,4,3,1,7,12,5
+panel,2024,Samsung,pooled,174000,Hull ,,9956599,9956587,1,1,1,4,1,7,4,3
+panel,2024,Samsung,pooled,174000,Hull ,,9958846,9956604,1,6,8,1,1,7,9,2
+panel,2024,Samsung,pooled,174000,Hull ,,9958846,9977232,0,3,4,2,1,7,12,5
+panel,2024,Samsung,pooled,174000,Hull ,,9958846,9956587,1,8,8,3,1,7,4,3
+panel,2024,Samsung,pooled,174000,Hull ,,9956604,9977232,0,3,4,1,1,9,12,3
+panel,2024,Samsung,pooled,174000,Hull ,,9956604,9956587,1,2,2,2,1,9,4,5
+panel,2024,Samsung,pooled,174000,Hull ,,9977232,9956587,0,5,8,1,1,12,4,8
+panel,2024,Samsung,pooled,180000,Hull ,,9945447,9945459,1,1,1,1,1,0,1,1
+panel,2024,Samsung,pooled,180000,Hull ,,9945447,9948724,1,124,128,2,1,0,8,8
+panel,2024,Samsung,pooled,180000,Hull ,,9945447,9946829,1,119,128,7,1,0,4,4
+panel,2024,Samsung,pooled,180000,Hull ,,9945447,9948736,1,125,128,9,1,0,9,9
+panel,2024,Samsung,pooled,180000,Hull ,,9945459,9948724,1,123,128,1,1,1,8,7
+panel,2024,Samsung,pooled,180000,Hull ,,9945459,9946829,1,118,128,6,1,1,4,3
+panel,2024,Samsung,pooled,180000,Hull ,,9945459,9948736,1,124,128,8,1,1,9,8
+panel,2024,Samsung,pooled,180000,Hull ,,9948724,9946829,1,5,8,5,1,8,4,4
+panel,2024,Samsung,pooled,180000,Hull ,,9948724,9948736,1,1,1,7,1,8,9,1
+panel,2024,Samsung,pooled,180000,Hull ,,9946829,9948736,1,6,8,2,1,4,9,5
+panel,2024,Zvezda,pooled,172600,Hull ,,9918793,9918808,1,1,1,1,0,18,18,0
+panel,2024,Zvezda,pooled,172600,Hull ,,9918793,9918779,1,2,2,2,0,18,18,0
+panel,2024,Zvezda,pooled,172600,Hull ,,9918793,9918781,1,1,1,3,0,18,18,0
+panel,2024,Zvezda,pooled,172600,Hull ,,9918808,9918779,1,3,4,1,0,18,18,0
+panel,2024,Zvezda,pooled,172600,Hull ,,9918808,9918781,1,2,2,2,0,18,18,0
+panel,2024,Zvezda,pooled,172600,Hull ,,9918779,9918781,1,1,1,1,0,18,18,0
+panel,2025,Hanwha,pooled,174000,Hull ,,9960588,9960590,1,1,1,1,1,5,7,2
+panel,2025,Hanwha,pooled,174000,Hull ,,9960588,9968932,1,14,16,2,1,5,14,9
+panel,2025,Hanwha,pooled,174000,Hull ,,9960588,9968944,1,15,16,3,1,5,15,10
+panel,2025,Hanwha,pooled,174000,Hull ,,9960588,9962421,0,4,4,4,1,5,9,4
+panel,2025,Hanwha,pooled,174000,Hull ,,9960588,9962433,0,5,8,5,1,5,11,6
+panel,2025,Hanwha,pooled,174000,Hull ,,9960588,9976927,0,18,32,6,1,5,2,3
+panel,2025,Hanwha,pooled,174000,Hull ,,9960588,9961398,0,7,8,7,1,5,10,5
+panel,2025,Hanwha,pooled,174000,Hull ,,9960588,9961403,0,8,8,8,1,5,16,11
+panel,2025,Hanwha,pooled,174000,Hull ,,9960588,9963815,0,9,16,9,1,5,16,11
+panel,2025,Hanwha,pooled,174000,Hull ,,9960588,9963827,0,10,16,10,1,5,13,8
+panel,2025,Hanwha,pooled,174000,Hull ,,9960588,9970686,0,21,32,11,1,5,16,11
+panel,2025,Hanwha,pooled,174000,Hull ,,9960590,9968932,1,13,16,1,1,7,14,7
+panel,2025,Hanwha,pooled,174000,Hull ,,9960590,9968944,1,14,16,2,1,7,15,8
+panel,2025,Hanwha,pooled,174000,Hull ,,9960590,9962421,0,3,4,3,1,7,9,2
+panel,2025,Hanwha,pooled,174000,Hull ,,9960590,9962433,0,4,4,4,1,7,11,4
+panel,2025,Hanwha,pooled,174000,Hull ,,9960590,9976927,0,17,32,5,1,7,2,5
+panel,2025,Hanwha,pooled,174000,Hull ,,9960590,9961398,0,6,8,6,1,7,10,3
+panel,2025,Hanwha,pooled,174000,Hull ,,9960590,9961403,0,7,8,7,1,7,16,9
+panel,2025,Hanwha,pooled,174000,Hull ,,9960590,9963815,0,8,8,8,1,7,16,9
+panel,2025,Hanwha,pooled,174000,Hull ,,9960590,9963827,0,9,16,9,1,7,13,6
+panel,2025,Hanwha,pooled,174000,Hull ,,9960590,9970686,0,20,32,10,1,7,16,9
+panel,2025,Hanwha,pooled,174000,Hull ,,9968932,9968944,1,1,1,1,1,14,15,1
+panel,2025,Hanwha,pooled,174000,Hull ,,9968932,9962421,0,10,16,2,1,14,9,5
+panel,2025,Hanwha,pooled,174000,Hull ,,9968932,9962433,0,9,16,3,1,14,11,3
+panel,2025,Hanwha,pooled,174000,Hull ,,9968932,9976927,0,4,4,4,1,14,2,12
+panel,2025,Hanwha,pooled,174000,Hull ,,9968932,9961398,0,7,8,5,1,14,10,4
+panel,2025,Hanwha,pooled,174000,Hull ,,9968932,9961403,0,6,8,6,1,14,16,2
+panel,2025,Hanwha,pooled,174000,Hull ,,9968932,9963815,0,5,8,7,1,14,16,2
+panel,2025,Hanwha,pooled,174000,Hull ,,9968932,9963827,0,4,4,8,1,14,13,1
+panel,2025,Hanwha,pooled,174000,Hull ,,9968932,9970686,0,7,8,9,1,14,16,2
+panel,2025,Hanwha,pooled,174000,Hull ,,9968944,9962421,0,11,16,1,1,15,9,6
+panel,2025,Hanwha,pooled,174000,Hull ,,9968944,9962433,0,10,16,2,1,15,11,4
+panel,2025,Hanwha,pooled,174000,Hull ,,9968944,9976927,0,3,4,3,1,15,2,13
+panel,2025,Hanwha,pooled,174000,Hull ,,9968944,9961398,0,8,8,4,1,15,10,5
+panel,2025,Hanwha,pooled,174000,Hull ,,9968944,9961403,0,7,8,5,1,15,16,1
+panel,2025,Hanwha,pooled,174000,Hull ,,9968944,9963815,0,6,8,6,1,15,16,1
+panel,2025,Hanwha,pooled,174000,Hull ,,9968944,9963827,0,5,8,7,1,15,13,2
+panel,2025,Hanwha,pooled,174000,Hull ,,9968944,9970686,0,6,8,8,1,15,16,1
+panel,2025,Hanwha,pooled,174000,Hull ,,9962421,9962433,1,1,1,1,1,9,11,2
+panel,2025,Hanwha,pooled,174000,Hull ,,9962421,9976927,0,14,16,2,1,9,2,7
+panel,2025,Hanwha,pooled,174000,Hull ,,9962421,9961398,0,3,4,3,1,9,10,1
+panel,2025,Hanwha,pooled,174000,Hull ,,9962421,9961403,0,4,4,4,1,9,16,7
+panel,2025,Hanwha,pooled,174000,Hull ,,9962421,9963815,0,5,8,5,1,9,16,7
+panel,2025,Hanwha,pooled,174000,Hull ,,9962421,9963827,0,6,8,6,1,9,13,4
+panel,2025,Hanwha,pooled,174000,Hull ,,9962421,9970686,0,17,32,7,1,9,16,7
+panel,2025,Hanwha,pooled,174000,Hull ,,9962433,9976927,0,13,16,1,1,11,2,9
+panel,2025,Hanwha,pooled,174000,Hull ,,9962433,9961398,0,2,2,2,1,11,10,1
+panel,2025,Hanwha,pooled,174000,Hull ,,9962433,9961403,0,3,4,3,1,11,16,5
+panel,2025,Hanwha,pooled,174000,Hull ,,9962433,9963815,0,4,4,4,1,11,16,5
+panel,2025,Hanwha,pooled,174000,Hull ,,9962433,9963827,0,5,8,5,1,11,13,2
+panel,2025,Hanwha,pooled,174000,Hull ,,9962433,9970686,0,16,16,6,1,11,16,5
+panel,2025,Hanwha,pooled,174000,Hull ,,9976927,9961398,0,11,16,1,1,2,10,8
+panel,2025,Hanwha,pooled,174000,Hull ,,9976927,9961403,0,10,16,2,1,2,16,14
+panel,2025,Hanwha,pooled,174000,Hull ,,9976927,9963815,0,9,16,3,1,2,16,14
+panel,2025,Hanwha,pooled,174000,Hull ,,9976927,9963827,0,8,8,4,1,2,13,11
+panel,2025,Hanwha,pooled,174000,Hull ,,9976927,9970686,0,3,4,5,1,2,16,14
+panel,2025,Hanwha,pooled,174000,Hull ,,9961398,9961403,1,1,1,1,1,10,16,6
+panel,2025,Hanwha,pooled,174000,Hull ,,9961398,9963815,1,2,2,2,1,10,16,6
+panel,2025,Hanwha,pooled,174000,Hull ,,9961398,9963827,1,3,4,3,1,10,13,3
+panel,2025,Hanwha,pooled,174000,Hull ,,9961398,9970686,0,14,16,4,1,10,16,6
+panel,2025,Hanwha,pooled,174000,Hull ,,9961403,9963815,1,1,1,1,1,16,16,0
+panel,2025,Hanwha,pooled,174000,Hull ,,9961403,9963827,1,2,2,2,1,16,13,3
+panel,2025,Hanwha,pooled,174000,Hull ,,9961403,9970686,0,13,16,3,1,16,16,0
+panel,2025,Hanwha,pooled,174000,Hull ,,9963815,9963827,1,1,1,1,1,16,13,3
+panel,2025,Hanwha,pooled,174000,Hull ,,9963815,9970686,0,12,16,2,1,16,16,0
+panel,2025,Hanwha,pooled,174000,Hull ,,9963827,9970686,0,11,16,1,1,13,16,3
+panel,2025,Hudong,pooled,174000,Hull H,A,9997701,9997672,1,1,1,1,1,17,18,1
+panel,2025,Hudong,pooled,174000,Hull H,A,9997701,9997684,1,2,2,2,1,17,18,1
+panel,2025,Hudong,pooled,174000,Hull H,A,9997701,9986609,0,97,128,3,1,17,5,12
+panel,2025,Hudong,pooled,174000,Hull H,A,9997701,9986611,0,96,128,4,1,17,7,10
+panel,2025,Hudong,pooled,174000,Hull H,A,9997701,9961489,0,13,16,5,1,17,0,17
+panel,2025,Hudong,pooled,174000,Hull H,A,9997701,9961491,0,12,16,6,1,17,10,7
+panel,2025,Hudong,pooled,174000,Hull H,A,9997701,9953262,0,102,128,7,1,17,0,17
+panel,2025,Hudong,pooled,174000,Hull H,A,9997701,9953274,0,101,128,8,1,17,1,16
+panel,2025,Hudong,pooled,174000,Hull H,A,9997701,9958664,0,58,64,9,1,17,0,17
+panel,2025,Hudong,pooled,174000,Hull H,A,9997701,1023865,0,14,16,10,1,17,11,6
+panel,2025,Hudong,pooled,174000,Hull H,A,9997672,9997684,1,1,1,1,1,18,18,0
+panel,2025,Hudong,pooled,174000,Hull H,A,9997672,9986609,0,98,128,2,1,18,5,13
+panel,2025,Hudong,pooled,174000,Hull H,A,9997672,9986611,0,97,128,3,1,18,7,11
+panel,2025,Hudong,pooled,174000,Hull H,A,9997672,9961489,0,14,16,4,1,18,0,18
+panel,2025,Hudong,pooled,174000,Hull H,A,9997672,9961491,0,13,16,5,1,18,10,8
+panel,2025,Hudong,pooled,174000,Hull H,A,9997672,9953262,0,103,128,6,1,18,0,18
+panel,2025,Hudong,pooled,174000,Hull H,A,9997672,9953274,0,102,128,7,1,18,1,17
+panel,2025,Hudong,pooled,174000,Hull H,A,9997672,9958664,0,59,64,8,1,18,0,18
+panel,2025,Hudong,pooled,174000,Hull H,A,9997672,1023865,0,13,16,9,1,18,11,7
+panel,2025,Hudong,pooled,174000,Hull H,A,9997684,9986609,0,99,128,1,1,18,5,13
+panel,2025,Hudong,pooled,174000,Hull H,A,9997684,9986611,0,98,128,2,1,18,7,11
+panel,2025,Hudong,pooled,174000,Hull H,A,9997684,9961489,0,15,16,3,1,18,0,18
+panel,2025,Hudong,pooled,174000,Hull H,A,9997684,9961491,0,14,16,4,1,18,10,8
+panel,2025,Hudong,pooled,174000,Hull H,A,9997684,9953262,0,104,128,5,1,18,0,18
+panel,2025,Hudong,pooled,174000,Hull H,A,9997684,9953274,0,103,128,6,1,18,1,17
+panel,2025,Hudong,pooled,174000,Hull H,A,9997684,9958664,0,60,64,7,1,18,0,18
+panel,2025,Hudong,pooled,174000,Hull H,A,9997684,1023865,0,12,16,8,1,18,11,7
+panel,2025,Hudong,pooled,174000,Hull H,A,9986609,9986611,1,1,1,1,1,5,7,2
+panel,2025,Hudong,pooled,174000,Hull H,A,9986609,9961489,0,84,128,2,1,5,0,5
+panel,2025,Hudong,pooled,174000,Hull H,A,9986609,9961491,0,85,128,3,1,5,10,5
+panel,2025,Hudong,pooled,174000,Hull H,A,9986609,9953262,0,5,8,4,1,5,0,5
+panel,2025,Hudong,pooled,174000,Hull H,A,9986609,9953274,0,4,4,5,1,5,1,4
+panel,2025,Hudong,pooled,174000,Hull H,A,9986609,9958664,0,39,64,6,1,5,0,5
+panel,2025,Hudong,pooled,174000,Hull H,A,9986609,1023865,0,111,128,7,1,5,11,6
+panel,2025,Hudong,pooled,174000,Hull H,A,9986611,9961489,0,83,128,1,1,7,0,7
+panel,2025,Hudong,pooled,174000,Hull H,A,9986611,9961491,0,84,128,2,1,7,10,3
+panel,2025,Hudong,pooled,174000,Hull H,A,9986611,9953262,0,6,8,3,1,7,0,7
+panel,2025,Hudong,pooled,174000,Hull H,A,9986611,9953274,0,5,8,4,1,7,1,6
+panel,2025,Hudong,pooled,174000,Hull H,A,9986611,9958664,0,38,64,5,1,7,0,7
+panel,2025,Hudong,pooled,174000,Hull H,A,9986611,1023865,0,110,128,6,1,7,11,4
+panel,2025,Hudong,pooled,174000,Hull H,A,9961489,9961491,1,1,1,1,1,0,10,10
+panel,2025,Hudong,pooled,174000,Hull H,A,9961489,9953262,0,89,128,2,1,0,0,0
+panel,2025,Hudong,pooled,174000,Hull H,A,9961489,9953274,0,88,128,3,1,0,1,1
+panel,2025,Hudong,pooled,174000,Hull H,A,9961489,9958664,0,45,64,4,1,0,0,0
+panel,2025,Hudong,pooled,174000,Hull H,A,9961489,1023865,0,27,32,5,1,0,11,11
+panel,2025,Hudong,pooled,174000,Hull H,A,9961491,9953262,0,90,128,1,1,10,0,10
+panel,2025,Hudong,pooled,174000,Hull H,A,9961491,9953274,0,89,128,2,1,10,1,9
+panel,2025,Hudong,pooled,174000,Hull H,A,9961491,9958664,0,46,64,3,1,10,0,10
+panel,2025,Hudong,pooled,174000,Hull H,A,9961491,1023865,0,26,32,4,1,10,11,1
+panel,2025,Hudong,pooled,174000,Hull H,A,9953262,9953274,1,1,1,1,1,0,1,1
+panel,2025,Hudong,pooled,174000,Hull H,A,9953262,9958664,0,44,64,2,1,0,0,0
+panel,2025,Hudong,pooled,174000,Hull H,A,9953262,1023865,0,116,128,3,1,0,11,11
+panel,2025,Hudong,pooled,174000,Hull H,A,9953274,9958664,0,43,64,1,1,1,0,1
+panel,2025,Hudong,pooled,174000,Hull H,A,9953274,1023865,0,115,128,2,1,1,11,10
+panel,2025,Hudong,pooled,174000,Hull H,A,9958664,1023865,1,72,128,1,1,0,11,11
+panel,2025,Hyundai,pooled,174000,Hull ,,9974151,9975040,0,5539,8192,1,1,12,0,12
+panel,2025,Hyundai,pooled,174000,Hull ,,9974151,9975507,0,749,1024,5,1,12,5,7
+panel,2025,Hyundai,pooled,174000,Hull ,,9974151,9975519,0,750,1024,6,1,12,7,5
+panel,2025,Hyundai,pooled,174000,Hull ,,9974151,9981374,0,751,1024,7,1,12,8,4
+panel,2025,Hyundai,pooled,174000,Hull ,,9974151,9981386,0,752,1024,8,1,12,11,1
+panel,2025,Hyundai,pooled,174000,Hull ,,9974151,9981398,0,753,1024,9,1,12,14,2
+panel,2025,Hyundai,pooled,174000,Hull ,,9974151,9969388,0,5549,8192,10,1,12,6,6
+panel,2025,Hyundai,pooled,174000,Hull ,,9974151,9972218,0,5550,8192,11,1,12,12,0
+panel,2025,Hyundai,pooled,174000,Hull ,,9974151,9980540,0,5418,8192,12,1,12,0,12
+panel,2025,Hyundai,pooled,174000,Hull ,,9974151,1023906,0,5607,8192,13,0,12,18,6
+panel,2025,Hyundai,pooled,174000,Hull ,,9974151,1023918,0,5608,8192,14,0,12,18,6
+panel,2025,Hyundai,pooled,174000,Hull ,,9974151,9975533,0,740,1024,16,1,12,3,9
+panel,2025,Hyundai,pooled,174000,Hull ,,9975040,9975507,0,4790,8192,4,1,0,5,5
+panel,2025,Hyundai,pooled,174000,Hull ,,9975040,9975519,0,4789,8192,5,1,0,7,7
+panel,2025,Hyundai,pooled,174000,Hull ,,9975040,9981374,0,4788,8192,6,1,0,8,8
+panel,2025,Hyundai,pooled,174000,Hull ,,9975040,9981386,0,4787,8192,7,1,0,11,11
+panel,2025,Hyundai,pooled,174000,Hull ,,9975040,9981398,0,4786,8192,8,1,0,14,14
+panel,2025,Hyundai,pooled,174000,Hull ,,9975040,9969388,0,10,16,9,1,0,6,6
+panel,2025,Hyundai,pooled,174000,Hull ,,9975040,9972218,0,11,16,10,1,0,12,12
+panel,2025,Hyundai,pooled,174000,Hull ,,9975040,9980540,0,121,128,11,1,0,0,0
+panel,2025,Hyundai,pooled,174000,Hull ,,9975040,1023906,0,68,128,12,0,0,18,18
+panel,2025,Hyundai,pooled,174000,Hull ,,9975040,1023918,0,69,128,13,0,0,18,18
+panel,2025,Hyundai,pooled,174000,Hull ,,9975040,9975533,0,4799,8192,15,1,0,3,3
+panel,2025,Hyundai,pooled,174000,Hull ,,9975507,9975519,1,1,1,1,1,5,7,2
+panel,2025,Hyundai,pooled,174000,Hull ,,9975507,9981374,1,2,2,2,1,5,8,3
+panel,2025,Hyundai,pooled,174000,Hull ,,9975507,9981386,1,3,4,3,1,5,11,6
+panel,2025,Hyundai,pooled,174000,Hull ,,9975507,9981398,1,4,4,4,1,5,14,9
+panel,2025,Hyundai,pooled,174000,Hull ,,9975507,9969388,1,4800,8192,5,1,5,6,1
+panel,2025,Hyundai,pooled,174000,Hull ,,9975507,9972218,1,4801,8192,6,1,5,12,7
+panel,2025,Hyundai,pooled,174000,Hull ,,9975507,9980540,0,4669,8192,7,1,5,0,5
+panel,2025,Hyundai,pooled,174000,Hull ,,9975507,1023906,0,4858,8192,8,0,5,18,13
+panel,2025,Hyundai,pooled,174000,Hull ,,9975507,1023918,0,4859,8192,9,0,5,18,13
+panel,2025,Hyundai,pooled,174000,Hull ,,9975507,9975533,0,9,16,11,1,5,3,2
+panel,2025,Hyundai,pooled,174000,Hull ,,9975519,9981374,1,1,1,1,1,7,8,1
+panel,2025,Hyundai,pooled,174000,Hull ,,9975519,9981386,1,2,2,2,1,7,11,4
+panel,2025,Hyundai,pooled,174000,Hull ,,9975519,9981398,1,3,4,3,1,7,14,7
+panel,2025,Hyundai,pooled,174000,Hull ,,9975519,9969388,1,4799,8192,4,1,7,6,1
+panel,2025,Hyundai,pooled,174000,Hull ,,9975519,9972218,1,4800,8192,5,1,7,12,5
+panel,2025,Hyundai,pooled,174000,Hull ,,9975519,9980540,0,4668,8192,6,1,7,0,7
+panel,2025,Hyundai,pooled,174000,Hull ,,9975519,1023906,0,4857,8192,7,0,7,18,11
+panel,2025,Hyundai,pooled,174000,Hull ,,9975519,1023918,0,4858,8192,8,0,7,18,11
+panel,2025,Hyundai,pooled,174000,Hull ,,9975519,9975533,0,10,16,10,1,7,3,4
+panel,2025,Hyundai,pooled,174000,Hull ,,9981374,9981386,1,1,1,1,1,8,11,3
+panel,2025,Hyundai,pooled,174000,Hull ,,9981374,9981398,1,2,2,2,1,8,14,6
+panel,2025,Hyundai,pooled,174000,Hull ,,9981374,9969388,1,4798,8192,3,1,8,6,2
+panel,2025,Hyundai,pooled,174000,Hull ,,9981374,9972218,1,4799,8192,4,1,8,12,4
+panel,2025,Hyundai,pooled,174000,Hull ,,9981374,9980540,0,4667,8192,5,1,8,0,8
+panel,2025,Hyundai,pooled,174000,Hull ,,9981374,1023906,0,4856,8192,6,0,8,18,10
+panel,2025,Hyundai,pooled,174000,Hull ,,9981374,1023918,0,4857,8192,7,0,8,18,10
+panel,2025,Hyundai,pooled,174000,Hull ,,9981374,9975533,0,11,16,9,1,8,3,5
+panel,2025,Hyundai,pooled,174000,Hull ,,9981386,9981398,1,1,1,1,1,11,14,3
+panel,2025,Hyundai,pooled,174000,Hull ,,9981386,9969388,1,4797,8192,2,1,11,6,5
+panel,2025,Hyundai,pooled,174000,Hull ,,9981386,9972218,1,4798,8192,3,1,11,12,1
+panel,2025,Hyundai,pooled,174000,Hull ,,9981386,9980540,0,4666,8192,4,1,11,0,11
+panel,2025,Hyundai,pooled,174000,Hull ,,9981386,1023906,0,4855,8192,5,0,11,18,7
+panel,2025,Hyundai,pooled,174000,Hull ,,9981386,1023918,0,4856,8192,6,0,11,18,7
+panel,2025,Hyundai,pooled,174000,Hull ,,9981386,9975533,0,12,16,8,1,11,3,8
+panel,2025,Hyundai,pooled,174000,Hull ,,9981398,9969388,1,4796,8192,1,1,14,6,8
+panel,2025,Hyundai,pooled,174000,Hull ,,9981398,9972218,1,4797,8192,2,1,14,12,2
+panel,2025,Hyundai,pooled,174000,Hull ,,9981398,9980540,0,4665,8192,3,1,14,0,14
+panel,2025,Hyundai,pooled,174000,Hull ,,9981398,1023906,0,4854,8192,4,0,14,18,4
+panel,2025,Hyundai,pooled,174000,Hull ,,9981398,1023918,0,4855,8192,5,0,14,18,4
+panel,2025,Hyundai,pooled,174000,Hull ,,9981398,9975533,0,13,16,7,1,14,3,11
+panel,2025,Hyundai,pooled,174000,Hull ,,9969388,9972218,1,1,1,1,1,6,12,6
+panel,2025,Hyundai,pooled,174000,Hull ,,9969388,9980540,0,131,256,2,1,6,0,6
+panel,2025,Hyundai,pooled,174000,Hull ,,9969388,1023906,0,58,64,3,0,6,18,12
+panel,2025,Hyundai,pooled,174000,Hull ,,9969388,1023918,0,59,64,4,0,6,18,12
+panel,2025,Hyundai,pooled,174000,Hull ,,9969388,9975533,0,4809,8192,6,1,6,3,3
+panel,2025,Hyundai,pooled,174000,Hull ,,9972218,9980540,0,132,256,1,1,12,0,12
+panel,2025,Hyundai,pooled,174000,Hull ,,9972218,1023906,0,57,64,2,0,12,18,6
+panel,2025,Hyundai,pooled,174000,Hull ,,9972218,1023918,0,58,64,3,0,12,18,6
+panel,2025,Hyundai,pooled,174000,Hull ,,9972218,9975533,0,4810,8192,5,1,12,3,9
+panel,2025,Hyundai,pooled,174000,Hull ,,9980540,1023906,1,189,256,1,0,0,18,18
+panel,2025,Hyundai,pooled,174000,Hull ,,9980540,1023918,1,190,256,2,0,0,18,18
+panel,2025,Hyundai,pooled,174000,Hull ,,9980540,9975533,0,4678,8192,4,1,0,3,3
+panel,2025,Hyundai,pooled,174000,Hull ,,1023906,1023918,1,1,1,1,0,18,18,0
+panel,2025,Hyundai,pooled,174000,Hull ,,1023906,9975533,0,4867,8192,3,0,18,3,15
+panel,2025,Hyundai,pooled,174000,Hull ,,1023918,9975533,0,4868,8192,2,0,18,3,15
+panel,2025,Jiangnan,pooled,174000,Jiangnan H,,9965423,9965435,1,1,1,1,1,0,5,5
+panel,2025,Jiangnan,pooled,174000,Jiangnan H,,9965423,9972945,1,2,2,2,1,0,8,8
+panel,2025,Jiangnan,pooled,174000,Jiangnan H,,9965435,9972945,1,1,1,1,1,5,8,3
+panel,2025,Samsung,pooled,174000,Hull ,,9982689,9974149,1,19,32,1,1,3,7,4
+panel,2025,Samsung,pooled,174000,Hull ,,9982689,9958858,0,11,16,2,1,3,2,1
+panel,2025,Samsung,pooled,174000,Hull ,,9982689,9977244,0,22,32,3,1,3,4,1
+panel,2025,Samsung,pooled,174000,Hull ,,9982689,9977256,0,25,32,4,1,3,6,3
+panel,2025,Samsung,pooled,174000,Hull ,,9982689,9977268,0,26,32,5,1,3,7,4
+panel,2025,Samsung,pooled,174000,Hull ,,9982689,9977270,0,29,32,6,1,3,10,7
+panel,2025,Samsung,pooled,174000,Hull ,,9982689,9977282,0,30,32,7,1,3,12,9
+panel,2025,Samsung,pooled,174000,Hull ,,9982689,9977294,0,31,32,8,1,3,13,10
+panel,2025,Samsung,pooled,174000,Hull ,,9982689,9977309,0,32,32,9,1,3,16,13
+panel,2025,Samsung,pooled,174000,Hull ,,9982689,9977311,0,33,64,10,1,3,17,14
+panel,2025,Samsung,pooled,174000,Hull ,,9982689,9976812,0,10,16,11,1,3,0,3
+panel,2025,Samsung,pooled,174000,Hull ,,9982689,9976824,0,9,16,12,1,3,0,3
+panel,2025,Samsung,pooled,174000,Hull ,,9974149,9958858,0,30,32,1,1,7,2,5
+panel,2025,Samsung,pooled,174000,Hull ,,9974149,9977244,0,3,4,2,1,7,4,3
+panel,2025,Samsung,pooled,174000,Hull ,,9974149,9977256,0,6,8,3,1,7,6,1
+panel,2025,Samsung,pooled,174000,Hull ,,9974149,9977268,0,7,8,4,1,7,7,0
+panel,2025,Samsung,pooled,174000,Hull ,,9974149,9977270,0,10,16,5,1,7,10,3
+panel,2025,Samsung,pooled,174000,Hull ,,9974149,9977282,0,11,16,6,1,7,12,5
+panel,2025,Samsung,pooled,174000,Hull ,,9974149,9977294,0,12,16,7,1,7,13,6
+panel,2025,Samsung,pooled,174000,Hull ,,9974149,9977309,0,13,16,8,1,7,16,9
+panel,2025,Samsung,pooled,174000,Hull ,,9974149,9977311,0,14,16,9,1,7,17,10
+panel,2025,Samsung,pooled,174000,Hull ,,9974149,9976812,0,29,32,10,1,7,0,7
+panel,2025,Samsung,pooled,174000,Hull ,,9974149,9976824,0,28,32,11,1,7,0,7
+panel,2025,Samsung,pooled,174000,Hull ,,9958858,9977244,1,33,64,1,1,2,4,2
+panel,2025,Samsung,pooled,174000,Hull ,,9958858,9977256,1,36,64,2,1,2,6,4
+panel,2025,Samsung,pooled,174000,Hull ,,9958858,9977268,1,37,64,3,1,2,7,5
+panel,2025,Samsung,pooled,174000,Hull ,,9958858,9977270,1,40,64,4,1,2,10,8
+panel,2025,Samsung,pooled,174000,Hull ,,9958858,9977282,1,41,64,5,1,2,12,10
+panel,2025,Samsung,pooled,174000,Hull ,,9958858,9977294,1,42,64,6,1,2,13,11
+panel,2025,Samsung,pooled,174000,Hull ,,9958858,9977309,1,43,64,7,1,2,16,14
+panel,2025,Samsung,pooled,174000,Hull ,,9958858,9977311,1,44,64,8,1,2,17,15
+panel,2025,Samsung,pooled,174000,Hull ,,9958858,9976812,0,1,1,9,1,2,0,2
+panel,2025,Samsung,pooled,174000,Hull ,,9958858,9976824,0,2,2,10,1,2,0,2
+panel,2025,Samsung,pooled,174000,Hull ,,9977244,9977256,1,3,4,1,1,4,6,2
+panel,2025,Samsung,pooled,174000,Hull ,,9977244,9977268,1,4,4,2,1,4,7,3
+panel,2025,Samsung,pooled,174000,Hull ,,9977244,9977270,1,7,8,3,1,4,10,6
+panel,2025,Samsung,pooled,174000,Hull ,,9977244,9977282,1,8,8,4,1,4,12,8
+panel,2025,Samsung,pooled,174000,Hull ,,9977244,9977294,1,9,16,5,1,4,13,9
+panel,2025,Samsung,pooled,174000,Hull ,,9977244,9977309,1,10,16,6,1,4,16,12
+panel,2025,Samsung,pooled,174000,Hull ,,9977244,9977311,1,11,16,7,1,4,17,13
+panel,2025,Samsung,pooled,174000,Hull ,,9977244,9976812,0,32,32,8,1,4,0,4
+panel,2025,Samsung,pooled,174000,Hull ,,9977244,9976824,0,31,32,9,1,4,0,4
+panel,2025,Samsung,pooled,174000,Hull ,,9977256,9977268,1,1,1,1,1,6,7,1
+panel,2025,Samsung,pooled,174000,Hull ,,9977256,9977270,1,4,4,2,1,6,10,4
+panel,2025,Samsung,pooled,174000,Hull ,,9977256,9977282,1,5,8,3,1,6,12,6
+panel,2025,Samsung,pooled,174000,Hull ,,9977256,9977294,1,6,8,4,1,6,13,7
+panel,2025,Samsung,pooled,174000,Hull ,,9977256,9977309,1,7,8,5,1,6,16,10
+panel,2025,Samsung,pooled,174000,Hull ,,9977256,9977311,1,8,8,6,1,6,17,11
+panel,2025,Samsung,pooled,174000,Hull ,,9977256,9976812,0,35,64,7,1,6,0,6
+panel,2025,Samsung,pooled,174000,Hull ,,9977256,9976824,0,34,64,8,1,6,0,6
+panel,2025,Samsung,pooled,174000,Hull ,,9977268,9977270,1,3,4,1,1,7,10,3
+panel,2025,Samsung,pooled,174000,Hull ,,9977268,9977282,1,4,4,2,1,7,12,5
+panel,2025,Samsung,pooled,174000,Hull ,,9977268,9977294,1,5,8,3,1,7,13,6
+panel,2025,Samsung,pooled,174000,Hull ,,9977268,9977309,1,6,8,4,1,7,16,9
+panel,2025,Samsung,pooled,174000,Hull ,,9977268,9977311,1,7,8,5,1,7,17,10
+panel,2025,Samsung,pooled,174000,Hull ,,9977268,9976812,0,36,64,6,1,7,0,7
+panel,2025,Samsung,pooled,174000,Hull ,,9977268,9976824,0,35,64,7,1,7,0,7
+panel,2025,Samsung,pooled,174000,Hull ,,9977270,9977282,1,1,1,1,1,10,12,2
+panel,2025,Samsung,pooled,174000,Hull ,,9977270,9977294,1,2,2,2,1,10,13,3
+panel,2025,Samsung,pooled,174000,Hull ,,9977270,9977309,1,3,4,3,1,10,16,6
+panel,2025,Samsung,pooled,174000,Hull ,,9977270,9977311,1,4,4,4,1,10,17,7
+panel,2025,Samsung,pooled,174000,Hull ,,9977270,9976812,0,39,64,5,1,10,0,10
+panel,2025,Samsung,pooled,174000,Hull ,,9977270,9976824,0,38,64,6,1,10,0,10
+panel,2025,Samsung,pooled,174000,Hull ,,9977282,9977294,1,1,1,1,1,12,13,1
+panel,2025,Samsung,pooled,174000,Hull ,,9977282,9977309,1,2,2,2,1,12,16,4
+panel,2025,Samsung,pooled,174000,Hull ,,9977282,9977311,1,3,4,3,1,12,17,5
+panel,2025,Samsung,pooled,174000,Hull ,,9977282,9976812,0,40,64,4,1,12,0,12
+panel,2025,Samsung,pooled,174000,Hull ,,9977282,9976824,0,39,64,5,1,12,0,12
+panel,2025,Samsung,pooled,174000,Hull ,,9977294,9977309,1,1,1,1,1,13,16,3
+panel,2025,Samsung,pooled,174000,Hull ,,9977294,9977311,1,2,2,2,1,13,17,4
+panel,2025,Samsung,pooled,174000,Hull ,,9977294,9976812,0,41,64,3,1,13,0,13
+panel,2025,Samsung,pooled,174000,Hull ,,9977294,9976824,0,40,64,4,1,13,0,13
+panel,2025,Samsung,pooled,174000,Hull ,,9977309,9977311,1,1,1,1,1,16,17,1
+panel,2025,Samsung,pooled,174000,Hull ,,9977309,9976812,0,42,64,2,1,16,0,16
+panel,2025,Samsung,pooled,174000,Hull ,,9977309,9976824,0,41,64,3,1,16,0,16
+panel,2025,Samsung,pooled,174000,Hull ,,9977311,9976812,0,43,64,1,1,17,0,17
+panel,2025,Samsung,pooled,174000,Hull ,,9977311,9976824,0,42,64,2,1,17,0,17
+panel,2025,Samsung,pooled,174000,Hull ,,9976812,9976824,1,1,1,1,1,0,0,0
+panel,2025,Samsung,pooled,180000,Hull ,,9958999,9959008,1,1,1,1,1,2,5,3
+panel,2025,Samsung,pooled,180000,Hull ,,9958999,9969223,1,21,32,2,1,2,10,8
+panel,2025,Samsung,pooled,180000,Hull ,,9959008,9969223,1,20,32,1,1,5,10,5
+panel,2025,Zvezda,pooled,172600,Hull ,,9918810,9918846,1,3,4,1,0,18,18,0
+panel,2025,Zvezda,pooled,172600,Hull ,,9918810,9918858,1,4,4,2,0,18,18,0
+panel,2025,Zvezda,pooled,172600,Hull ,,9918810,9918860,1,5,8,3,0,18,18,0
+panel,2025,Zvezda,pooled,172600,Hull ,,9918846,9918858,1,1,1,1,0,18,18,0
+panel,2025,Zvezda,pooled,172600,Hull ,,9918846,9918860,1,2,2,2,0,18,18,0
+panel,2025,Zvezda,pooled,172600,Hull ,,9918858,9918860,1,1,1,1,0,18,18,0
+trade,2015,Hyundai,Samho,unreported,S,,9650054,9682576,1,61,64,1,1,9,15,6
+trade,2015,Hyundai,Samho,unreported,S,,9650054,9682588,1,62,64,2,1,9,13,4
+trade,2015,Hyundai,Samho,unreported,S,,9682576,9682588,1,1,1,1,1,15,13,2
+trade,2015,Hyundai,Ulsan,unreported,,,9655444,9655456,1,1,1,1,1,7,13,6
+trade,2015,Hyundai,Ulsan,unreported,,,9655444,9640645,0,6,8,2,1,7,9,2
+trade,2015,Hyundai,Ulsan,unreported,,,9655444,9659725,0,46,64,3,1,7,18,11
+trade,2015,Hyundai,Ulsan,unreported,,,9655444,9682552,0,41,64,4,1,7,6,1
+trade,2015,Hyundai,Ulsan,unreported,,,9655444,9692002,0,70,128,5,1,7,12,5
+trade,2015,Hyundai,Ulsan,unreported,,,9655456,9640645,0,5,8,1,1,13,9,4
+trade,2015,Hyundai,Ulsan,unreported,,,9655456,9659725,0,45,64,2,1,13,18,5
+trade,2015,Hyundai,Ulsan,unreported,,,9655456,9682552,0,40,64,3,1,13,6,7
+trade,2015,Hyundai,Ulsan,unreported,,,9655456,9692002,0,69,128,4,1,13,12,1
+trade,2015,Hyundai,Ulsan,unreported,,,9640645,9659725,0,40,64,1,1,9,18,9
+trade,2015,Hyundai,Ulsan,unreported,,,9640645,9682552,0,35,64,2,1,9,6,3
+trade,2015,Hyundai,Ulsan,unreported,,,9640645,9692002,0,64,64,3,1,9,12,3
+trade,2015,Hyundai,Ulsan,unreported,,,9659725,9682552,0,5,8,1,1,18,6,12
+trade,2015,Hyundai,Ulsan,unreported,,,9659725,9692002,0,24,32,2,1,18,12,6
+trade,2015,Hyundai,Ulsan,unreported,,,9682552,9692002,0,29,32,1,1,6,12,6
+trade,2015,Samsung,Samsung,unreported,,,9655808,9638915,0,12,16,1,1,11,4,7
+trade,2015,Samsung,Samsung,unreported,,,9655808,9610767,0,115,128,2,1,11,1,10
+trade,2015,Samsung,Samsung,unreported,,,9655808,9610779,0,114,128,3,1,11,6,5
+trade,2015,Samsung,Samsung,unreported,,,9655808,9680188,0,13,16,4,1,11,18,7
+trade,2015,Samsung,Samsung,unreported,,,9655808,9640023,0,7,8,5,1,11,1,10
+trade,2015,Samsung,Samsung,unreported,,,9655808,9684495,0,18,32,6,1,11,8,3
+trade,2015,Samsung,Samsung,unreported,,,9655808,9690145,0,20,32,7,1,11,11,0
+trade,2015,Samsung,Samsung,unreported,,,9655808,9690157,0,21,32,8,1,11,12,1
+trade,2015,Samsung,Samsung,unreported,,,9655808,9690169,0,22,32,9,1,11,18,7
+trade,2015,Samsung,Samsung,unreported,,,9655808,9690171,0,23,32,10,1,11,18,7
+trade,2015,Samsung,Samsung,unreported,,,9638915,9610767,0,103,128,1,1,4,1,3
+trade,2015,Samsung,Samsung,unreported,,,9638915,9610779,0,102,128,2,1,4,6,2
+trade,2015,Samsung,Samsung,unreported,,,9638915,9680188,0,25,32,3,1,4,18,14
+trade,2015,Samsung,Samsung,unreported,,,9638915,9640023,0,5,8,4,1,4,1,3
+trade,2015,Samsung,Samsung,unreported,,,9638915,9684495,0,30,32,5,1,4,8,4
+trade,2015,Samsung,Samsung,unreported,,,9638915,9690145,0,32,32,6,1,4,11,7
+trade,2015,Samsung,Samsung,unreported,,,9638915,9690157,0,33,64,7,1,4,12,8
+trade,2015,Samsung,Samsung,unreported,,,9638915,9690169,0,34,64,8,1,4,18,14
+trade,2015,Samsung,Samsung,unreported,,,9638915,9690171,0,35,64,9,1,4,18,14
+trade,2015,Samsung,Samsung,unreported,,,9610767,9610779,1,1,1,1,1,1,6,5
+trade,2015,Samsung,Samsung,unreported,,,9610767,9680188,1,128,128,2,1,1,18,17
+trade,2015,Samsung,Samsung,unreported,,,9610767,9640023,0,108,128,3,1,1,1,0
+trade,2015,Samsung,Samsung,unreported,,,9610767,9684495,0,133,256,4,1,1,8,7
+trade,2015,Samsung,Samsung,unreported,,,9610767,9690145,0,135,256,5,1,1,11,10
+trade,2015,Samsung,Samsung,unreported,,,9610767,9690157,0,136,256,6,1,1,12,11
+trade,2015,Samsung,Samsung,unreported,,,9610767,9690169,0,137,256,7,1,1,18,17
+trade,2015,Samsung,Samsung,unreported,,,9610767,9690171,0,138,256,8,1,1,18,17
+trade,2015,Samsung,Samsung,unreported,,,9610779,9680188,1,127,128,1,1,6,18,12
+trade,2015,Samsung,Samsung,unreported,,,9610779,9640023,0,107,128,2,1,6,1,5
+trade,2015,Samsung,Samsung,unreported,,,9610779,9684495,0,132,256,3,1,6,8,2
+trade,2015,Samsung,Samsung,unreported,,,9610779,9690145,0,134,256,4,1,6,11,5
+trade,2015,Samsung,Samsung,unreported,,,9610779,9690157,0,135,256,5,1,6,12,6
+trade,2015,Samsung,Samsung,unreported,,,9610779,9690169,0,136,256,6,1,6,18,12
+trade,2015,Samsung,Samsung,unreported,,,9610779,9690171,0,137,256,7,1,6,18,12
+trade,2015,Samsung,Samsung,unreported,,,9680188,9640023,0,20,32,1,1,18,1,17
+trade,2015,Samsung,Samsung,unreported,,,9680188,9684495,0,5,8,2,1,18,8,10
+trade,2015,Samsung,Samsung,unreported,,,9680188,9690145,0,7,8,3,1,18,11,7
+trade,2015,Samsung,Samsung,unreported,,,9680188,9690157,0,8,8,4,1,18,12,6
+trade,2015,Samsung,Samsung,unreported,,,9680188,9690169,0,9,16,5,1,18,18,0
+trade,2015,Samsung,Samsung,unreported,,,9680188,9690171,0,10,16,6,1,18,18,0
+trade,2015,Samsung,Samsung,unreported,,,9640023,9684495,0,25,32,1,1,1,8,7
+trade,2015,Samsung,Samsung,unreported,,,9640023,9690145,0,27,32,2,1,1,11,10
+trade,2015,Samsung,Samsung,unreported,,,9640023,9690157,0,28,32,3,1,1,12,11
+trade,2015,Samsung,Samsung,unreported,,,9640023,9690169,0,29,32,4,1,1,18,17
+trade,2015,Samsung,Samsung,unreported,,,9640023,9690171,0,30,32,5,1,1,18,17
+trade,2015,Samsung,Samsung,unreported,,,9684495,9690145,0,2,2,1,1,8,11,3
+trade,2015,Samsung,Samsung,unreported,,,9684495,9690157,0,3,4,2,1,8,12,4
+trade,2015,Samsung,Samsung,unreported,,,9684495,9690169,0,4,4,3,1,8,18,10
+trade,2015,Samsung,Samsung,unreported,,,9684495,9690171,0,5,8,4,1,8,18,10
+trade,2015,Samsung,Samsung,unreported,,,9690145,9690157,1,1,1,1,1,11,12,1
+trade,2015,Samsung,Samsung,unreported,,,9690145,9690169,1,2,2,2,1,11,18,7
+trade,2015,Samsung,Samsung,unreported,,,9690145,9690171,1,3,4,3,1,11,18,7
+trade,2015,Samsung,Samsung,unreported,,,9690157,9690169,1,1,1,1,1,12,18,6
+trade,2015,Samsung,Samsung,unreported,,,9690157,9690171,1,2,2,2,1,12,18,6
+trade,2015,Samsung,Samsung,unreported,,,9690169,9690171,1,1,1,1,1,18,18,0
+trade,2016,Hyundai,Samho,unreported,S,,9682590,9682605,1,1,1,1,1,5,11,6
+trade,2016,Hyundai,Samho,unreported,S,,9682590,9709489,1,44,64,2,1,5,8,3
+trade,2016,Hyundai,Samho,unreported,S,,9682590,9709491,1,45,64,3,1,5,13,8
+trade,2016,Hyundai,Samho,unreported,S,,9682605,9709489,1,43,64,1,1,11,8,3
+trade,2016,Hyundai,Samho,unreported,S,,9682605,9709491,1,44,64,2,1,11,13,2
+trade,2016,Hyundai,Samho,unreported,S,,9709489,9709491,1,1,1,1,1,8,13,5
+trade,2016,Hyundai,Ulsan,unreported,,,9692014,9714288,0,93,128,1,1,1,13,12
+trade,2016,Hyundai,Ulsan,unreported,,,9692014,9714290,0,94,128,2,1,1,18,17
+trade,2016,Hyundai,Ulsan,unreported,,,9692014,9714305,0,95,128,3,1,1,18,17
+trade,2016,Hyundai,Ulsan,unreported,,,9692014,9721724,0,96,128,4,1,1,9,8
+trade,2016,Hyundai,Ulsan,unreported,,,9692014,9721736,0,97,128,5,1,1,11,10
+trade,2016,Hyundai,Ulsan,unreported,,,9692014,9723801,0,4,4,6,1,1,11,10
+trade,2016,Hyundai,Ulsan,unreported,,,9714288,9714290,1,1,1,1,1,13,18,5
+trade,2016,Hyundai,Ulsan,unreported,,,9714288,9714305,1,2,2,2,1,13,18,5
+trade,2016,Hyundai,Ulsan,unreported,,,9714288,9721724,0,3,4,3,1,13,9,4
+trade,2016,Hyundai,Ulsan,unreported,,,9714288,9721736,0,4,4,4,1,13,11,2
+trade,2016,Hyundai,Ulsan,unreported,,,9714288,9723801,0,97,128,5,1,13,11,2
+trade,2016,Hyundai,Ulsan,unreported,,,9714290,9714305,1,1,1,1,1,18,18,0
+trade,2016,Hyundai,Ulsan,unreported,,,9714290,9721724,0,2,2,2,1,18,9,9
+trade,2016,Hyundai,Ulsan,unreported,,,9714290,9721736,0,3,4,3,1,18,11,7
+trade,2016,Hyundai,Ulsan,unreported,,,9714290,9723801,0,98,128,4,1,18,11,7
+trade,2016,Hyundai,Ulsan,unreported,,,9714305,9721724,0,1,1,1,1,18,9,9
+trade,2016,Hyundai,Ulsan,unreported,,,9714305,9721736,0,2,2,2,1,18,11,7
+trade,2016,Hyundai,Ulsan,unreported,,,9714305,9723801,0,99,128,3,1,18,11,7
+trade,2016,Hyundai,Ulsan,unreported,,,9721724,9721736,1,1,1,1,1,9,11,2
+trade,2016,Hyundai,Ulsan,unreported,,,9721724,9723801,0,100,128,2,1,9,11,2
+trade,2016,Hyundai,Ulsan,unreported,,,9721736,9723801,0,101,128,1,1,11,11,0
+trade,2016,Samsung,Samsung,unreported,,,9687019,9687021,1,1,1,1,1,3,6,3
+trade,2016,Samsung,Samsung,unreported,,,9687019,9707508,1,30,32,2,1,3,9,6
+trade,2016,Samsung,Samsung,unreported,,,9687019,9707510,1,31,32,3,1,3,10,7
+trade,2016,Samsung,Samsung,unreported,,,9687019,9680190,0,2,2,4,1,3,18,15
+trade,2016,Samsung,Samsung,unreported,,,9687021,9707508,1,29,32,1,1,6,9,3
+trade,2016,Samsung,Samsung,unreported,,,9687021,9707510,1,30,32,2,1,6,10,4
+trade,2016,Samsung,Samsung,unreported,,,9687021,9680190,0,3,4,3,1,6,18,12
+trade,2016,Samsung,Samsung,unreported,,,9707508,9707510,1,1,1,1,1,9,10,1
+trade,2016,Samsung,Samsung,unreported,,,9707508,9680190,0,32,32,2,1,9,18,9
+trade,2016,Samsung,Samsung,unreported,,,9707510,9680190,0,33,64,1,1,10,18,8

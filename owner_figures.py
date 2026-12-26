@@ -27,7 +27,7 @@ def label(f,x,y,l,t):
     f.text(x,y,l,fontweight='bold',size=10,va='center',color='#101010')
     f.text(x+.034,y,t,fontweight='bold',size=8.6,va='center',color='#101010')
 def export(f,i):
-    stem='Figure_'+str(i)
+    stem='Legacy_Figure_'+str(i)
     for ax in f.axes:
         ax.tick_params(which='major',length=2.1,width=.5,pad=3,labelsize=7.3)
     f.canvas.draw()

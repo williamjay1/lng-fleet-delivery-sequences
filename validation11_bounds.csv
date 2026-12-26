@@ -1,0 +1,4 @@
+variant,groups,variable_ships_in_eligible_strata,min_expected_minus_observed,max_expected_minus_observed
+alternative_months,84,11,1.82642895552,1.95216724434
+annual_miss_only,84,14,1.61779311723,1.94997892084
+annual_miss_and_alternatives,84,25,1.51487807254,1.96804026021

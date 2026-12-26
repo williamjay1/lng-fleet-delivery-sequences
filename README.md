@@ -1,19 +1,34 @@
-# LNG Fleet Delivery Sequences And Vessel Nomination Rules
+# Delivery Timing In LNG Carrier Order Books
 
-Version 3.0.0
+Version 4.0.0
 
-This archive contains extracted records, source locators, the analysis and the numerical results. The unit of observation is a ship, not a transaction. The annual outcome is the classification supported by dated public reports. The reported owner is a printed label. A pair denotes a possible combination, not a charter, substitution or independent draw. The code does not estimate transaction prices or damages.
+This release measures how ships listed for the same owner arrive together. It compares a common share of the scheduled vessels with a fixed vessel count. The data are derived from public order books and completion records. Group labels do not establish contracts, service rights or common beneficial ownership. The outcomes are deliveries. No substitution or monetary payoff is imputed.
 
-## Reproduce the analysis
+## Reproduction
 
-Unpack the complete archive to a separate directory. Use Python 3.12 and the packages pinned in requirements.txt. Run the following in that directory.
+Unpack into an empty working directory. With Python 3.12 and the packages pinned in requirements.txt, run
 
     python -m pip install -r requirements.txt
     python -B reproduce.py
 
-The second command verifies MANIFEST.sha256, checks the original labels retained in this archive and reruns the analytical scripts in a temporary directory. It compares all 57 regenerated numerical CSV files to the supplied results and reports whether the five plots render identically. Figures use matplotlib and embedded fonts. Minor rendering differences across platforms are possible. No network connection is needed for the analysis after installing dependencies. For exploratory changes, run the individual scripts in a working copy. A changed input triggers the verification step by design.
+The second command checks the manifest, constructs a scratch directory, rebuilds 76 numerical CSV outputs and compares the five PDF plots. It also reproduces earlier exploratory results for continuity. After package installation the analysis is offline. Minor font differences across platforms can affect plot rendering. For version 4 alone with the supplied upstream tables in place, run profile11.py, validation11.py, spacing11.py, value11.py, envelope11.py, local11.py and figures11.py in that order. Use a copy for edits. Inputs and outputs are comma separated tables with headers. Read IMO identifiers as strings. Blank dates indicate missing months, never a zero.
 
-## Customer access, vessel size and dated changes
+## Current analysis
+
+* The sample reader in robust8.py joins followup, owners and validation_panel for 314 ships. historical, history_flow and owner_archive supply 49 and 36 different historical ships. The 16 later plans used in earlier work are excluded. The annual contrasts are in owner_tests and owner_checks. The prior forecasting diagnostic is in transfer8_forecasts. For underlying sources see sources, archive_links, validation11_dates and validation11_status plus the field named in basis. For Knutsen see e9K in the earlier source inventories.
+* profile11_all includes 91 groups with at least two ships. profile11_groups contains group results by analysis. The panel comparison covers 84 groups in builder years with more than one printed owner. The first, last and partial columns are counts of monthly reviews out of 18, starting at the opening of January. For last, the count is time until completion. The partial state is last minus first. ref_ columns are analytical reallocation means. profile11_curve contains counts for each review. profile11_results summarises the tests. profile11_omit keeps the original reference for retained groups.
+* value11_curve compares proportional caps per ship with integer caps per group. Include all groups, even single ships, to preserve the weighted mean. gap is expected minus observed, summed across dates. value11_month gives each monthly contrast. value11_results reports the integrated contrast, its conditional probability and sensitivity results. The area is half the cumulative difference in second moments. Positive gaps and counts of positive points describe a finite distribution. They are not independent tests. year_only sets all times after review 12 to 12, making the last six contrasts zero. equal_size exchanges dates only among groups of identical size within a builder year. The capacity variant regroups ships. value11_omit reports calendar and builder exclusions on the original grid.
+* local11 uses adjacent blocks in retained order with all offsets for widths 2 and 3. Width 25 is a full shuffle because the largest builder year has 22 ships. The profile, local and value comparisons use 30000 permutations, seed 61126, with two sided absolute departures from the exact mean. The plus one correction includes the observed statistic. The same paths are used throughout each draw. These conditional comparisons do not assume that contracts were randomly allocated.
+* validation11 covers alternative sources, open orders and grouping choices. validation11_bounds and envelope11 give date sensitivity limits from exhaustive enumeration within each informative stratum. The annual miss stress test admits reviews 13 to 18 even if later status supports the cap. One coding applies to the whole path for each integrated comparison. Different caps can attain their bounds under different codings. These ranges are not confidence intervals.
+* spacing11_pairs records every eligible pair with comparable printed numbers, including ties in the calendar. spacing11_cells requires both owner relations. spacing11_summary reports unweighted cell averages and resampling of builder years. Numeric labels need not be contractual hull series. The number of comparable blocks can be small.
+* figures11.py renders Figures 1 to 5 from these outputs using SciencePlots. The PDFs are vector files. The script also writes editable SVG and native PNG at 1200 dpi. Reproduction requires no original publisher PDFs. The extraction notes below explain how to check the source transcriptions where accessible.
+
+## Prior analyses and source documentation
+
+The notes below retain the v3 data dictionary and historical analyses for traceability. All figure and table references below refer to that earlier analysis. Its figure script writes Legacy_Figure files. The current delivery analysis uses no customer access, contract valuation or assignment scenario as an outcome. The prior annual comparison is documented in owner_design.md. Subsequent monthly and distributional analyses are exploratory. 
+
+
+### Customer access, vessel size and dated changes
 
 The customer screen uses the eleven complete sets in the main panel with customer names reported or recoverable before delivery. The NYK observations use the 2016 owner report with the orders, shipyard and IGU capacity fields. The construction releases check the mapping. Client identity is an input to a scenario. It does not grant permission, establish control or demonstrate demand for a full ship. The four NYK ships include distinct project interests. The Knutsen customer labels are inferred from the 2020 order cohort, the shipyard specific announcement, two IGU schedules and the naming of the original Polish pair at Ulsan. This assumes stable allocation by yard. The investor schedule, dated delivery releases and other subsequent evidence check the inferred mapping. The issuer comparison includes both reconstructed groups. For direct prior labels only, exclude Knutsen 2023 and NYK 2018. The earlier trade reports are retained as corroboration. Capital 2021 is a separate, retrospective service check. The four entries in capital21_clients belong to the existing delivery panel. Do not append them to the eleven early groups.
 
@@ -28,13 +43,13 @@ account_checks includes the two disputed deductions, the gross outlays and an ap
 
 The date_conflict output replaces only the four fully dated rows reported by Knutsen on page 77 of e9K in one 2025 group. Forward entries for the other three ships stay at the recorded outcomes. The delivery_news row uses the two owner delivery announcements k10mra and k10mes instead of the portfolio dates. The supplier row also changes only this programme. The 37 programme means keep every other group fixed. This is separate from changing supplier dates throughout the panel.
 
-## Concurrent commitments
+### Concurrent commitments
 
 Tables 4 and 5, Figure 3 and Appendix G use exercise9.py and customers9.py. They retain the original annual tests and calendar records. These additional comparisons are retrospective. The input order in robust8_groups.csv is the published order. A set of q original nominations contains distinct vessels, each required for a separate, concurrent job. Ships are interchangeable within each class. Each job has the same constant cost of waiting and an unused vessel has no other commitment in the scenario. An h of one represents an incremental cost equivalent to one month of outside cover per change. No price is imputed.
 
 exercise9_groups gives mean potential savings over all initial sets of a given size within a programme. Standalone permits reuse of a vessel while joint limits a vessel to one job. First uses the first q entries as the original set. Excess equals standalone less joint. Changes counts strictly beneficial exchanges with ties left unchanged. The cost grid includes zero to six and all positive integer breakpoints for that programme. Summary averages programmes equally and uses the common zero to six grid. The label panel3 means three or more ships. Both3 omits Samsung and Arctic LNG 2, noearly3 omits early arrivals. Earlier3, trade3 and plan3 use the same size restriction. The two vessel sample is panel2. Sensitivity resamples entire owner, builder or year labels and omits each label in turn. Dates compares alternative months from GTT, including two that agree with NYK announcements e9nycr and e9nylv. Assignment checks compare the exchange calculation with rectangular linear assignment at zero, half a month and all breakpoints.
 
-## Public customer records
+### Public customer records
 
 client_links joins by IMO. Executed denotes disclosure of an agreement or contractual allocation. Announced includes a reported commercial client. After includes information established at or after delivery for at least one member of the group. A subsequent customer can differ from an original customer. Same corporate group is a scenario, never a determination of rights. Issuer family combines related owner labels solely for the sensitivity checks. The main panel contains complete prior client assignments for 32 ships in eleven groups. Two more groups contain unnamed customers and eight rely on later evidence. Two individual MOL links lack a complete group and do not enter the comparisons. The historical register and later issuer schedules are kept separate. The programme flags for storage and bareboat remove the whole affected group. The issuer screen excludes the group relying on industry reporting. Strict applies all three exclusions.
 
@@ -44,7 +59,7 @@ capital_service, teekay_service and hls_schedule give factual extracts. The serv
 
 contract_sources records keys for this extension. Where the file basis is Extract, the checksum identifies a retained fact extract, not the web page. Online text means no local original is asserted. contract_events separates executed terms, conditional offers, actual changes, payments, claims and adjustments. Each row has a locator. Several rows can describe one transaction. Golar Penguin is a contingent release arrangement. The new service of Gallant does not prove that arrangement was exercised. The source key c9ga is the Gallant agreement also used in the existing source register. Original reports and contracts remain at their respective sources.
 
-## Sequence comparisons
+### Sequence comparisons
 
 Table 3 and Figure 1 use robust8.py. The main calendar analysis requires a month for every member. A numbered programme has distinct final numbers of three to five digits with common surrounding text and the same optional final letter. A multidigit IMO number is distinct from this visible field. Programme files report distances from the earliest month. The column imo in robust8_groups and robust8_summary is a gap in months or reviews. The field print_ids gives vessel numbers in the order printed. A positive diff_uniform or diff_imo favours the first listed ship. The bootstrap resamples owner labels 20,000 times and estimates subgroup differences in the same draw. The permutations and resampling ranges concern different comparisons. Sensitivities, exact monthly counts, group sizes and all adjustments for the 36 monthly tests are supplied. The label diagnostic was developed after inspecting outcomes.
 
@@ -52,7 +67,7 @@ Figure 2 uses nomination8.py. The five groups of a single issuer are part of the
 
 Figure 5 draws on robust8_events.csv. The reviews start in January following the target year. The alternative reviews18 span January of the target year through June of the next. The transfer8_source file compares the same 39 groups using two date fields. The transfer8_forecasts file retains the original predictions when excluding programme blocks or groups with any handover before the target year. No new forecasts are trained in this diagnostic. The three plots use SciencePlots with the nature style. The figure code exports PDF, SVG and 1200 dpi PNG.
 
-## Extended analysis
+### Extended analysis
 
 Table 6 follows exposure.py. The main panel retains its original annual status. followup.csv holds the dated evidence, the source table to join by IMO, the project tag, the supplier alternative and both review counts. The 22 empty delivery months represent affirmative status limits. Do not recode them as deliveries in June. The ice and hanwha files link hulls to the dated series reports. I04 also covers the lead ship outside the twelve. other.csv distinguishes planned dates from actual dates. otheropen.csv is a separate update on previously excluded or pending ships. The file names ending in months or cross give the selected events and the alternative evidence. othersuccess.csv holds the earlier and on target ships. See the URL and locator for each entry. The hancross table also documents a charter date for one success. For successful vessels the completed record in othersuccess takes precedence.
 
@@ -62,7 +77,7 @@ Table 10 uses history.py. history_all.csv is the supporting extraction for the 2
 
 Table 2 uses sequence.py. The main rule takes the earliest printed page and then the first printed row, before using delivery outcomes. For the trade page the within site listing order is the source order. The group level gap for any designation equals the number of reviews for that vessel above the minimum. The sum under uniform designation is a convolution with equal probability on each group member, preserving ties. The last three rows of sequence_tests.csv use all calendar months without rounding to the annual cutoff or truncating the horizon. They exclude entire incomplete groups before ranking. Counts of earliest choices include ties at the minimum only among groups with some variation. The smallest IMO is an ordering comparison and does not encode a known deployment policy.
 
-## Guide to files
+### Guide to files
 
 * Table 1 and Table 8 use validation_panel.csv and owners.csv, joined on scheduled edition and IMO. The former contains 387 scheduled rows, before eligibility filters. The latter records 331 unique ships, the printed label and its location. owner_tests.py defines the retained sample and produces owner_groups.csv, owner_tests.csv and owner_checks.csv. The group table includes only groups of two or more and contains several designs. Use design main for the primary counts.
 * Table 7 uses owner_fixed.py and owner_fixed.csv. Every capacity restriction in this file preserves the original graph of pairs. Separate calculations in owner_tests.py remove pairs across nominal capacities. The exact test uses ship allocations. The field named two is the two sided probability. The fields lower and upper include equality. The columns lo and hi are discrete reference quantiles.
@@ -76,7 +91,7 @@ Table 2 uses sequence.py. The main rule takes the earliest printed page and then
 * Table A5 uses the external rows of owner_scores.csv. forward_lock.csv identifies the 17 candidate plans. forward_results.csv contains the 16 eligible observations and the dated judgments. forward_sources.csv identifies the source for each input using source_id. service_date_2026.csv contains the identity and date fields used by the supplier check. The confirmed handover cutoff is 15 December 2026. A later source check does not move that cutoff.
 * The historical trade register cohort is defined by one printed page. owner_archive.csv holds the transcribed owners. archive_links.csv stores delivery card URLs and dates. Use owner_archive.py for the inclusion and annual outcome checks. The two ambiguous owner rows and one unmatched hull remain visible. Archive checks are retrospective and the suppliers and owners can recur in other cohorts.
 
-## Rebuilding extractions from publisher files
+### Rebuilding extractions from publisher files
 
 The publication files are held by their publishers and are not redistributed. The source registers give URLs, dates, locators and original digests. Changes to live pages may prevent reproducing a historical snapshot. Manual records retain document keys and locators for inspection. The analytical rerun starts with the transcribed records. It does not claim to reconstruct human judgments automatically.
 

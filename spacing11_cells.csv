@@ -1,0 +1,238 @@
+target,builder,site,m3,prefix,suffix,cross,same,n_cross,n_same,difference,sample,design,number_band,number_gap,roster_gap
+2018,Hanwha,pooled,172000,DAEWOO ,,5.866666667,6.333333333,15,6,-0.4666666667,panel,base,,,
+2018,Hanwha,pooled,173400,DAEWOO ,,4.888888889,2,18,3,2.888888889,panel,base,,,
+2018,Hanwha,pooled,174000,DAEWOO ,,9,4.333333333,4,6,4.666666667,panel,base,,,
+2018,Mitsubishi,pooled,180000,MITSUBISHI NAGASAKI ,,5.5,3,2,1,2.5,panel,base,,,
+2018,Samsung,pooled,174000,SAMSUNG ,,4.818181818,4.75,11,4,0.06818181818,panel,base,,,
+2019,Hyundai,pooled,180000,HYUNDAI ULSAN ,,10,2,2,1,8,panel,base,,,
+2020,Hyundai,pooled,174000,HYUNDAI ULSAN ,,3,2,2,1,1,panel,base,,,
+2020,Samsung,pooled,152880,SAMSUNG ,,2.5,5,2,1,-2.5,panel,base,,,
+2020,Samsung,pooled,180000,SAMSUNG ,,6.5,3,2,1,3.5,panel,base,,,
+2021,Hanwha,pooled,173400,Daewoo ,,3,3,8,2,0,panel,base,,,
+2021,Hyundai,pooled,174000,Hyundai Samho ,,6,0,2,1,6,panel,base,,,
+2021,Samsung,pooled,174000,Samsung ,,5.307692308,2,13,2,3.307692308,panel,base,,,
+2022,Hanwha,pooled,173400,Daewoo ,,7.5,1.75,6,4,5.75,panel,base,,,
+2022,Hudong,pooled,174000,Hudong- Zhonghua H,A,18,0,2,1,18,panel,base,,,
+2022,Hyundai,pooled,174000,Hyundai Samho ,,2.333333333,2.666666667,3,3,-0.3333333333,panel,base,,,
+2022,Samsung,pooled,174000,Samsung ,,9.291666667,1.25,24,4,8.041666667,panel,base,,,
+2024,Hanwha,pooled,174000,Hull ,,2.939393939,1.416666667,33,12,1.522727273,panel,base,,,
+2024,Hyundai,pooled,174000,Hull ,,5.426666667,5.25,75,16,0.1766666667,panel,base,,,
+2024,Samsung,pooled,174000,Hull ,,4.295454545,3.363636364,44,11,0.9318181818,panel,base,,,
+2025,Hanwha,pooled,174000,Hull ,,5.660377358,4.615384615,53,13,1.044992743,panel,base,,,
+2025,Hudong,pooled,174000,Hull H,A,9.375,3.714285714,48,7,5.660714286,panel,base,,,
+2025,Hyundai,pooled,174000,Hull ,,8.074074074,5.083333333,54,24,2.990740741,panel,base,,,
+2025,Samsung,pooled,174000,Hull ,,7.45,6.157894737,40,38,1.292105263,panel,base,,,
+2018,Hanwha,pooled,172000,DAEWOO ,,1.5,3,2,3,-1.5,panel,number_band,1,,
+2018,Hanwha,pooled,172000,DAEWOO ,,4.666666667,2,3,1,2.666666667,panel,number_band,2,,
+2018,Hanwha,pooled,172000,DAEWOO ,,9,13.5,3,2,-4.5,panel,number_band,8,,
+2018,Hanwha,pooled,173400,DAEWOO ,,7,2,1,1,5,panel,number_band,1,,
+2018,Hanwha,pooled,173400,DAEWOO ,,5.333333333,2,3,2,3.333333333,panel,number_band,8,,
+2018,Mitsubishi,pooled,180000,MITSUBISHI NAGASAKI ,,7,3,1,1,4,panel,number_band,4,,
+2021,Hanwha,pooled,173400,Daewoo ,,5,1,1,1,4,panel,number_band,16,,
+2021,Samsung,pooled,174000,Samsung ,,9,2,1,2,7,panel,number_band,1,,
+2022,Hanwha,pooled,173400,Daewoo ,,5,1,1,1,4,panel,number_band,1,,
+2022,Hanwha,pooled,173400,Daewoo ,,6,1.5,1,2,4.5,panel,number_band,2,,
+2022,Hanwha,pooled,173400,Daewoo ,,8.5,3,2,1,5.5,panel,number_band,4,,
+2022,Hudong,pooled,174000,Hudong- Zhonghua H,A,18,0,1,1,18,panel,number_band,1,,
+2022,Samsung,pooled,174000,Samsung ,,14,1.666666667,1,3,12.33333333,panel,number_band,1,,
+2022,Samsung,pooled,174000,Samsung ,,14,0,1,1,14,panel,number_band,2,,
+2024,Hanwha,pooled,174000,Hull ,,5,1,1,4,4,panel,number_band,1,,
+2024,Hanwha,pooled,174000,Hull ,,5,1,1,2,4,panel,number_band,2,,
+2024,Hanwha,pooled,174000,Hull ,,2.666666667,2,3,2,0.6666666667,panel,number_band,4,,
+2024,Hanwha,pooled,174000,Hull ,,2.833333333,1.75,12,4,1.083333333,panel,number_band,16,,
+2024,Hyundai,pooled,174000,Hull ,,2,6,1,7,-4,panel,number_band,1,,
+2024,Hyundai,pooled,174000,Hull ,,2.5,4.75,2,4,-2.25,panel,number_band,2,,
+2024,Samsung,pooled,174000,Hull ,,2,5,1,1,-3,panel,number_band,2,,
+2024,Samsung,pooled,174000,Hull ,,3,1.666666667,3,3,1.333333333,panel,number_band,8,,
+2024,Samsung,pooled,174000,Hull ,,4.5,9.5,2,2,-5,panel,number_band,32,,
+2025,Hanwha,pooled,174000,Hull ,,1,4.5,1,2,-3.5,panel,number_band,2,,
+2025,Hanwha,pooled,174000,Hull ,,6.181818182,3,11,1,3.181818182,panel,number_band,4,,
+2025,Hanwha,pooled,174000,Hull ,,6.411764706,8.5,17,4,-2.088235294,panel,number_band,16,,
+2025,Hudong,pooled,174000,Hull H,A,10.16666667,11,24,1,-0.8333333333,panel,number_band,128,,
+2025,Hyundai,pooled,174000,Hull ,,9,18,2,2,-9,panel,number_band,256,,
+2025,Hyundai,pooled,174000,Hull ,,8.4375,3.6,32,10,4.8375,panel,number_band,8192,,
+2025,Samsung,pooled,174000,Hull ,,2,1.333333333,1,6,0.6666666667,panel,number_band,1,,
+2025,Samsung,pooled,174000,Hull ,,2,3.666666667,1,3,-1.666666667,panel,number_band,2,,
+2025,Samsung,pooled,174000,Hull ,,3,4.375,1,8,-1.375,panel,number_band,4,,
+2025,Samsung,pooled,174000,Hull ,,0.5,8.111111111,2,9,-7.611111111,panel,number_band,8,,
+2025,Samsung,pooled,174000,Hull ,,5,11.33333333,8,3,-6.333333333,panel,number_band,16,,
+2025,Samsung,pooled,174000,Hull ,,6.166666667,4,12,1,2.166666667,panel,number_band,32,,
+2025,Samsung,pooled,174000,Hull ,,11.73333333,8.625,15,8,3.108333333,panel,number_band,64,,
+2018,Hanwha,pooled,172000,DAEWOO ,,1.5,3,2,3,-1.5,panel,number_exact,,1,
+2018,Hanwha,pooled,172000,DAEWOO ,,4.666666667,2,3,1,2.666666667,panel,number_exact,,2,
+2018,Hanwha,pooled,173400,DAEWOO ,,7,2,1,1,5,panel,number_exact,,1,
+2018,Hanwha,pooled,173400,DAEWOO ,,3,1,1,1,2,panel,number_exact,,6,
+2021,Samsung,pooled,174000,Samsung ,,9,2,1,2,7,panel,number_exact,,1,
+2022,Hanwha,pooled,173400,Daewoo ,,5,1,1,1,4,panel,number_exact,,1,
+2022,Hanwha,pooled,173400,Daewoo ,,6,1.5,1,2,4.5,panel,number_exact,,2,
+2022,Hanwha,pooled,173400,Daewoo ,,9,3,1,1,6,panel,number_exact,,4,
+2022,Hudong,pooled,174000,Hudong- Zhonghua H,A,18,0,1,1,18,panel,number_exact,,1,
+2022,Samsung,pooled,174000,Samsung ,,14,1.666666667,1,3,12.33333333,panel,number_exact,,1,
+2022,Samsung,pooled,174000,Samsung ,,14,0,1,1,14,panel,number_exact,,2,
+2024,Hanwha,pooled,174000,Hull ,,5,1,1,4,4,panel,number_exact,,1,
+2024,Hanwha,pooled,174000,Hull ,,5,1,1,2,4,panel,number_exact,,2,
+2024,Hanwha,pooled,174000,Hull ,,3,2,2,1,1,panel,number_exact,,3,
+2024,Hanwha,pooled,174000,Hull ,,2,2,1,1,0,panel,number_exact,,4,
+2024,Hanwha,pooled,174000,Hull ,,2,3,2,1,-1,panel,number_exact,,9,
+2024,Hanwha,pooled,174000,Hull ,,3.5,2,2,1,1.5,panel,number_exact,,11,
+2024,Hanwha,pooled,174000,Hull ,,2,1,1,1,1,panel,number_exact,,13,
+2024,Hyundai,pooled,174000,Hull ,,2,6,1,7,-4,panel,number_exact,,1,
+2024,Hyundai,pooled,174000,Hull ,,2.5,4.75,2,4,-2.25,panel,number_exact,,2,
+2024,Samsung,pooled,174000,Hull ,,2,5,1,1,-3,panel,number_exact,,2,
+2024,Samsung,pooled,174000,Hull ,,0,0,1,1,0,panel,number_exact,,7,
+2024,Samsung,pooled,174000,Hull ,,1,3,1,1,-2,panel,number_exact,,8,
+2025,Hanwha,pooled,174000,Hull ,,1,4.5,1,2,-3.5,panel,number_exact,,2,
+2025,Hanwha,pooled,174000,Hull ,,7,3,5,1,4,panel,number_exact,,3,
+2025,Hanwha,pooled,174000,Hull ,,4.5,7,2,1,-2.5,panel,number_exact,,13,
+2025,Hanwha,pooled,174000,Hull ,,6.5,8.5,2,2,-2,panel,number_exact,,14,
+2025,Hyundai,pooled,174000,Hull ,,3,2.5,1,2,0.5,panel,number_exact,,4799,
+2025,Samsung,pooled,174000,Hull ,,2,1.333333333,1,6,0.6666666667,panel,number_exact,,1,
+2025,Samsung,pooled,174000,Hull ,,2,3.666666667,1,3,-1.666666667,panel,number_exact,,2,
+2025,Samsung,pooled,174000,Hull ,,3,4,1,4,-1,panel,number_exact,,3,
+2025,Samsung,pooled,174000,Hull ,,1,8,1,2,-7,panel,number_exact,,6,
+2025,Samsung,pooled,174000,Hull ,,0,8.666666667,1,3,-8.666666667,panel,number_exact,,7,
+2025,Samsung,pooled,174000,Hull ,,3,9,1,1,-6,panel,number_exact,,9,
+2025,Samsung,pooled,174000,Hull ,,3,12,2,1,-9,panel,number_exact,,10,
+2025,Samsung,pooled,174000,Hull ,,3,13,2,1,-10,panel,number_exact,,11,
+2025,Samsung,pooled,174000,Hull ,,14,2,1,1,12,panel,number_exact,,33,
+2025,Samsung,pooled,174000,Hull ,,7,4,1,1,3,panel,number_exact,,36,
+2025,Samsung,pooled,174000,Hull ,,12.5,8,2,1,4.5,panel,number_exact,,40,
+2025,Samsung,pooled,174000,Hull ,,14.5,10,2,1,4.5,panel,number_exact,,41,
+2025,Samsung,pooled,174000,Hull ,,16.5,11,2,1,5.5,panel,number_exact,,42,
+2025,Samsung,pooled,174000,Hull ,,17,14,1,1,3,panel,number_exact,,43,
+2018,Hanwha,pooled,172000,DAEWOO ,,2.666666667,3,3,3,-0.3333333333,panel,roster_exact,,,1
+2018,Hanwha,pooled,172000,DAEWOO ,,5,2,4,1,3,panel,roster_exact,,,2
+2018,Hanwha,pooled,172000,DAEWOO ,,12,10,1,1,2,panel,roster_exact,,,5
+2018,Hanwha,pooled,173400,DAEWOO ,,4,2,3,1,2,panel,roster_exact,,,1
+2018,Hanwha,pooled,173400,DAEWOO ,,4,1,1,1,3,panel,roster_exact,,,4
+2018,Hanwha,pooled,173400,DAEWOO ,,2,3,2,1,-1,panel,roster_exact,,,5
+2018,Samsung,pooled,174000,SAMSUNG ,,2.5,3.333333333,2,3,-0.8333333333,panel,roster_exact,,,1
+2018,Samsung,pooled,174000,SAMSUNG ,,4.666666667,9,3,1,-4.333333333,panel,roster_exact,,,2
+2019,Hyundai,pooled,180000,HYUNDAI ULSAN ,,9,2,1,1,7,panel,roster_exact,,,1
+2020,Hyundai,pooled,174000,HYUNDAI ULSAN ,,2,2,1,1,0,panel,roster_exact,,,1
+2021,Hanwha,pooled,173400,Daewoo ,,2.5,5,2,1,-2.5,panel,roster_exact,,,1
+2021,Hyundai,pooled,174000,Hyundai Samho ,,6,0,1,1,6,panel,roster_exact,,,1
+2021,Samsung,pooled,174000,Samsung ,,6.666666667,2,3,2,4.666666667,panel,roster_exact,,,1
+2022,Hanwha,pooled,173400,Daewoo ,,5,1.333333333,1,3,3.666666667,panel,roster_exact,,,1
+2022,Hanwha,pooled,173400,Daewoo ,,7,3,2,1,4,panel,roster_exact,,,2
+2022,Hudong,pooled,174000,Hudong- Zhonghua H,A,18,0,1,1,18,panel,roster_exact,,,1
+2022,Hyundai,pooled,174000,Hyundai Samho ,,0,2,1,2,-2,panel,roster_exact,,,1
+2022,Hyundai,pooled,174000,Hyundai Samho ,,3,4,1,1,-1,panel,roster_exact,,,2
+2022,Samsung,pooled,174000,Samsung ,,9,1.666666667,4,3,7.333333333,panel,roster_exact,,,1
+2022,Samsung,pooled,174000,Samsung ,,8.2,0,5,1,8.2,panel,roster_exact,,,2
+2024,Hanwha,pooled,174000,Hull ,,3.8,1.25,5,4,2.55,panel,roster_exact,,,1
+2024,Hanwha,pooled,174000,Hull ,,3,1.333333333,5,3,1.666666667,panel,roster_exact,,,2
+2024,Hanwha,pooled,174000,Hull ,,3.833333333,1,6,1,2.833333333,panel,roster_exact,,,3
+2024,Hanwha,pooled,174000,Hull ,,3,2,4,1,1,panel,roster_exact,,,5
+2024,Hanwha,pooled,174000,Hull ,,2.333333333,3,3,1,-0.6666666667,panel,roster_exact,,,6
+2024,Hanwha,pooled,174000,Hull ,,0.5,1,2,1,-0.5,panel,roster_exact,,,7
+2024,Hanwha,pooled,174000,Hull ,,2,1,1,1,1,panel,roster_exact,,,8
+2024,Hyundai,pooled,174000,Hull ,,4.714285714,1.666666667,7,3,3.047619048,panel,roster_exact,,,1
+2024,Hyundai,pooled,174000,Hull ,,4,4,7,2,0,panel,roster_exact,,,2
+2024,Hyundai,pooled,174000,Hull ,,4.888888889,3,9,1,1.888888889,panel,roster_exact,,,3
+2024,Hyundai,pooled,174000,Hull ,,4.857142857,4,7,1,0.8571428571,panel,roster_exact,,,4
+2024,Hyundai,pooled,174000,Hull ,,5.285714286,4,7,1,1.285714286,panel,roster_exact,,,5
+2024,Hyundai,pooled,174000,Hull ,,4,7,5,2,-3,panel,roster_exact,,,6
+2024,Hyundai,pooled,174000,Hull ,,5.666666667,4,6,1,1.666666667,panel,roster_exact,,,7
+2024,Hyundai,pooled,174000,Hull ,,5,5,6,1,0,panel,roster_exact,,,8
+2024,Hyundai,pooled,174000,Hull ,,4.25,2,4,1,2.25,panel,roster_exact,,,9
+2024,Hyundai,pooled,174000,Hull ,,5.666666667,9,3,1,-3.333333333,panel,roster_exact,,,10
+2024,Hyundai,pooled,174000,Hull ,,5.333333333,8,3,1,-2.666666667,panel,roster_exact,,,11
+2024,Samsung,pooled,174000,Hull ,,5.666666667,3,3,4,2.666666667,panel,roster_exact,,,1
+2024,Samsung,pooled,174000,Hull ,,3.6,3.5,5,2,0.1,panel,roster_exact,,,2
+2024,Samsung,pooled,174000,Hull ,,5.25,3,4,1,2.25,panel,roster_exact,,,3
+2024,Samsung,pooled,174000,Hull ,,3.75,3,4,1,0.75,panel,roster_exact,,,4
+2024,Samsung,pooled,174000,Hull ,,4.75,1,4,1,3.75,panel,roster_exact,,,5
+2024,Samsung,pooled,174000,Hull ,,4,1,4,1,3,panel,roster_exact,,,6
+2024,Samsung,pooled,174000,Hull ,,2.25,10,4,1,-7.75,panel,roster_exact,,,7
+2025,Hanwha,pooled,174000,Hull ,,6.5,3,4,7,3.5,panel,roster_exact,,,1
+2025,Hanwha,pooled,174000,Hull ,,5.166666667,6.5,6,4,-1.333333333,panel,roster_exact,,,2
+2025,Hanwha,pooled,174000,Hull ,,5.428571429,6.5,7,2,-1.071428571,panel,roster_exact,,,3
+2025,Hudong,pooled,174000,Hull H,A,7.75,4.166666667,4,6,3.583333333,panel,roster_exact,,,1
+2025,Hudong,pooled,174000,Hull H,A,6.375,1,8,1,5.375,panel,roster_exact,,,2
+2025,Hyundai,pooled,174000,Hull ,,12,5.125,2,8,6.875,panel,roster_exact,,,1
+2025,Hyundai,pooled,174000,Hull ,,9,6.333333333,3,6,2.666666667,panel,roster_exact,,,2
+2025,Hyundai,pooled,174000,Hull ,,11.75,4,4,4,7.75,panel,roster_exact,,,3
+2025,Hyundai,pooled,174000,Hull ,,7,4.666666667,5,3,2.333333333,panel,roster_exact,,,4
+2025,Hyundai,pooled,174000,Hull ,,7,3,6,2,4,panel,roster_exact,,,5
+2025,Hyundai,pooled,174000,Hull ,,6.666666667,7,6,1,-0.3333333333,panel,roster_exact,,,6
+2025,Samsung,pooled,174000,Hull ,,11,1.9,2,10,9.1,panel,roster_exact,,,1
+2025,Samsung,pooled,174000,Hull ,,9.25,3.857142857,4,7,5.392857143,panel,roster_exact,,,2
+2025,Samsung,pooled,174000,Hull ,,7.75,5.666666667,4,6,2.083333333,panel,roster_exact,,,3
+2025,Samsung,pooled,174000,Hull ,,7,7.8,4,5,-0.8,panel,roster_exact,,,4
+2025,Samsung,pooled,174000,Hull ,,7.25,9.75,4,4,-2.5,panel,roster_exact,,,5
+2025,Samsung,pooled,174000,Hull ,,7.25,11.33333333,4,3,-4.083333333,panel,roster_exact,,,6
+2025,Samsung,pooled,174000,Hull ,,7,13.5,4,2,-6.5,panel,roster_exact,,,7
+2025,Samsung,pooled,174000,Hull ,,7.25,15,4,1,-7.75,panel,roster_exact,,,8
+2018,Hanwha,pooled,172000,DAEWOO ,,1.5,3,2,3,-1.5,panel,joint_exact,,1,1
+2018,Hanwha,pooled,172000,DAEWOO ,,4.666666667,2,3,1,2.666666667,panel,joint_exact,,2,2
+2018,Hanwha,pooled,173400,DAEWOO ,,7,2,1,1,5,panel,joint_exact,,1,1
+2021,Samsung,pooled,174000,Samsung ,,9,2,1,2,7,panel,joint_exact,,1,1
+2022,Hanwha,pooled,173400,Daewoo ,,5,1,1,1,4,panel,joint_exact,,1,1
+2022,Hudong,pooled,174000,Hudong- Zhonghua H,A,18,0,1,1,18,panel,joint_exact,,1,1
+2022,Samsung,pooled,174000,Samsung ,,14,1.666666667,1,3,12.33333333,panel,joint_exact,,1,1
+2022,Samsung,pooled,174000,Samsung ,,14,0,1,1,14,panel,joint_exact,,2,2
+2024,Hyundai,pooled,174000,Hull ,,2,6,1,1,-4,panel,joint_exact,,1,2
+2025,Hanwha,pooled,174000,Hull ,,1,4.5,1,2,-3.5,panel,joint_exact,,2,2
+2025,Hanwha,pooled,174000,Hull ,,5.25,3,4,1,2.25,panel,joint_exact,,3,3
+2025,Hanwha,pooled,174000,Hull ,,9,7,1,1,2,panel,joint_exact,,13,1
+2025,Hanwha,pooled,174000,Hull ,,7,8.5,1,2,-1.5,panel,joint_exact,,14,2
+2025,Samsung,pooled,174000,Hull ,,12.5,8,2,1,4.5,panel,joint_exact,,40,4
+2018,Hanwha,pooled,172000,DAEWOO ,,1.5,3,2,3,-1.5,panel,number_neighbors,,1,
+2018,Hanwha,pooled,173400,DAEWOO ,,7,2,1,1,5,panel,number_neighbors,,1,
+2021,Samsung,pooled,174000,Samsung ,,9,2,1,2,7,panel,number_neighbors,,1,
+2022,Hanwha,pooled,173400,Daewoo ,,5,1,1,1,4,panel,number_neighbors,,1,
+2022,Hudong,pooled,174000,Hudong- Zhonghua H,A,18,0,1,1,18,panel,number_neighbors,,1,
+2022,Samsung,pooled,174000,Samsung ,,14,1.666666667,1,3,12.33333333,panel,number_neighbors,,1,
+2024,Hanwha,pooled,174000,Hull ,,5,1,1,4,4,panel,number_neighbors,,1,
+2024,Hyundai,pooled,174000,Hull ,,2,6,1,7,-4,panel,number_neighbors,,1,
+2025,Samsung,pooled,174000,Hull ,,2,1.333333333,1,6,0.6666666667,panel,number_neighbors,,1,
+2018,Hanwha,pooled,172000,DAEWOO ,,2.666666667,3,3,3,-0.3333333333,panel,roster_neighbors,,,1
+2018,Hanwha,pooled,173400,DAEWOO ,,4,2,3,1,2,panel,roster_neighbors,,,1
+2018,Samsung,pooled,174000,SAMSUNG ,,2.5,3.333333333,2,3,-0.8333333333,panel,roster_neighbors,,,1
+2019,Hyundai,pooled,180000,HYUNDAI ULSAN ,,9,2,1,1,7,panel,roster_neighbors,,,1
+2020,Hyundai,pooled,174000,HYUNDAI ULSAN ,,2,2,1,1,0,panel,roster_neighbors,,,1
+2021,Hanwha,pooled,173400,Daewoo ,,2.5,5,2,1,-2.5,panel,roster_neighbors,,,1
+2021,Hyundai,pooled,174000,Hyundai Samho ,,6,0,1,1,6,panel,roster_neighbors,,,1
+2021,Samsung,pooled,174000,Samsung ,,6.666666667,2,3,2,4.666666667,panel,roster_neighbors,,,1
+2022,Hanwha,pooled,173400,Daewoo ,,5,1.333333333,1,3,3.666666667,panel,roster_neighbors,,,1
+2022,Hudong,pooled,174000,Hudong- Zhonghua H,A,18,0,1,1,18,panel,roster_neighbors,,,1
+2022,Hyundai,pooled,174000,Hyundai Samho ,,0,2,1,2,-2,panel,roster_neighbors,,,1
+2022,Samsung,pooled,174000,Samsung ,,9,1.666666667,4,3,7.333333333,panel,roster_neighbors,,,1
+2024,Hanwha,pooled,174000,Hull ,,3.8,1.25,5,4,2.55,panel,roster_neighbors,,,1
+2024,Hyundai,pooled,174000,Hull ,,4.714285714,1.666666667,7,3,3.047619048,panel,roster_neighbors,,,1
+2024,Samsung,pooled,174000,Hull ,,5.666666667,3,3,4,2.666666667,panel,roster_neighbors,,,1
+2025,Hanwha,pooled,174000,Hull ,,6.5,3,4,7,3.5,panel,roster_neighbors,,,1
+2025,Hudong,pooled,174000,Hull H,A,7.75,4.166666667,4,6,3.583333333,panel,roster_neighbors,,,1
+2025,Hyundai,pooled,174000,Hull ,,12,5.125,2,8,6.875,panel,roster_neighbors,,,1
+2025,Samsung,pooled,174000,Hull ,,11,1.9,2,10,9.1,panel,roster_neighbors,,,1
+2015,Hyundai,Ulsan,unreported,,,5.357142857,6,14,1,-0.6428571429,trade,base,,,
+2015,Samsung,Samsung,unreported,,,7.804347826,6.777777778,46,9,1.026570048,trade,base,,,
+2016,Hyundai,Ulsan,unreported,,,7.647058824,3,17,4,4.647058824,trade,base,,,
+2016,Samsung,Samsung,unreported,,,11,4,4,6,7,trade,base,,,
+2015,Samsung,Samsung,unreported,,,3,6.5,1,2,-3.5,trade,number_band,2,,
+2015,Samsung,Samsung,unreported,,,7,7,2,1,0,trade,number_band,4,,
+2015,Samsung,Samsung,unreported,,,4.166666667,14.5,6,2,-10.33333333,trade,number_band,128,,
+2016,Hyundai,Ulsan,unreported,,,9,2.333333333,1,3,6.666666667,trade,number_band,1,,
+2016,Hyundai,Ulsan,unreported,,,8,5,2,1,3,trade,number_band,2,,
+2016,Samsung,Samsung,unreported,,,9,5,1,4,4,trade,number_band,32,,
+2015,Samsung,Samsung,unreported,,,3,6.5,1,2,-3.5,trade,number_exact,,2,
+2015,Samsung,Samsung,unreported,,,4,7,1,1,-3,trade,number_exact,,3,
+2016,Hyundai,Ulsan,unreported,,,9,2.333333333,1,3,6.666666667,trade,number_exact,,1,
+2016,Hyundai,Ulsan,unreported,,,8,5,2,1,3,trade,number_exact,,2,
+2015,Hyundai,Ulsan,unreported,,,7.75,6,4,1,1.75,trade,roster_exact,,,1
+2015,Samsung,Samsung,unreported,,,7.4,4.8,5,5,2.6,trade,roster_exact,,,1
+2015,Samsung,Samsung,unreported,,,6.833333333,10,6,3,-3.166666667,trade,roster_exact,,,2
+2015,Samsung,Samsung,unreported,,,7,7,7,1,0,trade,roster_exact,,,3
+2016,Hyundai,Ulsan,unreported,,,7,2.333333333,3,3,4.666666667,trade,roster_exact,,,1
+2016,Hyundai,Ulsan,unreported,,,8.75,5,4,1,3.75,trade,roster_exact,,,2
+2016,Samsung,Samsung,unreported,,,8,2.333333333,1,3,5.666666667,trade,roster_exact,,,1
+2016,Samsung,Samsung,unreported,,,9,5,1,2,4,trade,roster_exact,,,2
+2016,Samsung,Samsung,unreported,,,12,7,1,1,5,trade,roster_exact,,,3
+2016,Hyundai,Ulsan,unreported,,,9,2.333333333,1,3,6.666666667,trade,joint_exact,,1,1
+2016,Hyundai,Ulsan,unreported,,,8,5,2,1,3,trade,joint_exact,,2,2
+2016,Hyundai,Ulsan,unreported,,,9,2.333333333,1,3,6.666666667,trade,number_neighbors,,1,
+2015,Hyundai,Ulsan,unreported,,,7.75,6,4,1,1.75,trade,roster_neighbors,,,1
+2015,Samsung,Samsung,unreported,,,7.4,4.8,5,5,2.6,trade,roster_neighbors,,,1
+2016,Hyundai,Ulsan,unreported,,,7,2.333333333,3,3,4.666666667,trade,roster_neighbors,,,1
+2016,Samsung,Samsung,unreported,,,8,2.333333333,1,3,5.666666667,trade,roster_neighbors,,,1

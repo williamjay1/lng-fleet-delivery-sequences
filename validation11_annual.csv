@@ -1,0 +1,4 @@
+variant,groups,ships,prior_ships,median,mean,at_least3,at_least6,started_by_june,partial_in_june
+by_year_end,59,148,11,3,4.01694915254,33,18,44,28
+all_delivered_in_target_year,50,125,0,3,3.78,27,14,35,24
+including_prior_year,9,23,11,5,5.33333333333,6,4,9,4
